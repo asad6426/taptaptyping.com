@@ -53,15 +53,19 @@ class PageTests(TestCase):
     def setUp(self):
         clear_rate_limits()
 
-    def test_hub_course_and_plan_pages_render_with_noindex(self):
-        urls = [reverse('courses:home')]
-        for slug in catalog.COURSES:
-            urls += [reverse('courses:course', args=[slug]), reverse('courses:plan', args=[slug]),
-                     reverse('courses:plan', args=[slug]) + '?minutes=2']
-        for url in urls:
+    def test_hub_and_course_pages_are_indexable_but_plans_are_not(self):
+        indexable = [reverse('courses:home')] + [reverse('courses:course', args=[slug]) for slug in catalog.COURSES]
+        for url in indexable:
             response = self.client.get(url)
             self.assertEqual(response.status_code, 200, url)
-            self.assertEqual(response['X-Robots-Tag'], 'noindex', url)
+            self.assertNotIn('X-Robots-Tag', response, url)
+            self.assertNotContains(response, 'noindex')
+        for slug in catalog.COURSES:
+            for url in (reverse('courses:plan', args=[slug]), reverse('courses:plan', args=[slug]) + '?minutes=2'):
+                response = self.client.get(url)
+                self.assertEqual(response.status_code, 200, url)
+                self.assertEqual(response['X-Robots-Tag'], 'noindex', url)
+                self.assertContains(response, '<meta name="robots" content="noindex, follow">')
 
     def test_every_lesson_page_renders(self):
         for slug in catalog.COURSES:

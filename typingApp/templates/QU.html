@@ -1,4 +1,4 @@
-{% extends "base2.html" %} {% block title %}Typing Speed Test{% endblock %} 
+{% extends "base2.html" %}  
 {% block content %}
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
@@ -748,6 +748,11 @@
         }
     </style>
     <div class="container">
+        <header class="lesson-seo-head">
+            <p class="lesson-seo-crumb"><a href="{% url 'typingLession' %}">Typing Lessons</a> › {{ seo.h1 }}</p>
+            <h1>{{ seo.h1 }}</h1>
+            <p>{{ seo.intro }}</p>
+        </header>
 
         <!-- Practice Info Banner -->
         
@@ -795,7 +800,7 @@
         <div class="results-modal">
             <button class="close-btn" id="close-btn">×</button>
             
-            <img src="/static/taptaptyping logo.jpg" alt="Logo" class="modal-logo">
+            <img src="/static/taptaptyping-logo.jpg" alt="Logo" class="modal-logo">
             <h2>🎉 Test Results 🎉</h2>
 
             <div class="main-results">
@@ -898,7 +903,7 @@
 
     <script>
         // Practice characters - only F, f, J, j
-        const practiceChars = ['r', 'u'];
+        const practiceChars = ['q', 'u'];
         
         // Function to generate random practice text with F, f, J, j
         function generatePracticeText(length) {
@@ -1459,7 +1464,7 @@ function displayResults(wpm, accuracy, rawSpeed, kpm, completeWords, timeElapsed
 
 // Social Media Share Functions
 function getShareText() {
-    return `🎯 I just completed a typing speed test!\n\n⚡ Speed: ${shareWPM} WPM\n✅ Accuracy: ${shareAccuracy}%\n\nChallenge yourself & beat my score: https://taptaptyping.com/taptap/ 🚀`;
+    return `🎯 I just completed a typing speed test!\n\n⚡ Speed: ${shareWPM} WPM\n✅ Accuracy: ${shareAccuracy}%\n\nChallenge yourself & beat my score: https://taptaptyping.com/typing-speed-test/ 🚀`;
 }
 
 function shareOnFacebook() {

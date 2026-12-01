@@ -1,35 +1,461 @@
-{% load static %}
+{% load static seo_tags %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>{{ post.title }}</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ post|seo_title }}</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="{{ post|seo_description }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://taptaptyping.com{{ post.get_absolute_url }}">
+  {% if post.focus_keyword %}<meta name="keywords" content="{{ post.focus_keyword }}{% if post.tags %}, {{ post.tags }}{% endif %}">{% endif %}
+
+  <!-- Open Graph (Facebook / WhatsApp) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ post.seo_title|default:post.title }}">
+  <meta property="og:description" content="{{ post.meta_description|default:post.content|striptags|truncatechars:200 }}">
+  <meta property="og:url" content="https://taptaptyping.com{{ post.get_absolute_url }}">
+  <meta property="og:site_name" content="TapTapTyping">
+  {% if post.featured_image %}
+    <meta property="og:image" content="{{ site_url }}{{ post.featured_image.url }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+  {% elif post.images.first %}
+    <meta property="og:image" content="{{ site_url }}{{ post.images.first.image.url }}">
+  {% endif %}
+  <meta property="article:published_time" content="{{ post.created_at|date:'c' }}">
+  <meta property="article:modified_time" content="{{ post.updated_at|date:'c' }}">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ post.seo_title|default:post.title }}">
+  <meta name="twitter:description" content="{{ post.meta_description|default:post.content|striptags|truncatechars:200 }}">
+  {% if post.featured_image %}
+    <meta name="twitter:image" content="{{ site_url }}{{ post.featured_image.url }}">
+  {% endif %}
+
+  <!-- Bootstrap & Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="/static/taptaptyping-logo.jpg" type="image/png">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #f8fafd; color: #1e293b; margin: 0; }
+
+    /* ── Navbar Placeholder ── */
+    .topnav {
+      background: #0d6073;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .topnav .brand { color: #fff; font-weight: 800; font-size: 1.2rem; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+    .topnav .brand img { width: 36px; height: 36px; border-radius: 50%; }
+    .topnav .back-link { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.9rem; display: flex; align-items: center; gap: 6px; transition: color 0.2s; }
+    .topnav .back-link:hover { color: #ffd700; }
+
+    /* ── Progress Bar ── */
+    #readProgress {
+      position: fixed; top: 0; left: 0; height: 3px;
+      background: linear-gradient(90deg, #ffd700, #0d6073);
+      width: 0%; z-index: 9999; transition: width 0.1s;
+    }
+
+    /* ── Layout ── */
+    .post-wrapper { max-width: 800px; margin: 0 auto; padding: 40px 20px 80px; }
+
+    /* ── Hero ── */
+    .post-hero { margin-bottom: 36px; }
+    .post-category-badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 4px 14px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .post-title {
+      font-family: 'Merriweather', serif;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 700;
+      line-height: 1.3;
+      color: #0f172a;
+      margin-bottom: 16px;
+    }
+    .post-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: #64748b;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+    .post-meta span { display: flex; align-items: center; gap: 6px; }
+    .post-meta i { color: #0d6073; }
+
+    /* ── Featured Image ── */
+    .featured-image-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 36px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    }
+    .featured-image-wrap img { width: 100%; height: auto; display: block; max-height: 500px; object-fit: cover; }
+
+    /* ── Content ── */
+    .post-content {
+      font-family: 'Merriweather', serif;
+      font-size: 1.05rem;
+      line-height: 1.85;
+      color: #334155;
+    }
+    .post-content h1, .post-content h2, .post-content h3, .post-content h4 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 36px 0 16px;
+    }
+    .post-content h2 { font-size: 1.6rem; border-left: 4px solid #0d6073; padding-left: 14px; }
+    .post-content h3 { font-size: 1.3rem; }
+    .post-content p { margin-bottom: 20px; }
+    .post-content a { color: #0d6073; font-weight: 600; text-decoration: underline; }
+    .post-content a[href^="http"] { color: #7c3aed; }
+    .post-content blockquote {
+      border-left: 4px solid #0d6073;
+      background: #f0f9ff;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-style: italic;
+      color: #0369a1;
+    }
+    .post-content ul, .post-content ol { padding-left: 24px; margin-bottom: 20px; }
+    .post-content li { margin-bottom: 8px; }
+    .post-content img { max-width: 100%; border-radius: 10px; margin: 20px 0; }
+    .post-content pre { background: #1e293b; color: #e2e8f0; padding: 20px; border-radius: 10px; overflow-x: auto; font-size: 0.9rem; }
+    .post-content code { background: #f1f5f9; color: #7c3aed; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    .post-content pre code { background: transparent; color: inherit; padding: 0; }
+    .post-content hr { border: none; border-top: 2px solid #e2e8f0; margin: 36px 0; }
+
+    /* ── YouTube Embed ── */
+    .yt-embed-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      margin: 28px 0;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.15);
+    }
+    .yt-embed-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+    /* ── Tags ── */
+    .post-tags { margin: 32px 0; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .post-tags label { font-weight: 700; color: #475569; font-size: 0.85rem; margin-right: 4px; }
+    .tag-pill {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .tag-pill:hover { background: #0d6073; border-color: #0d6073; color: #fff; }
+
+    /* ── Share Section ── */
+    .share-section {
+      background: linear-gradient(135deg, #f0fdf4, #f0f9ff);
+      border: 1px solid #bbf7d0;
+      border-radius: 16px;
+      padding: 28px;
+      margin: 36px 0;
+    }
+    .share-section h3 { font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 16px; }
+    .share-url-box {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .share-url-box input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      background: #fff;
+      color: #334155;
+      font-family: monospace;
+    }
+    .copy-btn {
+      padding: 10px 18px;
+      background: #0d6073;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .copy-btn:hover { background: #0a4e5e; }
+    .copy-btn.copied { background: #16a34a; }
+    .share-buttons { display: flex; gap: 10px; flex-wrap: wrap; }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .share-btn.fb { background: #1877f2; color: #fff; }
+    .share-btn.fb:hover { background: #1565c0; color: #fff; }
+    .share-btn.tw { background: #000; color: #fff; }
+    .share-btn.tw:hover { background: #333; color: #fff; }
+    .share-btn.wa { background: #25d366; color: #fff; }
+    .share-btn.wa:hover { background: #1da851; color: #fff; }
+
+    /* ── Related Posts ── */
+    .related-section { margin-top: 56px; }
+    .related-section h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid #0d6073;
+      display: inline-block;
+    }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+    .related-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      text-decoration: none;
+      transition: all 0.2s;
+      display: block;
+    }
+    .related-card:hover { transform: translateY(-4px); box-shadow: 0 10px 28px rgba(13,96,115,0.12); }
+    .related-card-img { height: 130px; background: linear-gradient(135deg, #0d6073, #1a9bb5); overflow: hidden; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; }
+    .related-card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .related-card-body { padding: 14px; }
+    .related-card-title { font-size: 0.9rem; font-weight: 700; color: #1e293b; line-height: 1.4; margin-bottom: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .related-card-date { font-size: 0.76rem; color: #94a3b8; }
+
+    /* ── Responsive ── */
+    @media (max-width: 640px) {
+      .post-title { font-size: 1.6rem; }
+      .share-btn span { display: none; }
+    }
+  </style>
+  {% jsonld_breadcrumb "Blog" "/blogs/" post.title "" %}
+  <script type="application/ld+json">{
+    "@context": "https://schema.org", "@type": "BlogPosting",
+    "headline": "{{ post.title|truncatechars:110|escapejs }}",
+    "description": "{{ post|seo_description|escapejs }}",
+    "mainEntityOfPage": "https://taptaptyping.com{{ post.get_absolute_url }}",
+    "datePublished": "{{ post.created_at|date:'c' }}", "dateModified": "{{ post.updated_at|date:'c' }}",
+    {% if post.featured_image %}"image": "https://taptaptyping.com{{ post.featured_image.url }}",{% elif post.images.first %}"image": "https://taptaptyping.com{{ post.images.first.image.url }}",{% endif %}
+    "author": {"@type": "Organization", "name": "TapTapTyping", "url": "https://taptaptyping.com/about/"},
+    "publisher": {"@type": "Organization", "name": "TapTapTyping", "logo": {"@type": "ImageObject", "url": "https://taptaptyping.com/static/taptaptyping-logo.jpg"}}
+  }</script>
 </head>
 <body>
-<div class="container mt-5">
+  <div id="readProgress"></div>
 
-    <a href="{% url 'blogs' %}" class="btn btn-secondary mb-4">← Back to All Blogs</a>
+  <!-- Navbar -->
+  {% load static %}
+  {% include "navigationbar.html" %}
 
-    <div class="card shadow-sm">
-        {% if post.image %}
-            <img src="{{ post.image.url }}" class="card-img-top" alt="{{ post.title }}">
-        {% endif %}
-        <div class="card-body">
-            <h2 class="card-title">{{ post.title }}</h2>
-            <p class="text-muted">Published on {{ post.created_at|date:"F j, Y" }}</p>
-            <hr>
-            <p class="card-text" style="white-space: pre-line;">{{ post.content }}</p>
-
-            <div class="mt-4 d-flex gap-2">
-                <a href="{% url 'blog_update' post.pk %}" class="btn btn-warning">Edit</a>
-                <a href="{% url 'blog_delete' post.pk %}" class="btn btn-danger">Delete</a>
-            </div>
-        </div>
+  <div class="post-wrapper">
+    <!-- Hero -->
+    <div class="post-hero">
+      {% if post.category %}
+        <span class="post-category-badge">{{ post.category }}</span>
+      {% endif %}
+      <h1 class="post-title">{{ post.title }}</h1>
+      <div class="post-meta">
+        <span><i class="far fa-calendar-alt"></i> {{ post.created_at|date:"F j, Y" }}</span>
+        <span><i class="far fa-clock"></i> {{ post.updated_at|date:"F j, Y" }}</span>
+        {% if post.focus_keyword %}<span><i class="fas fa-key"></i> {{ post.focus_keyword }}</span>{% endif %}
+      </div>
     </div>
 
-</div>
+    <!-- Featured Image -->
+    {% if post.featured_image %}
+      <div class="featured-image-wrap">
+        <img src="{{ post.featured_image.url }}" alt="{{ post.title }}">
+      </div>
+    {% elif post.images.first %}
+      <div class="featured-image-wrap">
+        <img src="{{ post.images.first.image.url }}" alt="{{ post.title }}">
+      </div>
+    {% endif %}
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- YouTube Embed (if youtube_url set) -->
+    {% if post.youtube_url %}
+      <div class="yt-embed-wrap">
+        <iframe id="ytEmbed" src="" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+      </div>
+      <script>
+        (function() {
+          var url = "{{ post.youtube_url|escapejs }}";
+          var videoId = '';
+          var m = url.match(/(?:v=|youtu\.be\/|embed\/)([^&?/]+)/);
+          if (m) videoId = m[1];
+          if (videoId) {
+            document.getElementById('ytEmbed').src = 'https://www.youtube.com/embed/' + videoId + '?rel=0';
+          }
+        })();
+      </script>
+    {% endif %}
+
+    <!-- Content -->
+    <div class="post-content">
+      {{ post.content|demote_h1 }}
+    </div>
+
+    <!-- Inline Gallery Images (if any beyond featured) -->
+    {% if post.images.count > 1 %}
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:28px 0;">
+        {% for img in post.images.all %}
+          {% if not forloop.first %}
+            <img src="{{ img.image.url }}" alt="{{ img.alt_text|default:post.title }}" style="border-radius:10px;width:100%;height:160px;object-fit:cover;">
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- Tags -->
+    {% if tags_list %}
+      <div class="post-tags">
+        <label>🏷️ Tags:</label>
+        {% for tag in tags_list %}
+          <span class="tag-pill">{{ tag }}</span>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- Share Section -->
+    <div class="share-section">
+      <h3>📣 Share this post</h3>
+      <div class="share-url-box">
+        <input type="text" id="shareUrlInput" value="{{ post_url }}" readonly>
+        <button class="copy-btn" id="copyBtn" onclick="copyLink()">📋 Copy</button>
+      </div>
+      <div class="share-buttons">
+        <a class="share-btn fb" id="fbShareBtn" href="#" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i> <span>Facebook</span>
+        </a>
+        <a class="share-btn tw" id="twShareBtn" href="#" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.259 5.629L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>Twitter / X</span>
+        </a>
+        <a class="share-btn wa" id="waShareBtn" href="#" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Related Posts -->
+    {% if related_posts %}
+      <div class="related-section">
+        <h2>Related Articles</h2>
+        <div class="related-grid">
+          {% for rpost in related_posts %}
+            <a href="https://taptaptyping.com/{{ rpost.slug }}/" class="related-card">
+              <div class="related-card-img">
+                {% if rpost.featured_image %}
+                  <img src="{{ rpost.featured_image.url }}" alt="{{ rpost.title }}">
+                {% elif rpost.images.first %}
+                  <img src="{{ rpost.images.first.image.url }}" alt="{{ rpost.title }}">
+                {% else %}
+                  📝
+                {% endif %}
+              </div>
+              <div class="related-card-body">
+                <div class="related-card-title">{{ rpost.title }}</div>
+                <div class="related-card-date">{{ rpost.created_at|date:"M j, Y" }}</div>
+              </div>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+
+    <!-- Back Link -->
+    <div style="text-align:center;margin-top:48px;">
+      <a href="{% url 'blogs' %}" style="display:inline-flex;align-items:center;gap:8px;color:#0d6073;font-weight:700;text-decoration:none;font-size:1rem;">
+        ← Back to All Posts
+      </a>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ── Reading Progress Bar ──
+    window.addEventListener('scroll', function() {
+      var el = document.documentElement;
+      var scrolled = el.scrollTop;
+      var total = el.scrollHeight - el.clientHeight;
+      var pct = total > 0 ? (scrolled / total * 100) : 0;
+      document.getElementById('readProgress').style.width = pct + '%';
+    });
+
+    // ── Share Buttons ──
+    var pageUrl = "{{ post_url|escapejs }}";
+    var pageTitle = "{{ post.title|escapejs }}";
+
+    document.getElementById('fbShareBtn').href =
+      'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(pageUrl);
+    document.getElementById('twShareBtn').href =
+      'https://twitter.com/intent/tweet?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(pageTitle);
+    document.getElementById('waShareBtn').href =
+      'https://wa.me/?text=' + encodeURIComponent(pageTitle + ' ' + pageUrl);
+
+    // ── Copy Link ──
+    function copyLink() {
+      var inp = document.getElementById('shareUrlInput');
+      var btn = document.getElementById('copyBtn');
+      inp.select();
+      inp.setSelectionRange(0, 99999);
+      navigator.clipboard.writeText(inp.value).then(function() {
+        btn.textContent = '✅ Copied!';
+        btn.classList.add('copied');
+        setTimeout(function() {
+          btn.textContent = '📋 Copy';
+          btn.classList.remove('copied');
+        }, 2500);
+      }).catch(function() {
+        document.execCommand('copy');
+        btn.textContent = '✅ Copied!';
+        setTimeout(function() { btn.textContent = '📋 Copy'; }, 2500);
+      });
+    }
+  </script>
 </body>
 </html>

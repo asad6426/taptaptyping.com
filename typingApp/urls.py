@@ -1,44 +1,24 @@
 from django.urls import path
 from django.views.generic import RedirectView
 from .views import *
+from . import seo_views
+from .seo import CLASSIC_LESSONS, OLD_LESSON_PATHS
+from . import views as _views
 
 urlpatterns = [
+    *[path(f'typing-lessons/{slug}/', getattr(_views, name), name=name) for name, slug, _, _ in CLASSIC_LESSONS],
+    *[path(OLD_LESSON_PATHS[name], RedirectView.as_view(url=f'/typing-lessons/{slug}/', permanent=True, query_string=True))
+      for name, slug, _, _ in CLASSIC_LESSONS],
     # ==========================================
     # TYPING TEST & LESSONS
     # ==========================================
     path('s/', RedirectView.as_view(url='/', permanent=True, query_string=True)),
-    path('taptap/', taptap, name='taptap'),
-    path('lession_SL/', SL, name='SL'),
-    path('lession_S/', S, name='S'),
-    path('lession_C/', C, name='C'),
-    path('lession_V/', V, name='V'),
-    path('lession_ZN/', ZN, name='ZN'),
-    path('lession_XM/', XM, name='XM'),
-    path('lession_RI/', RI, name='RI'),
-    path('lession_EO/', EO, name='EO'),
-    path('lession_WP/', WP, name='WP'),
-    path('lession_QU/', QU, name='QU'),
-    path('lession_DL/', DL, name='DL'),
-    path('lession_FK/', FK, name='FK'),
-    path('lession_AJ/', AJ, name='AJ'),
-    path('lession_homeRowPractice/', homeRowPractice, name='homeRowPractice'),
-    path('lession_A;/', A, name='A'),
-    path('lession_X,/', X, name='X'),
-    path('lession_M,/', M, name='M'),
-    path('lession_Z./', Z, name='Z'),
-    path('lession_RU/', RU, name='RU'),
-    path('lession_BottomRowPractce/', BottomRowPractce, name='BottomRowPractce'),
-    path('lession_CM/', CM, name='CM'),
-    path('lession_BB/', BB, name='BB'),
-    path('lession_VN/', VN, name='VN'),
-    path('lession_topRowPractice/', topRowPractice, name='topRowPractice'),
-    path('lession_QP/', QP, name='QP'),
-    path('lession_WO/', WO, name='WO'),
-    path('lession_EI/', EI, name='EI'),
-    path('lession_TY/', TY, name='TY'),
-    path('lession_DK/', DK, name='DK'),
-    path('lession_GH/', GH, name='GH'),
-    path('lession_FJ/', FJ, name='FJ'),
+    path('typing-speed-test/', taptap, name='taptap'),
+    path('taptap/', RedirectView.as_view(url='/typing-speed-test/', permanent=True, query_string=True)),
+    path('typing-test/', seo_views.typing_test_hub, name='typing_test_hub'),
+    path('typing-speed-chart/', seo_views.typing_speed_chart, name='typing_speed_chart'),
+    path('bangla-typing-test', RedirectView.as_view(url='/bengali-typing-test', permanent=True, query_string=True)),
+    path('bangla-typing-test/', RedirectView.as_view(url='/bengali-typing-test', permanent=True, query_string=True)),
     
     # ==========================================
     # TYPING RESULTS & DASHBOARD
@@ -50,10 +30,13 @@ urlpatterns = [
     # ==========================================
     # GENERAL PAGES
     # ==========================================
-    path('FAQ/', FAQ, name='FAQ'),
+    path('faq/', seo_views.faq_page, name='FAQ'),
+    path('FAQ/', RedirectView.as_view(url='/faq/', permanent=True, query_string=True)),
     path('base/', base, name='base'),
-    path('aboutus/', aboutus, name='aboutus'),
-    path('policy/', policy, name='policy'),
+    path('about/', aboutus, name='aboutus'),
+    path('aboutus/', RedirectView.as_view(url='/about/', permanent=True, query_string=True)),
+    path('terms-and-privacy/', policy, name='policy'),
+    path('policy/', RedirectView.as_view(url='/terms-and-privacy/', permanent=True, query_string=True)),
     path('typingGames/', typingGame, name='typingGame'),
     path('typing-lessons/', typingLession, name='typingLession'),
     path('typingLession/', RedirectView.as_view(url='/typing-lessons/', permanent=True, query_string=True)),

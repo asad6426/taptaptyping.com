@@ -1,0 +1,55 @@
+{% extends "base2.html" %}
+{% load seo_tags %}
+{% block extra_head %}{% include "seo/_style.html" %}{% endblock %}
+{% block structured_data %}{% jsonld faq_schema %}{% endblock %}
+
+{% block content %}
+<main class="seo-page">
+  <p class="seo-crumbs"><a href="/">Home</a> › Typing Test</p>
+  <h1>Free Typing Test</h1>
+  <p class="seo-lead">Check your typing speed in words per minute (WPM) and your accuracy. Pick a length, start typing, and get your result the moment the timer stops. Every test is free and works without an account.</p>
+  <p>
+    <a class="seo-cta" href="{{ durations.0.path }}">Start a 1 minute test</a>
+    <a class="seo-cta secondary" href="{% url 'taptap' %}">Classic speed test with key breakdown</a>
+  </p>
+
+  <h2>Choose your test length</h2>
+  <ul class="seo-grid">
+    {% for d in durations %}
+      <li><a class="seo-card" href="{{ d.path }}"><strong>{{ d.label|capfirst }} typing test</strong>
+        <span>{% if forloop.first %}A quick check of your speed.{% elif forloop.counter == 2 %}A little longer, for a steadier score.{% elif forloop.counter == 3 %}A common length for job typing tests.{% elif forloop.counter == 4 %}A reliable measure of your real speed.{% else %}Builds endurance for long typing work.{% endif %}</span></a></li>
+    {% endfor %}
+  </ul>
+
+  <h2>Choose what you type</h2>
+  <ul class="seo-grid">
+    {% for name, path, text in modes %}
+      <li><a class="seo-card" href="{{ path }}"><strong>{{ name }}</strong><span>{{ text }}</span></a></li>
+    {% endfor %}
+    <li><a class="seo-card" href="/certificate/"><strong>Certificate exam</strong><span>A 5 minute test that gives you a certificate with your WPM and accuracy. Free account needed.</span></a></li>
+  </ul>
+
+  <h2>Typing tests in 20 languages</h2>
+  <p>Each language uses its own words and counts what you type the way that script works, so Bangla, Hindi or Thai results are measured fairly.</p>
+  <ul class="seo-pills">
+    {% for language in languages %}<li><a href="{{ language.path }}">{% if language.code == 'bengali' %}Bangla (Bengali){% else %}{{ language.name }}{% endif %} typing test</a></li>{% endfor %}
+  </ul>
+
+  <h2>How your result is calculated</h2>
+  <p><strong>WPM</strong> is the number of characters you typed correctly, divided by five, divided by the minutes the test ran. <strong>Accuracy</strong> is the share of keystrokes that were right when you typed them. Wrong characters never add to your speed, so the WPM you see is already your net speed.</p>
+  <p>Want to know how your number compares? See the <a href="{% url 'typing_speed_chart' %}">typing speed chart</a>.</p>
+
+  <h2>After your test</h2>
+  <ul class="seo-grid">
+    <li><a class="seo-card" href="/lessons/"><strong>Typing lessons</strong><span>English and Bangla courses that teach a few keys at a time.</span></a></li>
+    <li><a class="seo-card" href="{% url 'typingLession' %}"><strong>Key-by-key drills</strong><span>Short drills for each key pair, from F and J onwards.</span></a></li>
+    <li><a class="seo-card" href="https://game.taptaptyping.com/"><strong>Typing games</strong><span>Practise with games instead of plain text.</span></a></li>
+    <li><a class="seo-card" href="{% url 'leaderboard' %}"><strong>Leaderboard</strong><span>Sign in to save your results and see how you rank.</span></a></li>
+  </ul>
+
+  <h2>Questions about the typing test</h2>
+  <div class="seo-faq">
+    {% for q, a in faq %}<details{% if forloop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+  </div>
+</main>
+{% endblock %}

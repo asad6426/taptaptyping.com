@@ -1,0 +1,52 @@
+{% extends "base2.html" %}
+{% load seo_tags %}
+{% block extra_head %}{% include "seo/_style.html" %}{% endblock %}
+{% block structured_data %}{% jsonld article_schema %}{% jsonld faq_schema %}{% endblock %}
+
+{% block content %}
+<main class="seo-page">
+  <p class="seo-crumbs"><a href="/">Home</a> › <a href="{% url 'typing_test_hub' %}">Typing Test</a> › Typing Speed Chart</p>
+  <h1>What Is a Good Typing Speed?</h1>
+  <div class="seo-answer">
+    <p><strong>Short answer:</strong> around 40 words per minute with 95% accuracy or better is comfortable for most everyday computer work. The average in a large online study was about 52 WPM. Accuracy matters more than raw speed, because every mistake has to be fixed.</p>
+  </div>
+  <p><a class="seo-cta" href="{% url 'typing_test_hub' %}">Find your speed now</a></p>
+
+  <h2>Typing speed chart</h2>
+  <p>These levels are TapTapTyping's own guide for deciding what to practise next. They are not an official standard.</p>
+  <table class="seo-table">
+    <thead><tr><th scope="col">Speed</th><th scope="col">Level</th><th scope="col">What to work on</th></tr></thead>
+    <tbody>
+      {% for speed, level, tip in levels %}<tr><td>{{ speed }}</td><td>{{ level }}</td><td>{{ tip }}</td></tr>{% endfor %}
+    </tbody>
+  </table>
+
+  <h2>What is the average typing speed?</h2>
+  <p>In 2018, researchers from Aalto University and the University of Cambridge analysed typing tests taken online by about 168,000 volunteers. The average speed was roughly 52 WPM. The fastest typists in the study went well beyond 100 WPM.</p>
+  <p class="seo-note">Source: Dhakal, Feit, Kristensson and Oulasvirta, “Observations on Typing from 136 Million Keystrokes”, CHI 2018, <a href="https://doi.org/10.1145/3173574.3174220" rel="noopener">doi.org/10.1145/3173574.3174220</a>. People who volunteer for a typing test may be faster than average.</p>
+
+  <h2>Why accuracy comes first</h2>
+  <p>On TapTapTyping, only correct characters count towards your speed, and accuracy counts every key that was wrong when you pressed it. If you rush and make mistakes, both numbers suffer. Typists who stay above 95% accuracy usually find their speed rises steadily; typists who chase speed often plateau and keep the mistakes.</p>
+
+  <h2>Typing speed for jobs</h2>
+  <p>Some jobs, such as data entry, transcription and customer support, test typing speed during hiring. Read the posting for the speed and test length it asks for, then practise with the same length: a <a href="/english-typing-test/5-minutes">5 minute test</a> or a <a href="/english-typing-test/10-minutes">10 minute test</a> gives a steadier number than a 1 minute test. For numbers-heavy work, practise the <a href="/english-typing-test/numbers">numbers test</a>. You can also take the <a href="/certificate/">certificate exam</a> to show your result.</p>
+
+  <h2>How to move up a level</h2>
+  <ol>
+    <li><strong>Learn the home row.</strong> Rest your fingers on A S D F and J K L ;. Start with the <a href="/typing-lessons/f-and-j-keys/">F and J lesson</a> or the <a href="/lessons/english/">English typing course</a>.</li>
+    <li><strong>Stop looking at the keyboard.</strong> It feels slower for a week, then you overtake your old speed.</li>
+    <li><strong>Practise little and often.</strong> Ten to fifteen minutes a day beats one long session a week.</li>
+    <li><strong>Measure weekly.</strong> Take the same <a href="/english-typing-test/3-minutes">3 minute test</a> once a week so results are comparable.</li>
+    <li><strong>Practise your weak keys.</strong> The <a href="{% url 'taptap' %}">classic speed test</a> shows which keys you miss most.</li>
+  </ol>
+
+  <h2>Bangla and other languages</h2>
+  <p>Words per minute is defined for languages like English, where a “word” is five characters. For Bangla, Hindi, Thai and other scripts, TapTapTyping counts each letter with its vowel signs as one unit and reports characters per minute, so results are fair across scripts. Try the <a href="/bengali-typing-test">Bangla typing test</a>.</p>
+
+  <h2>Questions about typing speed</h2>
+  <div class="seo-faq">
+    {% for q, a in faq %}<details{% if forloop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+  </div>
+  <p class="seo-note">Last updated 1 December 2026.</p>
+</main>
+{% endblock %}

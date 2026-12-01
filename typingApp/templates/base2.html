@@ -4,51 +4,89 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yVMsf2ACwmYDt433KdXtXwmbKE7niOj7f1ZSMZ6Rg0s" />
-    
-    <title>{% block title %}TapTapTyping{% endblock %}</title>
-    
-    <!-- Preload critical fonts and stylesheets -->
-    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" as="style" />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" as="font" type="font/woff2" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    
-    <link rel="icon" href="/static/taptaptyping_logo.jpg" type="image/png">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7387821969595029"
-     crossorigin="anonymous"></script>
+
+    <!-- SEO: Title -->
+    <title>{% block title %}{% if seo.title %}{{ seo.title }}{% else %}TapTapTyping - Free Typing Speed Test & Practice{% endif %}{% endblock %}</title>
+
+    <!-- SEO: Meta Description -->
+    <meta name="description" content="{% block meta_description %}{% if seo.description %}{{ seo.description }}{% else %}TapTapTyping is a free online typing speed test and practice platform. Improve your WPM, accuracy and learn touch typing with interactive lessons.{% endif %}{% endblock %}">
+    <meta name="robots" content="{% block robots %}{{ seo.robots|default:'index, follow, max-image-preview:large' }}{% endblock %}">
+    <meta name="author" content="TapTapTyping">
+
+    <!-- SEO: Canonical URL -->
+    {% block canonical %}<link rel="canonical" href="https://taptaptyping.com{{ request.path }}">{% endblock %}
+
+    <!-- SEO: Open Graph (Facebook, WhatsApp previews) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TapTapTyping">
+    <meta property="og:title" content="{% block og_title %}{{ seo.title|default:'TapTapTyping - Free Typing Speed Test' }}{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}{{ seo.description|default:'Improve your typing speed and accuracy with TapTapTyping free lessons and tests.' }}{% endblock %}">
+    <meta property="og:image" content="https://taptaptyping.com/static/taptaptyping-logo.jpg">
+    <meta property="og:url" content="https://taptaptyping.com{{ request.path }}">
+
+    <!-- SEO: Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{% block twitter_title %}{{ seo.title|default:'TapTapTyping' }}{% endblock %}">
+    <meta name="twitter:description" content="{{ seo.description|default:'Free typing speed test and touch typing practice platform.' }}">
+    <meta name="twitter:image" content="https://taptaptyping.com/static/taptaptyping-logo.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/static/taptaptyping-logo.jpg" type="image/jpeg">
+
+    <!-- Performance: Preconnect for faster DNS resolution -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+    <!-- Bootstrap 5 CSS (single version - removed conflicting Bootstrap 4) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Font Awesome (non-blocking load) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+
+    <!-- Google Fonts: non-blocking (no render delay) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"></noscript>
+
+    <!-- Critical inline CSS -->
+    <style>
+      body { font-family: 'Poppins', sans-serif; }
+      * { box-sizing: border-box; }
+      img { max-width: 100%; height: auto; }
+    </style>
+
     {% load static %}
     {% block extra_head %}{% endblock %}
-    <style>
-        /* Inline critical CSS for faster LCP */
-        body {
-            font-family: "Poppins", sans-serif;
-            font-weight: 500;
-        }
-    </style>
+
+    <!-- SEO: structured data -->
+    {{ site_jsonld }}{{ seo.jsonld }}
+    {% block structured_data %}{% endblock %}
+
+    <!-- Google AdSense (async) -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7387821969595029" crossorigin="anonymous"></script>
+
+    <!-- Google Analytics (async) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VLCGPZ6FH"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1VLCGPZ6FH', {'anonymize_ip': true});
+    </script>
   </head>
   <body>
-      <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1VLCGPZ6FH"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-1VLCGPZ6FH');
-</script>
     {% include "navigationbar.html" %}
-    
+
     <div class="container mt-4">
-        {% block content %}
-        <!-- Default content can go here -->
-        {% endblock %}
+      {% block content %}{% endblock %}
     </div>
-    
+
     {% include "footer.html" %}
 
-    <!-- Defer unnecessary JavaScript to improve LCP -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" defer></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" defer></script>
+    <!-- Bootstrap 5 JS bundle (deferred - no render block) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+
+    {% block extra_js %}{% endblock %}
   </body>
 </html>

@@ -1,5 +1,6 @@
 {% extends "base2.html" %}
 {% load static %}
+{% block robots %}noindex, follow{% endblock %}
 {% block title %}{% if lesson %}{{ lesson.title }}{% else %}{{ intro }}{% endif %} | TapTapTyping{% endblock %}
 {% block meta_description %}{% if lesson %}{{ instruction }}{% else %}{{ intro }}{% endif %}{% endblock %}
 {% block extra_head %}<link rel="stylesheet" href="{% static 'typingtest/typing.css' %}"><link rel="stylesheet" href="{% static 'courses/courses.css' %}">{% endblock %}

@@ -1,4 +1,4 @@
-{% extends "base2.html" %} {% block title %}Typing Speed Test{% endblock %} 
+{% extends "base2.html" %} 
 {% block content %}
 {% load typing_languages %}{% typing_languages as test_languages %}
     <style>
@@ -720,6 +720,10 @@
         }
     </style>
     <div class="container">
+        <header class="lesson-seo-head">
+            <h1>{{ seo.h1 }}</h1>
+            <p>{{ seo.intro }}</p>
+        </header>
 
 
         <!-- Time Selection -->
@@ -786,7 +790,7 @@
               <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;flex-wrap:wrap;gap:10px;">
                 <span id="customCharCount" style="font-size:0.82rem;color:#6c757d;">0 / 1000 characters</span>
                 <div style="display:flex;align-items:center;gap:10px;">
-                  <select id="customDurSelect" style="padding:8px 14px;border:2px solid #dc2626;border-radius:8px;font-size:0.9rem;font-family:'Poppins',sans-serif;color:#1e3c72;background:#fff;cursor:pointer;">
+                  <select id="customDurSelect" aria-label="Custom test length" style="padding:8px 14px;border:2px solid #dc2626;border-radius:8px;font-size:0.9rem;font-family:'Poppins',sans-serif;color:#1e3c72;background:#fff;cursor:pointer;">
                     <option value="30">30 sec</option>
                     <option value="60" selected>1 min</option>
                     <option value="120">2 min</option>
@@ -1663,7 +1667,7 @@ function displayResults(wpm, accuracy, rawSpeed, kpm, completeWords, timeElapsed
 // Social Media Share Functions
 // Social Media Share Functions
 function getShareText() {
-    return `🎯 I just completed a typing speed test!\n\n⚡ Speed: ${shareWPM} WPM\n✅ Accuracy: ${shareAccuracy}%\n\nChallenge yourself & beat my score: https://taptaptyping.com/taptap/ 🚀`;
+    return `🎯 I just completed a typing speed test!\n\n⚡ Speed: ${shareWPM} WPM\n✅ Accuracy: ${shareAccuracy}%\n\nChallenge yourself & beat my score: https://taptaptyping.com/typing-speed-test/ 🚀`;
 }
 
 function shareOnFacebook() {

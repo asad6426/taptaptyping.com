@@ -1,5 +1,7 @@
 {% extends "base2.html" %}
-{% load static %}
+{% load static seo_tags %}
+{% block robots %}{% if content_reviewed %}index, follow, max-image-preview:large{% else %}noindex, follow{% endif %}{% endblock %}
+{% block structured_data %}{% jsonld_webapp h1 description %}{% jsonld_breadcrumb "Typing Test" "/typing-test/" h1 "" %}{% endblock %}
 {% block title %}{{ page_title }}{% endblock %}
 {% block meta_description %}{{ description }}{% endblock %}
 {% block og_title %}{{ page_title }}{% endblock %}

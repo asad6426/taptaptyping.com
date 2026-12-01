@@ -1,7 +1,8 @@
 {% extends "base2.html" %}
-{% load static %}
-{% block title %}Typing Lessons in English and Bangla | TapTapTyping{% endblock %}
-{% block meta_description %}Step-by-step typing courses in English and Bangla, with progress tracking and a short daily plan.{% endblock %}
+{% load static seo_tags %}
+{% block structured_data %}{% jsonld_breadcrumb "Typing Lessons" "" %}{% endblock %}
+{% block title %}Online Typing Course – English & Bangla | TapTapTyping{% endblock %}
+{% block meta_description %}Free online typing courses in English and Bangla: short lessons, a placement check, progress tracking and a 5 minute daily plan.{% endblock %}
 {% block extra_head %}<link rel="stylesheet" href="{% static 'typingtest/typing.css' %}"><link rel="stylesheet" href="{% static 'courses/courses.css' %}">{% endblock %}
 
 {% block content %}

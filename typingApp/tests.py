@@ -68,7 +68,7 @@ class HomepageTests(TestCase):
     def test_home_is_the_typing_test_page(self):
         response = self.client.get('/')
         self.assertTemplateUsed(response, 'home2.html')
-        self.assertContains(response, '<title>TapTapTyping - Free Online Typing Speed Test')
+        self.assertContains(response, '<title>Free Typing Test – Check Your WPM in 60 Seconds</title>')
         self.assertContains(response, 'Test Your Typing Speed in <span id="durationHeading">60 Seconds</span></h1>')
         self.assertNotContains(response, 'GLOBAL LEADERBOARD')
 
@@ -77,7 +77,7 @@ class HomepageTests(TestCase):
         self.assertNotContains(response, 'value="180"')
         for level in ('Easy', 'Medium', 'Hard'):
             self.assertContains(response, f'<option value="{level}"')
-        test_page = self.client.get('/taptap/')
+        test_page = self.client.get('/typing-speed-test/')
         for seconds in (30, 60, 120, 300, 600):
             self.assertContains(response, f'<option value="{seconds}"')
             self.assertContains(test_page, f'data-time="{seconds}"')
@@ -85,12 +85,12 @@ class HomepageTests(TestCase):
     def test_home_links_to_every_section(self):
         response = self.client.get('/')
         self.assertContains(response, 'class="home-card" href="https://taptaptyping.com/lessons/"')
-        for path in ('/taptap/', '/typingGames/', '/leaderboard/',
+        for path in ('/typing-speed-test/', '/typingGames/', '/leaderboard/',
                      '/dashboard/', '/certificate/', '/blogs/'):
             self.assertContains(response, f'class="home-card" href="{path}"')
 
     def test_added_text_uses_the_chosen_text_type(self):
-        self.assertContains(self.client.get('/taptap/'), 'const additionalText = applyTextType(')
+        self.assertContains(self.client.get('/typing-speed-test/'), 'const additionalText = applyTextType(')
 
     def test_leaderboard_has_its_own_url(self):
         response = self.client.get('/leaderboard/')
@@ -225,9 +225,10 @@ class SitemapTests(TestCase):
 
     def test_lists_lessons_and_published_content_only(self):
         paths = {location.replace('https://taptaptyping.com', '') for location in self.locations()}
-        self.assertLessEqual({'/', '/taptap/', '/typing-lessons/', '/blogs/', '/live-post/'}, paths)
+        self.assertLessEqual({'/', '/typing-speed-test/', '/typing-test/', '/typing-lessons/', '/blogs/', '/live-post/'}, paths)
         self.assertLessEqual({reverse(slug) for slug in LESSON_SLUGS}, paths)
-        self.assertEqual(len([p for p in paths if p.startswith('/lession_')]), 31)
+        self.assertEqual(len([p for p in paths if p.startswith('/typing-lessons/') and p != '/typing-lessons/']), 31)
+        self.assertFalse([p for p in paths if p.startswith('/lession_') or p in ('/taptap/', '/FAQ/', '/aboutus/', '/policy/')])
         self.assertNotIn('/draft-post/', paths)
         self.assertEqual(len([p for p in paths if p.startswith('/jobpost/') and p != '/jobpost/']), 1)
 
@@ -237,7 +238,8 @@ class SitemapTests(TestCase):
             self.assertEqual(self.client.get(path).status_code, 200, path)
 
     def test_lesson_routes_are_all_listed(self):
-        routes = {f'/{p.pattern}' for p in typing_urlpatterns if str(p.pattern).startswith('lession_')}
+        routes = {f'/{p.pattern}' for p in typing_urlpatterns
+                  if str(p.pattern).startswith('typing-lessons/') and str(p.pattern) != 'typing-lessons/' and p.name}
         paths = {location.replace('https://taptaptyping.com', '') for location in self.locations()}
         self.assertEqual(routes, paths & routes)
 
@@ -373,3 +375,45 @@ class SaveResultTests(TestCase):
             self.assertEqual(self.post(**overrides).status_code, 400, overrides)
         self.assertEqual(TypingTestResult.objects.count(), 0)
         self.assertFalse(Score.objects.filter(user=self.user).exists())
+
+
+class SeoTests(TestCase):
+    """Titles, redirects and structured data from the SEO work (docs/seo/SEO_STRATEGY.md)."""
+
+    def test_old_urls_redirect_permanently(self):
+        for old, new in (('/taptap/', '/typing-speed-test/'), ('/FAQ/', '/faq/'), ('/aboutus/', '/about/'),
+                         ('/policy/', '/terms-and-privacy/'), ('/lession_FJ/', '/typing-lessons/f-and-j-keys/'),
+                         ('/lession_A;/', '/typing-lessons/a-and-semicolon-keys/'), ('/lession_M,/', '/typing-lessons/m-and-comma-keys/'),
+                         ('/bangla-typing-test', '/bengali-typing-test')):
+            response = self.client.get(old)
+            self.assertEqual(response.status_code, 301, old)
+            self.assertEqual(response['Location'], new, old)
+
+    def test_key_pages_have_unique_titles_one_h1_and_schema(self):
+        titles = set()
+        for path in ('/', '/typing-test/', '/typing-speed-test/', '/typing-speed-chart/', '/typing-lessons/', '/faq/', '/about/',
+                     '/terms-and-privacy/', '/typing-lessons/f-and-j-keys/', '/typing-lessons/q-and-u-keys/'):
+            html = self.client.get(path).content.decode()
+            title = re.search(r'<title>(.*?)</title>', html, re.S).group(1).strip()
+            self.assertNotIn(title, titles, path)
+            self.assertLessEqual(len(title), 65, (path, title))
+            titles.add(title)
+            self.assertEqual(len(re.findall(r'<h1[\s>]', html)), 1, path)
+            self.assertIn('application/ld+json', html, path)
+            self.assertIn('rel="canonical" href="https://taptaptyping.com' + path + '"', html, path)
+            for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+                json.loads(block)
+
+    def test_faq_and_hub_have_faq_schema(self):
+        for path in ('/faq/', '/typing-test/', '/typing-speed-chart/'):
+            self.assertContains(self.client.get(path), '"@type": "FAQPage"')
+
+    def test_lesson_content_matches_its_name(self):
+        for path, chars in (('/typing-lessons/e-and-i-keys/', "['e', 'i']"), ('/typing-lessons/q-and-u-keys/', "['q', 'u']"),
+                            ('/typing-lessons/m-and-comma-keys/', "['m', ',']"), ('/typing-lessons/v-and-n-keys/', "['v', 'n']")):
+            self.assertContains(self.client.get(path), f'const practiceChars = {chars}')
+
+    def test_robots_txt_blocks_private_and_api_paths(self):
+        body = self.client.get('/robots.txt').content.decode()
+        for line in ('Disallow: /typing-test/api/', 'Disallow: /lessons/api/', 'Sitemap: https://taptaptyping.com/sitemap.xml'):
+            self.assertIn(line, body)

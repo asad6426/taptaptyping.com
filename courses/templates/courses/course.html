@@ -1,5 +1,7 @@
 {% extends "base2.html" %}
-{% load static %}
+{% load static seo_tags %}
+{% block meta_description %}{{ summary }} Free lessons with progress tracking, a placement check and a short daily plan.{% endblock %}
+{% block structured_data %}{% jsonld_breadcrumb "Typing Lessons" "/lessons/" name "" %}{% jsonld course_schema %}{% endblock %}
 {% block title %}{{ name }} | TapTapTyping{% endblock %}
 {% block extra_head %}<link rel="stylesheet" href="{% static 'typingtest/typing.css' %}"><link rel="stylesheet" href="{% static 'courses/courses.css' %}">{% endblock %}
 

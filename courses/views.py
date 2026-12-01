@@ -57,7 +57,7 @@ def home(request):
             card['resume'] = catalog.lesson(resume) if resume else None
             card['resume_url'] = lesson_url(slug, resume)
         cards.append(card)
-    return noindex(render(request, 'courses/home.html', {'cards': cards}))
+    return render(request, 'courses/home.html', {'cards': cards})
 
 
 def course_page(request, course_slug):
@@ -97,8 +97,16 @@ def course_page(request, course_slug):
         'dashboard': rules.dashboard(request.user, course_slug) if request.user.is_authenticated else None,
         'placement_url': lesson_url(course_slug, 'E0-02' if course_slug == 'english' else 'BN-S03'),
         'plan_url': reverse('courses:plan', args=[course_slug]),
+        'course_schema': {
+            '@context': 'https://schema.org', '@type': 'Course', 'name': course['name'][language],
+            'description': course['summary'][language], 'inLanguage': course['locale'], 'isAccessibleForFree': True,
+            'url': 'https://taptaptyping.com' + reverse('courses:course', args=[course_slug]),
+            'provider': {'@type': 'Organization', 'name': 'TapTapTyping', 'url': 'https://taptaptyping.com/'},
+            'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'online', 'courseWorkload': 'PT5M'},
+            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD', 'category': 'Free'},
+        },
     }
-    return noindex(render(request, 'courses/course.html', context))
+    return render(request, 'courses/course.html', context)
 
 
 def player_items(course_slug, items):

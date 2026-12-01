@@ -18,15 +18,20 @@ class StaticViewSitemap(SiteSitemap):
     def items(self):
         return [
             ('/', 1.0),
-            ('/taptap/', 0.9),
+            ('/typing-test/', 0.9),
+            ('/typing-speed-test/', 0.9),
+            ('/typing-speed-chart/', 0.8),
             ('/typing-lessons/', 0.9),
+            ('/lessons/', 0.9),
+            ('/lessons/english/', 0.8),
+            ('/lessons/bangla-phonetic/', 0.7),
+            ('/lessons/bangla-fluency/', 0.7),
             ('/blogs/', 0.8),
-            ('/leaderboard/', 0.7),
-            ('/jobpost/', 0.7),
-            ('/jobs/', 0.6),
-            ('/FAQ/', 0.6),
-            ('/aboutus/', 0.5),
-            ('/policy/', 0.3),
+            ('/leaderboard/', 0.6),
+            ('/jobpost/', 0.5),
+            ('/faq/', 0.6),
+            ('/about/', 0.5),
+            ('/terms-and-privacy/', 0.3),
         ]
 
     def location(self, item):

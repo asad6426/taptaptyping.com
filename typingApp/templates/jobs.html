@@ -1,5 +1,6 @@
 {% extends "base2.html" %}
-{% block title %}job_details Posts{% endblock %}
+{% block title %}{{ job_details.title|default:"Job details" }} | TapTapTyping Jobs{% endblock %}
+
 
 
 {% block content %}

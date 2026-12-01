@@ -20,15 +20,15 @@
         }
 
         :root {
-            --primary-color: #4f46e5;
-            --primary-hover: #4338ca;
-            --secondary-color: #6366f1;
+            --primary-color: #0d6073;
+            --primary-hover: #0a4f5e;
+            --secondary-color: #1f8ea6;
             --success-color: #10b981;
             --error-color: #ef4444;
             --warning-color: #f59e0b;
             --info-color: #3b82f6;
             --dark-color: #1f2937;
-            --light-color: #f3f4f6;
+            --light-color: #f0f9fb;
             --text-color: #374151;
             --text-light: #6b7280;
             --border-color: #d1d5db;
@@ -39,7 +39,7 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #0d6073 0%, #1f8ea6 50%, #0a4f5e 100%);
             color: var(--text-color);
             line-height: 1.6;
             min-height: 100vh;
@@ -954,7 +954,10 @@
     <nav class="navbar">
         <div class="container">
             <div class="nav-brand">
-                <a href="{% url 'start_test' %}"><i class="fas fa-shield-alt"></i> AuthSystem</a>
+                <a href="/" style="display:flex;align-items:center;gap:8px;">
+                    <img src="/static/taptaptyping-logo.jpg" alt="TapTapTyping" style="width:36px;height:36px;border-radius:50%;object-fit:cover;">
+                    <span style="font-size:1.3rem;font-weight:700;color:var(--primary-color);">TapTapTyping</span>
+                </a>
             </div>
             <div class="nav-menu" id="navMenu">
                 <ul class="nav-list">
@@ -1029,12 +1032,11 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Authentication System. All rights reserved.</p>
+            <p>&copy; 2025 TapTapTyping. All rights reserved.</p>
             <div class="footer-links">
-                <a href="#"><i class="fab fa-facebook"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="/about/"><i class="fas fa-info-circle"></i></a>
+                <a href="/terms-and-privacy/"><i class="fas fa-shield-alt"></i></a>
+                <a href="/faq/"><i class="fas fa-question-circle"></i></a>
             </div>
         </div>
     </footer>

@@ -155,7 +155,7 @@ class LanguagePageTests(TestCase):
             self.assertIn(f'<a class="dropdown-item" href="https://taptaptyping.com{language.path}">{language.name}</a>', home)
 
     def test_classic_test_page_has_a_language_choice(self):
-        page = self.client.get('/taptap/').content.decode()
+        page = self.client.get('/typing-speed-test/').content.decode()
         options = re.findall(r'<option value="(/[a-z]+-typing-test)"', page)
         self.assertEqual(options, [language.path for language in LANGUAGES])
         self.assertLess(page.index('id="testLanguage"'), page.index('id="text-display"'))
