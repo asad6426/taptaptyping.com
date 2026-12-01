@@ -13,6 +13,7 @@
   <div class="crs-cards">
     {% for card in cards %}
       <section class="crs-card" lang="{{ card.language }}" aria-labelledby="course-{{ card.slug }}">
+        <span class="crs-lcard-icon crs-course-icon" aria-hidden="true">{% if card.language == 'bn' %}অ{% else %}<i class="fa-solid fa-keyboard"></i>{% endif %}</span>
         <h2 id="course-{{ card.slug }}">{{ card.name }}</h2>
         <p class="tt-note" lang="{% if card.language == 'bn' %}en{% else %}bn{% endif %}">{{ card.name_other }}</p>
         <p>{{ card.summary }}</p>

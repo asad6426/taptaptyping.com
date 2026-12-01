@@ -110,6 +110,112 @@
     color: var(--tt-correct);
 }
 
+/* ---------------------------------------------------------------- lesson and course cards */
+.crs-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border-radius: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.crs-card:hover, .crs-lcard:hover {
+    box-shadow: 0 8px 18px rgba(11, 92, 110, 0.18);
+    transform: translateY(-3px);
+}
+.crs-card h2 { margin: 4px 0 0; }
+.crs-card p { margin: 0; }
+.crs-card .tt-custom-buttons { margin-top: auto; padding-top: 10px; }
+.crs-module h2 {
+    margin: 28px 0 12px;
+}
+.crs-lesson-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.crs-lesson-grid > li { display: flex; }
+.crs-lcard {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px;
+    border: 1px solid var(--tt-border);
+    border-radius: 16px;
+    background: var(--tt-surface);
+    color: var(--tt-text);
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.crs-lcard:hover { color: var(--tt-text); }
+.crs-lcard:focus-visible {
+    outline: 3px solid var(--tt-heading);
+    outline-offset: 3px;
+}
+.crs-lcard-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+.crs-lcard-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: var(--tt-panel);
+    color: var(--tt-heading);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.crs-course-icon { margin-bottom: 6px; font-size: 1.35rem; }
+.crs-lcard-id {
+    color: var(--tt-muted);
+    font-size: 0.85rem;
+}
+.crs-lcard-title {
+    color: var(--tt-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+.crs-lcard-sub {
+    color: var(--tt-muted);
+    font-size: 0.9rem;
+}
+.crs-lcard-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 10px;
+}
+.crs-lcard-foot .crs-badge { margin: 0; }
+.crs-lcard-time {
+    margin-left: auto;
+    color: var(--tt-muted);
+    font-size: 0.85rem;
+}
+.crs-completed .crs-lcard-icon, .crs-passed .crs-lcard-icon, .crs-mastered .crs-lcard-icon, .crs-skipped_by_test .crs-lcard-icon {
+    background: var(--tt-correct);
+    color: var(--tt-surface);
+}
+.crs-passed, .crs-mastered { border-color: var(--tt-correct); }
+.crs-lcard.crs-passed .crs-status, .crs-lcard.crs-mastered .crs-status {
+    border-color: var(--tt-correct);
+    color: var(--tt-correct);
+}
+@media (prefers-reduced-motion: reduce) {
+    .crs-card, .crs-lcard { transition: none; }
+    .crs-card:hover, .crs-lcard:hover { transform: none; }
+}
+
 /* ---------------------------------------------------------------- lesson typing board */
 .tt-page {
     --crs-ok-bg: #e3f6e8;

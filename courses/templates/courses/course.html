@@ -42,15 +42,34 @@
 
   {% for module in modules %}
     <section class="crs-module" aria-labelledby="module-{{ module.id }}">
-      <h2 id="module-{{ module.id }}">{{ module.id }}</h2>
-      <ol class="crs-lessons">
+      <h2 id="module-{{ module.id }}">{% if language == 'bn' %}মডিউল{% else %}Module{% endif %} {{ module.id }}</h2>
+      <ol class="crs-lesson-grid">
         {% for item in module.lessons %}
-          <li class="crs-lesson crs-{{ item.status }}">
-            <a href="{{ item.url }}"><span class="crs-id">{{ item.id }}</span> {{ item.title }}</a>
-            {% if item.translation %}<span class="tt-note" lang="{% if language == 'bn' %}en{% else %}bn{% endif %}">{{ item.translation }}</span>{% endif %}
-            <span class="crs-badge">{{ item.status_label }}</span>
-            {% if item.optional %}<span class="crs-badge">{% if language == 'bn' %}ঐচ্ছিক{% else %}Optional{% endif %}</span>{% endif %}
-            {% if item.kind == 'checkpoint' or item.kind == 'final_assessment' or item.kind == 'placement' %}<span class="crs-badge">{{ item.kind|cut:"_" }}</span>{% endif %}
+          <li>
+            <a class="crs-lcard crs-{{ item.status }}" href="{{ item.url }}">
+              <span class="crs-lcard-top">
+                <span class="crs-lcard-icon" aria-hidden="true">
+                  {% if item.status == 'mastered' %}<i class="fa-solid fa-star"></i>
+                  {% elif item.status == 'passed' or item.status == 'skipped_by_test' %}<i class="fa-solid fa-circle-check"></i>
+                  {% elif item.status == 'completed' %}<i class="fa-solid fa-check"></i>
+                  {% elif item.kind == 'placement' %}<i class="fa-solid fa-compass"></i>
+                  {% elif item.kind == 'checkpoint' %}<i class="fa-solid fa-flag-checkered"></i>
+                  {% elif item.kind == 'final_assessment' %}<i class="fa-solid fa-trophy"></i>
+                  {% else %}<i class="fa-solid fa-keyboard"></i>{% endif %}
+                </span>
+                <span class="crs-lcard-id">{{ item.id }}</span>
+              </span>
+              <span class="crs-lcard-title">{{ item.title }}</span>
+              {% if item.translation %}<span class="crs-lcard-sub" lang="{% if language == 'bn' %}en{% else %}bn{% endif %}">{{ item.translation }}</span>{% endif %}
+              <span class="crs-lcard-foot">
+                <span class="crs-badge crs-status">{{ item.status_label }}</span>
+                {% if item.optional %}<span class="crs-badge">{% if language == 'bn' %}ঐচ্ছিক{% else %}Optional{% endif %}</span>{% endif %}
+                {% if item.kind == 'checkpoint' %}<span class="crs-badge">{% if language == 'bn' %}যাচাই{% else %}Checkpoint{% endif %}</span>{% endif %}
+                {% if item.kind == 'final_assessment' %}<span class="crs-badge">{% if language == 'bn' %}চূড়ান্ত{% else %}Final{% endif %}</span>{% endif %}
+                {% if item.kind == 'placement' %}<span class="crs-badge">{% if language == 'bn' %}স্তর যাচাই{% else %}Placement{% endif %}</span>{% endif %}
+                <span class="crs-lcard-time">~{{ item.minutes }} {% if language == 'bn' %}মিনিট{% else %}min{% endif %}</span>
+              </span>
+            </a>
           </li>
         {% endfor %}
       </ol>
