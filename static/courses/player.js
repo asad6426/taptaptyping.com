@@ -45,6 +45,54 @@
     let practiceMs = 0;
     const results = [];
 
+    const PREFS_KEY = 'lessonPlayerPrefs';
+    const prefs = Object.assign({ keyboard: true, hands: true, sound: false, size: 1 }, (() => {
+        try { return JSON.parse(localStorage.getItem(PREFS_KEY) || '{}'); } catch (error) { return {}; }
+    })());
+    function savePrefs() {
+        try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (error) { /* kept for this visit */ }
+    }
+    const stage = $('typingStage');
+    const keyboardEl = $('keyboard');
+    const handsEl = $('hands');
+    const fingerHint = $('fingerHint');
+    const keyboard = window.LessonKeyboard && (keyboardEl || handsEl)
+        ? window.LessonKeyboard.create(keyboardEl, handsEl, config.language) : null;
+    const SIZES = ['crs-size-s', 'crs-size-m', 'crs-size-l'];
+    let audio = null;
+    let lastIncorrect = 0;
+
+    function beep() {
+        if (!prefs.sound) return;
+        try {
+            audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+            const osc = audio.createOscillator();
+            const gain = audio.createGain();
+            osc.frequency.value = 180;
+            gain.gain.setValueAtTime(0.08, audio.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.12);
+            osc.connect(gain).connect(audio.destination);
+            osc.start();
+            osc.stop(audio.currentTime + 0.12);
+        } catch (error) { /* no sound support */ }
+    }
+
+    function applyPrefs() {
+        if (keyboardEl) keyboardEl.hidden = !prefs.keyboard;
+        if (handsEl) handsEl.hidden = !prefs.hands;
+        if (fingerHint) fingerHint.hidden = !prefs.keyboard && !prefs.hands;
+        [['toggleKeyboard', prefs.keyboard], ['toggleHands', prefs.hands], ['toggleSound', prefs.sound]].forEach(([id, on]) => {
+            if ($(id)) $(id).setAttribute('aria-pressed', String(on));
+        });
+        stage.classList.remove(...SIZES);
+        stage.classList.add(SIZES[prefs.size] || SIZES[1]);
+    }
+
+    function showFocusHint() {
+        const hint = $('startHint');
+        if (hint) hint.hidden = !session || session.finished || document.activeElement === input;
+    }
+
     function now() {
         return performance.now();
     }
@@ -102,6 +150,12 @@
         display.replaceChildren(fragment);
         const current = display.querySelector('.current');
         if (current) current.scrollIntoView({ block: 'nearest' });
+        $('progressBar').style.width = Math.min(100, position / Math.max(session.target.length, 1) * 100) + '%';
+        if (keyboard) {
+            const hint = session.finished ? (keyboard.clear(), '') : keyboard.show(session.target[position]);
+            if (fingerHint) fingerHint.textContent = hint;
+        }
+        showFocusHint();
     }
 
     function updateStats() {
@@ -115,6 +169,7 @@
         }
         const live = session.results(now());
         $('liveAccuracy').textContent = live.attempts ? Math.round(live.accuracy) + '%' : '-';
+        $('liveSpeed').textContent = Math.round(config.locale === 'bn' ? live.cpm : live.wpm);
     }
 
     function startExercise() {
@@ -127,8 +182,10 @@
         composing = false;
         lastInput = null;
         activeMs = 0;
+        lastIncorrect = 0;
         counter.textContent = `${T.exercise} ${index + 1} ${T.of} ${config.items.length} · ${item.label}`;
         feedback.hidden = true;
+        summary.hidden = true;
         nextButton.hidden = true;
         skipButton.hidden = !item.optional;
         input.value = '';
@@ -147,6 +204,9 @@
             input.value = input.value.slice(0, -1);
         }
         session.input(input.value, time);
+        const incorrect = session.results(time).incorrectUnits;
+        if (incorrect > lastIncorrect) beep();
+        lastIncorrect = incorrect;
         if (session.startedAt !== null && tick === null && session.durationSec) {
             tick = setInterval(() => {
                 if (session.expire(now())) finishExercise();
@@ -298,7 +358,28 @@
         event.preventDefault();
         statusLine.textContent = T.paste;
     });
-    display.addEventListener('click', () => input.focus());
+    stage.addEventListener('click', (event) => {
+        if (!event.target.closest('button, a') && !input.disabled) input.focus({ preventScroll: true });
+    });
+    input.addEventListener('focus', showFocusHint);
+    input.addEventListener('blur', showFocusHint);
+    $('restartButton').addEventListener('click', () => {
+        if (index < config.items.length) startExercise();
+    });
+    [['toggleKeyboard', 'keyboard'], ['toggleHands', 'hands'], ['toggleSound', 'sound']].forEach(([id, key]) => {
+        if (!$(id)) return;
+        $(id).addEventListener('click', () => {
+            prefs[key] = !prefs[key];
+            savePrefs();
+            applyPrefs();
+        });
+    });
+    $('toggleSize').addEventListener('click', () => {
+        prefs.size = (prefs.size + 1) % SIZES.length;
+        savePrefs();
+        applyPrefs();
+    });
+    applyPrefs();
     document.addEventListener('visibilitychange', () => {
         if (!document.hidden && session && !session.finished && session.expire(now())) finishExercise();
         lastInput = null;
