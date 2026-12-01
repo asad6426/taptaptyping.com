@@ -1,0 +1,2590 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E1",
+  "lessons": [
+    {
+      "id": "E1-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "F, J and Space",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type f, j, Space accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E0-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:f",
+        "key:j",
+        "key: "
+      ],
+      "review_skills": [],
+      "allowed_characters": [
+        " ",
+        "f",
+        "j"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. f: left index finger; j: right index finger; Space: either thumb finger. Return to the home row after each key.",
+        "bn": "নতুন কী। f: বাম তর্জনী; j: ডান তর্জনী; Space: যেকোনো বুড়ো আঙুল। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-01-X1",
+          "type": "guided",
+          "text": "fff jjj jjj jj fff ff jf jf jf fjf jfj ff",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:fj"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 41,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-01-X2",
+          "type": "mixed",
+          "text": "fff jjj ffj jj jfj fjf fj ffj jj jjj fj jj jfj jjf",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 50,
+            "words": 14
+          }
+        },
+        {
+          "id": "E1-01-X3",
+          "type": "application",
+          "text": "fff jjj jfj jjj fff jf fj jf fff jf jf fj jfj fj jf fff",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-01-X4",
+          "type": "mini_check",
+          "text": "fff jjj jj jj fj jfj ffj fjf jf fj",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 34,
+            "text_units": 34,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-01-X5",
+          "type": "review",
+          "text": "fff jjj jj fff jf fj fj jf",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 26,
+            "text_units": 26,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-01-X5",
+        "fallback_lesson": "E0-03"
+      },
+      "next_lesson_ids": [
+        "E1-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "D and K",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type d, k accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:d",
+        "key:k"
+      ],
+      "review_skills": [
+        "key:f",
+        "key:j",
+        "key: "
+      ],
+      "allowed_characters": [
+        " ",
+        "d",
+        "f",
+        "j",
+        "k"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. d: left middle finger; k: right middle finger. Return to the home row after each key.",
+        "bn": "নতুন কী। d: বাম মধ্যমা; k: ডান মধ্যমা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-02-X1",
+          "type": "guided",
+          "text": "ddd kkk fk jd dfd kkj kkd kkf ddd kjk ddj dkd",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:dk"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 45,
+            "text_units": 45,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-02-X2",
+          "type": "mixed",
+          "text": "ddd fff jjj kkk ddj jkj jjd jf jf ddd dj fk kk fd",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 49,
+            "text_units": 49,
+            "words": 14
+          }
+        },
+        {
+          "id": "E1-02-X3",
+          "type": "application",
+          "text": "ddd kkk kj dj kk dj kkj kkj kkk kd kkd dfd jd ddd ddj kkf",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 57,
+            "text_units": 57,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-02-X4",
+          "type": "mini_check",
+          "text": "ddd kkk ddf ddd fd fd kk djd kkj kk",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 35,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-02-X5",
+          "type": "review",
+          "text": "ddd fff jjj kkk df kf jk fj",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 27,
+            "text_units": 27,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-02-X5",
+        "fallback_lesson": "E1-01"
+      },
+      "next_lesson_ids": [
+        "E1-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "S and L",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type s, l accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:s",
+        "key:l"
+      ],
+      "review_skills": [
+        "key:f",
+        "key:j",
+        "key: ",
+        "key:d",
+        "key:k"
+      ],
+      "allowed_characters": [
+        " ",
+        "d",
+        "f",
+        "j",
+        "k",
+        "l",
+        "s"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. s: left ring finger; l: right ring finger. Return to the home row after each key.",
+        "bn": "নতুন কী। s: বাম অনামিকা; l: ডান অনামিকা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-03-X1",
+          "type": "guided",
+          "text": "sss lll sss fl llj ss sds sf sds sss sss ks",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:sl"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-03-X2",
+          "type": "mixed",
+          "text": "ddd fff jjj kkk lll sss sj ffd ssl ssj fj ddd fl jjj",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 14
+          }
+        },
+        {
+          "id": "E1-03-X3",
+          "type": "application",
+          "text": "sss lll lsl fl dl sfs sks fs sd llj ld sj lk fs fl sks",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 54,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-03-X4",
+          "type": "mini_check",
+          "text": "sss lll sl lld ls ls jl ldl sk ls",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 33,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-03-X5",
+          "type": "review",
+          "text": "ddd fff jjj kkk lll sss dld ddj",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 31,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-03-X5",
+        "fallback_lesson": "E1-02"
+      },
+      "next_lesson_ids": [
+        "E1-04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-04",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "A and semicolon",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type a, ; accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:a",
+        "key:;"
+      ],
+      "review_skills": [
+        "key:f",
+        "key:j",
+        "key: ",
+        "key:d",
+        "key:k",
+        "key:s",
+        "key:l"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "f",
+        "j",
+        "k",
+        "l",
+        "s"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. a: left little finger; ;: right little finger. Return to the home row after each key.",
+        "bn": "নতুন কী। a: বাম কনিষ্ঠা; ;: ডান কনিষ্ঠা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-04-X1",
+          "type": "guided",
+          "text": "aaa aj aaj aa af aaa flask dad falls alas as fall",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:a;"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 49,
+            "text_units": 49,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-04-X2",
+          "type": "mixed",
+          "text": "alas dad flask lads salad a asks falls lad sad dads ads",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-04-X3",
+          "type": "application",
+          "text": "sad ads dads all falls salad lad asks lads dad alas a fall ask flask add",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 72,
+            "text_units": 72,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-04-X4",
+          "type": "mini_check",
+          "text": "lads flask alas salad all dads dad ask lad a",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 44,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-04-X5",
+          "type": "review",
+          "text": "salad fall lads as a alas asks sad",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 34,
+            "text_units": 34,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-04-X5",
+        "fallback_lesson": "E1-03"
+      },
+      "next_lesson_ids": [
+        "E1-05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-05",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Home row review",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [],
+      "review_skills": [
+        "key:f",
+        "key:j",
+        "key: ",
+        "key:d",
+        "key:k",
+        "key:s",
+        "key:l",
+        "key:a",
+        "key:;"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "f",
+        "j",
+        "k",
+        "l",
+        "s"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-05-X1",
+          "type": "guided",
+          "text": "all salad alas as lads sad dad ask flask asks fall add",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 54,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-05-X2",
+          "type": "mixed",
+          "text": "add ads as alas a sad dads lad all fall flask salad",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-05-X3",
+          "type": "application",
+          "text": "ask a dad lad salad all flask falls as alas fall sad ads dads lads asks",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 71,
+            "text_units": 71,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-05-X4",
+          "type": "mini_check",
+          "text": "flask dads fall lads all a as sad alas ask",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 42,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-05-X5",
+          "type": "review",
+          "text": "a dad dads asks fall add flask lad",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 34,
+            "text_units": 34,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-05-X5",
+        "fallback_lesson": "E1-04"
+      },
+      "next_lesson_ids": [
+        "E1-06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-06",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "G and H",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type g, h accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:g",
+        "key:h"
+      ],
+      "review_skills": [
+        "key:f",
+        "key:j",
+        "key: ",
+        "key:d",
+        "key:k",
+        "key:s",
+        "key:l",
+        "key:a",
+        "key:;"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "f",
+        "g",
+        "h",
+        "j",
+        "k",
+        "l",
+        "s"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. g: left index finger; h: right index finger. Return to the home row after each key.",
+        "bn": "নতুন কী। g: বাম তর্জনী; h: ডান তর্জনী। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-06-X1",
+          "type": "guided",
+          "text": "ggg hhh sh hj jh hfh has glass glad flag ash half",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:gh"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 49,
+            "text_units": 49,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-06-X2",
+          "type": "mixed",
+          "text": "lads gas ask flag glass flask alas salad dads hash had hall",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-06-X3",
+          "type": "application",
+          "text": "gas ash hash has half flag glad dash had glass shall hall flash lash glass half",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 79,
+            "text_units": 79,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-06-X4",
+          "type": "mini_check",
+          "text": "glass gas ash has had flag glad hash flash shall",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 48,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-06-X5",
+          "type": "review",
+          "text": "asks dad fall ads add sad a all",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 31,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-06-X5",
+        "fallback_lesson": "E1-05"
+      },
+      "next_lesson_ids": [
+        "E1-07"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-07",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "E and I",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type e, i accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:e",
+        "key:i"
+      ],
+      "review_skills": [
+        "key:j",
+        "key: ",
+        "key:d",
+        "key:k",
+        "key:s",
+        "key:l",
+        "key:a",
+        "key:;",
+        "key:g",
+        "key:h"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "s"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. e: left middle finger; i: right middle finger. Return to the home row after each key.",
+        "bn": "নতুন কী। e: বাম মধ্যমা; i: ডান মধ্যমা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-07-X1",
+          "type": "guided",
+          "text": "eee iii iij ih ihi iid field leg hill idea high age",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:ei"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-07-X2",
+          "type": "mixed",
+          "text": "did kids hash said glass flask dial safe if sail dish salad",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-07-X3",
+          "type": "application",
+          "text": "life head did feel side see lead if dish dial hill sail file egg leg high",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 73,
+            "text_units": 73,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-07-X4",
+          "type": "mini_check",
+          "text": "seed like is sea sell lake hide fish fill kid",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 45,
+            "text_units": 45,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-07-X5",
+          "type": "review",
+          "text": "lads seed had less lash glad fall sell",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 38,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-07-X5",
+        "fallback_lesson": "E1-06"
+      },
+      "next_lesson_ids": [
+        "E1-08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-08",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "R and U",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type r, u accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:r",
+        "key:u"
+      ],
+      "review_skills": [
+        "key:d",
+        "key:k",
+        "key:s",
+        "key:l",
+        "key:a",
+        "key:;",
+        "key:g",
+        "key:h",
+        "key:e",
+        "key:i"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "r",
+        "s",
+        "u"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. r: left index finger; u: right index finger. Return to the home row after each key.",
+        "bn": "নতুন কী। r: বাম তর্জনী; u: ডান তর্জনী। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-08-X1",
+          "type": "guided",
+          "text": "rrr uuu rrg uuu rri uuj red fear her girl hug sir",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:ru"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 49,
+            "text_units": 49,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-08-X2",
+          "type": "mixed",
+          "text": "add grass lads sure lash hill fear red ash side idea far",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 56,
+            "text_units": 56,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-08-X3",
+          "type": "application",
+          "text": "sure dark fresh sir fire far jug hard hug ride rule use grass rush fear jar",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 75,
+            "text_units": 75,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-08-X4",
+          "type": "mini_check",
+          "text": "large air dear ear dug free dress full rug hair",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-08-X5",
+          "type": "review",
+          "text": "ear kid full lid flag flask us dear",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 35,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-08-X5",
+        "fallback_lesson": "E1-07"
+      },
+      "next_lesson_ids": [
+        "E1-09"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-09",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Review: home row with E, I, R, U, G, H",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-08"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [],
+      "review_skills": [
+        "key:s",
+        "key:l",
+        "key:a",
+        "key:;",
+        "key:g",
+        "key:h",
+        "key:e",
+        "key:i",
+        "key:r",
+        "key:u"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "r",
+        "s",
+        "u"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-09-X1",
+          "type": "guided",
+          "text": "hard feel dads dish has air flask lad real laugh free asks",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-09-X2",
+          "type": "mixed",
+          "text": "grass red sell egg high sugar safe dial fear has said all",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 57,
+            "text_units": 57,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-09-X3",
+          "type": "application",
+          "text": "had leg like air ear sail ads rug side lid asks age a far flag jug",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-09-X4",
+          "type": "mini_check",
+          "text": "rush desk read life glass dear gas hall girl field",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 50,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-09-X5",
+          "type": "review",
+          "text": "fill hair use ash gas lads dad us",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 33,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-09-X5",
+        "fallback_lesson": "E1-08"
+      },
+      "next_lesson_ids": [
+        "E1-10"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-10",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "T and Y",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type t, y accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-09"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:t",
+        "key:y"
+      ],
+      "review_skills": [
+        "key:s",
+        "key:l",
+        "key:a",
+        "key:;",
+        "key:g",
+        "key:h",
+        "key:e",
+        "key:i",
+        "key:r",
+        "key:u"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "r",
+        "s",
+        "t",
+        "u",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. t: left index finger; y: right index finger. Return to the home row after each key.",
+        "bn": "নতুন কী। t: বাম তর্জনী; y: ডান তর্জনী। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-10-X1",
+          "type": "guided",
+          "text": "ttt yyy trt te tg tdt first great take true seat ready",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:ty"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 54,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-10-X2",
+          "type": "mixed",
+          "text": "study feet asks fast lead hash there sir gift sky test yes",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-10-X3",
+          "type": "application",
+          "text": "key east start gate tell heart tree there art little yet eat late great left fast",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 81,
+            "text_units": 81,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-10-X4",
+          "type": "mini_check",
+          "text": "tail dry heat salt right tall stay letter fruit try",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-10-X5",
+          "type": "review",
+          "text": "talk their flask heat ads all ask rest",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 38,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-10-X5",
+        "fallback_lesson": "E1-09"
+      },
+      "next_lesson_ids": [
+        "E1-11"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-11",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "W and O",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type w, o accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-10"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "key:w",
+        "key:o"
+      ],
+      "review_skills": [
+        "key:a",
+        "key:;",
+        "key:g",
+        "key:h",
+        "key:e",
+        "key:i",
+        "key:r",
+        "key:u",
+        "key:t",
+        "key:y"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. w: left ring finger; o: right ring finger. Return to the home row after each key.",
+        "bn": "নতুন কী। w: বাম অনামিকা; o: ডান অনামিকা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E1-11-X1",
+          "type": "guided",
+          "text": "www ooo oyo ow www hw way so yellow wall always lot",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:wo"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-11-X2",
+          "type": "mixed",
+          "text": "yes jug hide out show last while key day ash dog did",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-11-X3",
+          "type": "application",
+          "text": "where wash walk took other white door hour lot today world floor few loud together yellow",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 89,
+            "text_units": 89,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-11-X4",
+          "type": "mini_check",
+          "text": "of our why well who look too week with those",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 44,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-11-X5",
+          "type": "review",
+          "text": "read after with the kids or side egg",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-11-X5",
+        "fallback_lesson": "E1-10"
+      },
+      "next_lesson_ids": [
+        "E1-12"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E1-12",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E1",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Keyboard foundation checkpoint",
+      "title_translation": null,
+      "level": "beginner",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-11"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [],
+      "review_skills": [
+        "key:g",
+        "key:h",
+        "key:e",
+        "key:i",
+        "key:r",
+        "key:u",
+        "key:t",
+        "key:y",
+        "key:w",
+        "key:o"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Checkpoint. Type each exercise carefully. Aim for accuracy, not speed.",
+        "bn": "চেকপয়েন্ট। প্রতিটি অনুশীলন সাবধানে টাইপ করুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E1-12-X1",
+          "type": "guided",
+          "text": "fruit good salad fill feet last hill falls should area house other",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-12-X2",
+          "type": "mixed",
+          "text": "still field dear saw dash talk off rush fresh her girl half",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E1-12-X3",
+          "type": "application",
+          "text": "ago work stay wall dark should rug fish kids dad side rule take its heat flat",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 77,
+            "text_units": 77,
+            "words": 16
+          }
+        },
+        {
+          "id": "E1-12-X4",
+          "type": "mini_check",
+          "text": "write jar while after had do out ear salt here",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 46,
+            "text_units": 46,
+            "words": 10
+          }
+        },
+        {
+          "id": "E1-12-X5",
+          "type": "review",
+          "text": "year horse show to lads your us real",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "E1-12-X3",
+          "E1-12-X4"
+        ]
+      },
+      "pass_rules": {
+        "profile": "beginner",
+        "min_accuracy": 0.9,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null,
+        "note": "Very short beginner checks use a lower bar, because one slip in 20 units is already 5%."
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E1-12-X5",
+        "fallback_lesson": "E1-11"
+      },
+      "next_lesson_ids": [
+        "E2-01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E1"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

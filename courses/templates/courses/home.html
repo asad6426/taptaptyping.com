@@ -1,0 +1,40 @@
+{% extends "base2.html" %}
+{% load static %}
+{% block title %}Typing Lessons in English and Bangla | TapTapTyping{% endblock %}
+{% block meta_description %}Step-by-step typing courses in English and Bangla, with progress tracking and a short daily plan.{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'typingtest/typing.css' %}"><link rel="stylesheet" href="{% static 'courses/courses.css' %}">{% endblock %}
+
+{% block content %}
+<main class="tt-page">
+  <h1>Typing Lessons</h1>
+  <p class="tt-intro">Choose a course. Each lesson takes about 3 to 5 minutes. Accuracy comes first, and speed follows.</p>
+  <p class="tt-intro" lang="bn">একটি কোর্স বেছে নিন। প্রতিটি পাঠে প্রায় ৩ থেকে ৫ মিনিট লাগে। আগে নির্ভুলতা, তারপর গতি।</p>
+
+  <div class="crs-cards">
+    {% for card in cards %}
+      <section class="crs-card" lang="{{ card.language }}" aria-labelledby="course-{{ card.slug }}">
+        <h2 id="course-{{ card.slug }}">{{ card.name }}</h2>
+        <p class="tt-note" lang="{% if card.language == 'bn' %}en{% else %}bn{% endif %}">{{ card.name_other }}</p>
+        <p>{{ card.summary }}</p>
+        <p class="crs-meta">{{ card.lessons }} {% if card.language == 'bn' %}টি পাঠ{% else %}lessons{% endif %}</p>
+        {% if card.dashboard %}
+          <p class="crs-meta">
+            {% if card.language == 'bn' %}সম্পন্ন {{ card.dashboard.counts.completed }} · উত্তীর্ণ {{ card.dashboard.counts.passed }} · আয়ত্ত {{ card.dashboard.counts.mastered }}
+            {% else %}Completed {{ card.dashboard.counts.completed }} · Passed {{ card.dashboard.counts.passed }} · Mastered {{ card.dashboard.counts.mastered }}{% endif %}
+          </p>
+          {% if card.resume %}<a class="tt-button" href="{{ card.resume_url }}">{% if card.language == 'bn' %}চালিয়ে যান: {% else %}Continue: {% endif %}{{ card.resume.title }}</a>{% endif %}
+        {% endif %}
+        <div class="tt-custom-buttons">
+          <a class="tt-button{% if card.dashboard %} tt-secondary{% endif %}" href="{% url 'courses:course' card.slug %}">{% if card.language == 'bn' %}কোর্স দেখুন{% else %}Open the course{% endif %}</a>
+          <a class="tt-button tt-secondary" href="{% url 'courses:plan' card.slug %}">{% if card.language == 'bn' %}আজকের পরিকল্পনা{% else %}Today's Plan{% endif %}</a>
+        </div>
+      </section>
+    {% endfor %}
+  </div>
+
+  <h2>Which Bangla course?</h2>
+  <p>If you are new to typing Bangla, choose <strong>Bangla: learn to write</strong>. It teaches letters, vowel signs and conjuncts in order, and works with any phonetic input method. It shows what to write, not which keys to press, so check your input method's own guide for the keys. If you already type Bangla, choose the fluency course.</p>
+  <p class="tt-note">Not sure? Each course starts with a short placement check that suggests where to begin. Sign in to save your progress; without an account it stays in this browser.</p>
+  <p class="tt-note"><a href="{% url 'typingLession' %}">The classic lesson map</a> is still available.</p>
+</main>
+{% endblock %}

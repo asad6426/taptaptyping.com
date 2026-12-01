@@ -1,0 +1,3812 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E2",
+  "lessons": [
+    {
+      "id": "E2-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "V and N",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type v, n accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E1-12"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:v",
+        "key:n"
+      ],
+      "review_skills": [
+        "key:g",
+        "key:h",
+        "key:e",
+        "key:i",
+        "key:r",
+        "key:u",
+        "key:t",
+        "key:y",
+        "key:w",
+        "key:o"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. v: left index finger; n: right index finger. Return to the home row after each key.",
+        "bn": "নতুন কী। v: বাম তর্জনী; n: ডান তর্জনী। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-01-X1",
+          "type": "guided",
+          "text": "vvv nnn viv vg ndn vov garden window again green knew near",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:vn"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-01-X2",
+          "type": "mixed",
+          "text": "fur father today look way fresh as fun dug away snow island",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-01-X3",
+          "type": "application",
+          "text": "very win snow five know every near even thank young live rain thing island drink no",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 83,
+            "text_units": 83,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-01-X4",
+          "type": "mini_check",
+          "text": "around end any dinner night run need ground gave answer",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-01-X5",
+          "type": "review",
+          "text": "tell hide age ago little early hat asks",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 39,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-01-X5",
+        "fallback_lesson": "E1-12"
+      },
+      "next_lesson_ids": [
+        "E2-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "C and M",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type c, m accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:c",
+        "key:m"
+      ],
+      "review_skills": [
+        "key:e",
+        "key:i",
+        "key:r",
+        "key:u",
+        "key:t",
+        "key:y",
+        "key:w",
+        "key:o",
+        "key:v",
+        "key:n"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. c: left middle finger; m: right index finger. Return to the home row after each key.",
+        "bn": "নতুন কী। c: বাম মধ্যমা; m: ডান তর্জনী। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-02-X1",
+          "type": "guided",
+          "text": "ccc mmm mvm cct mr ccm am rock family country summer change",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:cm"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-02-X2",
+          "type": "mixed",
+          "text": "again or river most east music from out floor milk an two",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 57,
+            "text_units": 57,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-02-X3",
+          "type": "application",
+          "text": "meet farm game cake many from cold catch act such kitchen cow corn clean mind small",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 83,
+            "text_units": 83,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-02-X4",
+          "type": "mini_check",
+          "text": "close may swim smile money some cook mean same fact",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-02-X5",
+          "type": "review",
+          "text": "where door sea left mother coat key gave",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 40,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-02-X5",
+        "fallback_lesson": "E2-01"
+      },
+      "next_lesson_ids": [
+        "E2-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Review: V, N, C, M",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:r",
+        "key:u",
+        "key:t",
+        "key:y",
+        "key:w",
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-03-X1",
+          "type": "guided",
+          "text": "like go sister why many sand week their soon girl ash glass",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-03-X2",
+          "type": "mixed",
+          "text": "could wide who smile dark clear eye together ride moon sound he",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 63,
+            "text_units": 63,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-03-X3",
+          "type": "application",
+          "text": "ten teach our knew new all were soon read watch her its very one sand country",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 77,
+            "text_units": 77,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-03-X4",
+          "type": "mini_check",
+          "text": "now take head cloud took are shall dad yet said",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-03-X5",
+          "type": "review",
+          "text": "stay lot night salt again mother gold talk",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 42,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-03-X5",
+        "fallback_lesson": "E2-02"
+      },
+      "next_lesson_ids": [
+        "E2-04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-04",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Q and P",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type q, p accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:q",
+        "key:p"
+      ],
+      "review_skills": [
+        "key:r",
+        "key:u",
+        "key:t",
+        "key:y",
+        "key:w",
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. q: left little finger; p: right little finger. Return to the home row after each key.",
+        "bn": "নতুন কী। q: বাম কনিষ্ঠা; p: ডান কনিষ্ঠা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-04-X1",
+          "type": "guided",
+          "text": "qqq ppp pkp aq mp qq please soup plan page stop deep",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:qp"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-04-X2",
+          "type": "mixed",
+          "text": "loud real sad tree salad together dish should were field care wait",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-04-X3",
+          "type": "application",
+          "text": "pen people map plant past place poor quiet copy jump point sleep party pass happy up",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 84,
+            "text_units": 84,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-04-X4",
+          "type": "mini_check",
+          "text": "put simple post shop paint open play picture trip paper",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-04-X5",
+          "type": "review",
+          "text": "year fact may kind our life ship duck",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-04-X5",
+        "fallback_lesson": "E2-03"
+      },
+      "next_lesson_ids": [
+        "E2-05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-05",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "B",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type b accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:b"
+      ],
+      "review_skills": [
+        "key:t",
+        "key:y",
+        "key:w",
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "y"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. b: left index finger. Return to the home row after each key.",
+        "bn": "নতুন কী। b: বাম তর্জনী। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-05-X1",
+          "type": "guided",
+          "text": "bbb bn bdb bi bbt be break bus boy beat blue bag",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:b"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 48,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-05-X2",
+          "type": "mixed",
+          "text": "ready table been north sell foot gate true ash goal flask feet",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 62,
+            "text_units": 62,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-05-X3",
+          "type": "application",
+          "text": "black bank boy bag been better bread be body about blue number best job being book",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 82,
+            "text_units": 82,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-05-X4",
+          "type": "mini_check",
+          "text": "but before bad bring big begin bell brown by build",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 50,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-05-X5",
+          "type": "review",
+          "text": "very lot tail care hat end brown king",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-05-X5",
+        "fallback_lesson": "E2-04"
+      },
+      "next_lesson_ids": [
+        "E2-06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-06",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "X and Z",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type x, z accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:x",
+        "key:z"
+      ],
+      "review_skills": [
+        "key:y",
+        "key:w",
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. x: left ring finger; z: left little finger. Return to the home row after each key.",
+        "bn": "নতুন কী। x: বাম অনামিকা; z: বাম কনিষ্ঠা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-06-X1",
+          "type": "guided",
+          "text": "xxx zzz zzw zmz zzy sz zez zjz xxs zh xu ux",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:xz"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-06-X2",
+          "type": "mixed",
+          "text": ";;; aaa bbb ccc ddd eee fff ggg hhh iii jjj kkk lll mmm",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 14
+          }
+        },
+        {
+          "id": "E2-06-X3",
+          "type": "application",
+          "text": "xxx zzz xxs zx xxq dz xb zzb xu xf xxn xtx xxd xux zaz dx save story near girl",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 78,
+            "text_units": 78,
+            "words": 20
+          }
+        },
+        {
+          "id": "E2-06-X4",
+          "type": "mini_check",
+          "text": "xxx zzz xu xxt xxk xt ze xex qz uz",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 34,
+            "text_units": 34,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-06-X5",
+          "type": "review",
+          "text": ";;; aaa bbb ccc ddd eee fff ggg",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 31,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-06-X5",
+        "fallback_lesson": "E2-05"
+      },
+      "next_lesson_ids": [
+        "E2-07"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-07",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Full alphabet review",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b",
+        "key:x",
+        "key:z"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-07-X1",
+          "type": "guided",
+          "text": "on still begin south look drive north stay for ask sad that",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-07-X2",
+          "type": "mixed",
+          "text": "clean alas end dream care flat drink grass together spell in ran",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-07-X3",
+          "type": "application",
+          "text": "how two mean by fact kitchen teach earth there turn had we sky write fear flash",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 79,
+            "text_units": 79,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-07-X4",
+          "type": "mini_check",
+          "text": "sister laugh you seven have copy home four fried does",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 53,
+            "text_units": 53,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-07-X5",
+          "type": "review",
+          "text": "quiet fun dress man so often bank low",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-07-X5",
+        "fallback_lesson": "E2-06"
+      },
+      "next_lesson_ids": [
+        "E2-08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-08",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Left-hand words",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b",
+        "key:x",
+        "key:z"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-08-X1",
+          "type": "guided",
+          "text": "few east test get card red dad street gate are start case",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 57,
+            "text_units": 57,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-08-X2",
+          "type": "mixed",
+          "text": "glad milk sell kids dash every meal very should heat blue lad",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-08-X3",
+          "type": "application",
+          "text": "save free west test ear act add red fear great ads saw dress card eat were",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 74,
+            "text_units": 74,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-08-X4",
+          "type": "mini_check",
+          "text": "be at best gave wear face bad ever set star",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-08-X5",
+          "type": "review",
+          "text": "duck above flash game her head spring each",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 42,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-08-X5",
+        "fallback_lesson": "E2-07"
+      },
+      "next_lesson_ids": [
+        "E2-09"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-09",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Right-hand words",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-08"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b",
+        "key:x",
+        "key:z"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-09-X1",
+          "type": "guided",
+          "text": "my moon no you only hill up noon lion pool pull him",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-09-X2",
+          "type": "mixed",
+          "text": "winter back sign life are fun eat lash dads soft meal front",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-09-X3",
+          "type": "application",
+          "text": "oil look on join hill only moon pool lion jump milk noon my in you him",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 70,
+            "text_units": 70,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-09-X4",
+          "type": "mini_check",
+          "text": "milk him oil moon jump noon no up my lion",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 41,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-09-X5",
+          "type": "review",
+          "text": "sing learn money too start word tiny woman",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 42,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-09-X5",
+        "fallback_lesson": "E2-08"
+      },
+      "next_lesson_ids": [
+        "E2-10"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-10",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Alternating hands",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-09"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b",
+        "key:x",
+        "key:z"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-10-X1",
+          "type": "guided",
+          "text": "goal rug dog for sit rock got sign rush she air duck",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-10-X2",
+          "type": "mixed",
+          "text": "wash rain bread grass box sing of garden flat will strong set",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-10-X3",
+          "type": "application",
+          "text": "pen may six cow she end pay them did they box with wish field such sir",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 70,
+            "text_units": 70,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-10-X4",
+          "type": "mini_check",
+          "text": "then eye and rich key work land but aid both",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 44,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-10-X5",
+          "type": "review",
+          "text": "well yes open work dear bag meet close",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 38,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-10-X5",
+        "fallback_lesson": "E2-09"
+      },
+      "next_lesson_ids": [
+        "E2-11"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-11",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Top-row reaches",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-10"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b",
+        "key:x",
+        "key:z"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-11-X1",
+          "type": "guided",
+          "text": "our four brown south river every out color hope eat never eye",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-11-X2",
+          "type": "mixed",
+          "text": "about hot eat keep world too jar few also stay seat build",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 57,
+            "text_units": 57,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-11-X3",
+          "type": "application",
+          "text": "town until quite street run cow flower trip country are very front copy red into money",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 86,
+            "text_units": 86,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-11-X4",
+          "type": "mini_check",
+          "text": "short way these mother apple sit step art open those",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-11-X5",
+          "type": "review",
+          "text": "left such heat pick aid always asks on",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 38,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-11-X5",
+        "fallback_lesson": "E2-10"
+      },
+      "next_lesson_ids": [
+        "E2-12"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-12",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Bottom-row reaches",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "review",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-11"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b",
+        "key:x",
+        "key:z"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Review the keys you know. Keep your fingers on the home row and type at an even pace.",
+        "bn": "জানা কীগুলো আবার অনুশীলন করুন। আঙুল হোম রো-তে রেখে সমান গতিতে টাইপ করুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-12-X1",
+          "type": "guided",
+          "text": "move bank moon can woman evening began seven money once even morning",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 68,
+            "text_units": 68,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-12-X2",
+          "type": "mixed",
+          "text": "dads white took always yes right few beat red spring come gift",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 62,
+            "text_units": 62,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-12-X3",
+          "type": "application",
+          "text": "much never dance began many catch come nice box mean move bank seven corn black moon",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 84,
+            "text_units": 84,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-12-X4",
+          "type": "mini_check",
+          "text": "nine back mind above man bring came being brown been",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-12-X5",
+          "type": "review",
+          "text": "lash less try rush watch earth floor dug",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 40,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-12-X5",
+        "fallback_lesson": "E2-11"
+      },
+      "next_lesson_ids": [
+        "E2-13"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-13",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Capital letters with the right Shift",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type Q, W, E, R, T, A, S, D, F, G, Z, X, C, V, B accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-12"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:Q",
+        "key:W",
+        "key:E",
+        "key:R",
+        "key:T",
+        "key:A",
+        "key:S",
+        "key:D",
+        "key:F",
+        "key:G",
+        "key:Z",
+        "key:X",
+        "key:C",
+        "key:V",
+        "key:B"
+      ],
+      "review_skills": [
+        "key:o",
+        "key:v",
+        "key:n",
+        "key:c",
+        "key:m",
+        "key:q",
+        "key:p",
+        "key:b",
+        "key:x",
+        "key:z"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "V",
+        "W",
+        "X",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Hold the right Shift key with your little finger, then press the letter with the other hand.",
+        "bn": "ডান Shift কনিষ্ঠা দিয়ে চেপে ধরুন, তারপর অন্য হাত দিয়ে অক্ষরটি চাপুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-13-X1",
+          "type": "guided",
+          "text": "Qq Ww Ee Rr Tt Aa Ss Dd Ff Gg",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:QWERTASDFGZXCVB"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 29,
+            "text_units": 29,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-13-X2",
+          "type": "mixed",
+          "text": "Fall Dial Wear Sugar Ran Even Go Today Smile Tea",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 48,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-13-X3",
+          "type": "application",
+          "text": "Rain she Duck street Want much Find write Deep am Round garden Soon yet Sir learn",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 81,
+            "text_units": 81,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-13-X4",
+          "type": "mini_check",
+          "text": "Bring Cook We Quite Where Slow Without Than",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 8
+          }
+        },
+        {
+          "id": "E2-13-X5",
+          "type": "review",
+          "text": "top fried as pull bear dial hill toy",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-13-X5",
+        "fallback_lesson": "E2-12"
+      },
+      "next_lesson_ids": [
+        "E2-14"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-14",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Capital letters with the left Shift",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type Y, U, I, O, P, H, J, K, L, N, M accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-13"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:Y",
+        "key:U",
+        "key:I",
+        "key:O",
+        "key:P",
+        "key:H",
+        "key:J",
+        "key:K",
+        "key:L",
+        "key:N",
+        "key:M"
+      ],
+      "review_skills": [
+        "key:A",
+        "key:S",
+        "key:D",
+        "key:F",
+        "key:G",
+        "key:Z",
+        "key:X",
+        "key:C",
+        "key:V",
+        "key:B"
+      ],
+      "allowed_characters": [
+        " ",
+        ";",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Hold the left Shift key with your little finger, then press the letter with the other hand.",
+        "bn": "বাম Shift কনিষ্ঠা দিয়ে চেপে ধরুন, তারপর অন্য হাত দিয়ে অক্ষরটি চাপুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-14-X1",
+          "type": "guided",
+          "text": "Yy Uu Ii Oo Pp Hh Jj Kk Ll Nn",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:YUIOPHJKLNM"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 29,
+            "text_units": 29,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-14-X2",
+          "type": "mixed",
+          "text": "Out Hill Kid Please Lads Her Man Make Hard Late",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 10
+          }
+        },
+        {
+          "id": "E2-14-X3",
+          "type": "application",
+          "text": "Hide spend Hug duck Look quiet Line lash Me draw Up send Or bread Made last",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 75,
+            "text_units": 75,
+            "words": 16
+          }
+        },
+        {
+          "id": "E2-14-X4",
+          "type": "mini_check",
+          "text": "Picture Use No Our Heart His Old You",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 8
+          }
+        },
+        {
+          "id": "E2-14-X5",
+          "type": "review",
+          "text": "dad said full late them an warm carry",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-14-X5",
+        "fallback_lesson": "E2-13"
+      },
+      "next_lesson_ids": [
+        "E2-15"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-15",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Full stop and comma",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type ., , accurately",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-14"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "key:.",
+        "key:,"
+      ],
+      "review_skills": [
+        "key:U",
+        "key:I",
+        "key:O",
+        "key:P",
+        "key:H",
+        "key:J",
+        "key:K",
+        "key:L",
+        "key:N",
+        "key:M"
+      ],
+      "allowed_characters": [
+        " ",
+        ",",
+        ".",
+        ";",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "New keys. .: right ring finger; ,: right middle finger. Return to the home row after each key.",
+        "bn": "নতুন কী। .: ডান অনামিকা; ,: ডান মধ্যমা। প্রতিটি কী চাপার পর আঙুল হোম রো-তে ফিরিয়ে আনুন।"
+      },
+      "exercises": [
+        {
+          "id": "E2-15-X1",
+          "type": "guided",
+          "text": ". , . , Sit. Run, then rest. We sat, then we ate.",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:.,"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 49,
+            "text_units": 49,
+            "words": 13
+          }
+        },
+        {
+          "id": "E2-15-X2",
+          "type": "mixed",
+          "text": "book part live even father far if hat sat dish leg both",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-15-X3",
+          "type": "application",
+          "text": "We pack a map, a hat, and some fruit. Then we walk to the lake.",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 63,
+            "text_units": 63,
+            "words": 15
+          }
+        },
+        {
+          "id": "E2-15-X4",
+          "type": "mini_check",
+          "text": "The shop is open. Bring milk, rice, and salt.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 45,
+            "text_units": 45,
+            "words": 9
+          }
+        },
+        {
+          "id": "E2-15-X5",
+          "type": "review",
+          "text": "rain stop west one here arm other color",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 39,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-15-X5",
+        "fallback_lesson": "E2-14"
+      },
+      "next_lesson_ids": [
+        "E2-16"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E2-16",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E2",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Full alphabet checkpoint",
+      "title_translation": null,
+      "level": "beginner_plus",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "Consolidate the keys learned so far",
+        "Return to the home row after each reach"
+      ],
+      "prerequisites": [
+        "E2-15"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "key:O",
+        "key:P",
+        "key:H",
+        "key:J",
+        "key:K",
+        "key:L",
+        "key:N",
+        "key:M",
+        "key:.",
+        "key:,"
+      ],
+      "allowed_characters": [
+        " ",
+        ",",
+        ".",
+        ";",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Checkpoint. Type each exercise carefully. Aim for accuracy, not speed.",
+        "bn": "চেকপয়েন্ট। প্রতিটি অনুশীলন সাবধানে টাইপ করুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E2-16-X1",
+          "type": "guided",
+          "text": "write is grass here lot falls fish back of summer these mind",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-16-X2",
+          "type": "mixed",
+          "text": "kind to store miss big wish field fall dress bus over world",
+          "bank_ref": null,
+          "skill_targets": [
+            "keys:known"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-16-X3",
+          "type": "application",
+          "text": "Jamal and Sara plant seeds in the garden. The rain helps them grow.",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 67,
+            "text_units": 67,
+            "words": 13
+          }
+        },
+        {
+          "id": "E2-16-X4",
+          "type": "mini_check",
+          "text": "Five quick zebras jump over the box. Lucy writes a long letter.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 63,
+            "text_units": 63,
+            "words": 12
+          }
+        },
+        {
+          "id": "E2-16-X5",
+          "type": "review",
+          "text": "break sir idea noon talk much ask plant",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 39,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "E2-16-X3",
+          "E2-16-X4"
+        ]
+      },
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E2-16-X5",
+        "fallback_lesson": "E2-15"
+      },
+      "next_lesson_ids": [
+        "E3-01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "restricted_keys",
+        "E2"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

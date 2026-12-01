@@ -329,3 +329,12 @@ test('A base letter left without its accent is still a mistake', () => {
     assert.equal(session.results(100).correctUnits, 1);
     assert.equal(session.results(100).accuracy, 50);
 });
+
+test('Attempts and errors are counted for each target unit', () => {
+    const session = new TypingSession({ target: 'abab', locale: 'en' });
+    session.input('a', 0);
+    session.input('ax', 100);
+    session.input('a', 200);
+    session.input('abab', 300);
+    assert.deepEqual(session.unitStats(), { a: [2, 0], b: [3, 1] });
+});

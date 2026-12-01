@@ -1,0 +1,60 @@
+{% extends "base2.html" %}
+{% load static %}
+{% block title %}{{ name }} | TapTapTyping{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'typingtest/typing.css' %}"><link rel="stylesheet" href="{% static 'courses/courses.css' %}">{% endblock %}
+
+{% block content %}
+<main class="tt-page" lang="{{ language }}">
+  <p class="tt-note"><a href="{% url 'courses:home' %}">{% if language == 'bn' %}← সব কোর্স{% else %}← All courses{% endif %}</a></p>
+  <h1>{{ name }}</h1>
+  <p class="tt-intro">{{ summary }}</p>
+
+  <div class="crs-actions">
+    {% if resume %}<a class="tt-button" href="{{ resume_url }}">{% if language == 'bn' %}চালিয়ে যান: {% else %}Continue: {% endif %}{{ resume.title }}</a>{% endif %}
+    <a class="tt-button tt-secondary" href="{{ plan_url }}">{% if language == 'bn' %}আজকের পরিকল্পনা (৫ মিনিট){% else %}Today's Plan (5 minutes){% endif %}</a>
+    <a class="tt-button tt-secondary" href="{{ placement_url }}">{% if language == 'bn' %}স্তর যাচাই{% else %}Placement check{% endif %}</a>
+  </div>
+
+  {% if dashboard %}
+  <section class="crs-dashboard" aria-labelledby="progressHeading">
+    <h2 id="progressHeading">{% if language == 'bn' %}আপনার অগ্রগতি{% else %}Your progress{% endif %}</h2>
+    <dl class="crs-dl">
+      <div><dt>{% if language == 'bn' %}সম্পন্ন{% else %}Completed{% endif %}</dt><dd>{{ dashboard.counts.completed }} / {{ dashboard.total }}</dd></div>
+      <div><dt>{% if language == 'bn' %}উত্তীর্ণ{% else %}Passed{% endif %}</dt><dd>{{ dashboard.counts.passed }}</dd></div>
+      <div><dt>{% if language == 'bn' %}আয়ত্ত{% else %}Mastered{% endif %}</dt><dd>{{ dashboard.counts.mastered }}</dd></div>
+      <div><dt>{% if language == 'bn' %}এই সপ্তাহের অনুশীলনের দিন{% else %}Practice days this week{% endif %}</dt><dd>{{ dashboard.days_this_week }}</dd></div>
+      <div><dt>{% if language == 'bn' %}এই সপ্তাহের সক্রিয় মিনিট{% else %}Active minutes this week{% endif %}</dt><dd>{{ dashboard.active_minutes_this_week }}</dd></div>
+    </dl>
+    {% if dashboard.trend %}
+      <p>{% if language == 'bn' %}নির্ভুলতা: আগের ১০টি অনুশীলনে {{ dashboard.trend.accuracy_before }}%, সর্বশেষ ১০টিতে {{ dashboard.trend.accuracy_after }}%।{% else %}Accuracy: {{ dashboard.trend.accuracy_before }}% over the 10 exercises before, {{ dashboard.trend.accuracy_after }}% over the last 10.{% endif %}</p>
+    {% else %}
+      <p class="tt-note">{% if language == 'bn' %}তুলনা করার মতো যথেষ্ট অনুশীলন এখনো হয়নি।{% else %}Not enough practice yet to show a trend.{% endif %}</p>
+    {% endif %}
+    {% if dashboard.weak_skills %}
+      <p>{% if language == 'bn' %}আরও অনুশীলন দরকার:{% else %}Needs practice:{% endif %}
+        {% for skill in dashboard.weak_skills %}<span class="crs-skill">{{ skill.skill_id }} ({{ skill.smoothed_accuracy|floatformat:2 }})</span>{% endfor %}
+      </p>
+    {% endif %}
+  </section>
+  {% else %}
+    <p class="tt-note">{% if language == 'bn' %}অগ্রগতি সংরক্ষণ করতে লগইন করুন; লগইন ছাড়াও সব পাঠ করা যাবে।{% else %}Sign in to save your progress. Every lesson also works without an account.{% endif %}</p>
+  {% endif %}
+
+  {% for module in modules %}
+    <section class="crs-module" aria-labelledby="module-{{ module.id }}">
+      <h2 id="module-{{ module.id }}">{{ module.id }}</h2>
+      <ol class="crs-lessons">
+        {% for item in module.lessons %}
+          <li class="crs-lesson crs-{{ item.status }}">
+            <a href="{{ item.url }}"><span class="crs-id">{{ item.id }}</span> {{ item.title }}</a>
+            {% if item.translation %}<span class="tt-note" lang="{% if language == 'bn' %}en{% else %}bn{% endif %}">{{ item.translation }}</span>{% endif %}
+            <span class="crs-badge">{{ item.status_label }}</span>
+            {% if item.optional %}<span class="crs-badge">{% if language == 'bn' %}ঐচ্ছিক{% else %}Optional{% endif %}</span>{% endif %}
+            {% if item.kind == 'checkpoint' or item.kind == 'final_assessment' or item.kind == 'placement' %}<span class="crs-badge">{{ item.kind|cut:"_" }}</span>{% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endfor %}
+</main>
+{% endblock %}

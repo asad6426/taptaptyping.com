@@ -1,0 +1,2664 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E3",
+  "lessons": [
+    {
+      "id": "E3-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Common words 1",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E2-16"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:common words 1"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-01-X1",
+          "type": "guided",
+          "text": "do when to have each he all with you what were not there we",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-01-X2",
+          "type": "mixed",
+          "text": "were said like of for not and his there how then it if had",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-01-X3",
+          "type": "application",
+          "text": "we can see the river from here",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 30,
+            "text_units": 30,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-01-X4",
+          "type": "mini_check",
+          "text": "it is time to go home now",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 25,
+            "text_units": 25,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-01-X5",
+          "type": "review",
+          "text": "his one was on the are at use",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 29,
+            "text_units": 29,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-01-X5",
+        "fallback_lesson": "E2-16"
+      },
+      "next_lesson_ids": [
+        "E3-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Common words 2",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:common words 2"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-02-X1",
+          "type": "guided",
+          "text": "has time her up go about then so these like into more them would",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-02-X2",
+          "type": "mixed",
+          "text": "do at there of what each you see some their if by not these",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-02-X3",
+          "type": "application",
+          "text": "my friend made a new list for the day",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 9
+          }
+        },
+        {
+          "id": "E3-02-X4",
+          "type": "mini_check",
+          "text": "the old man said there was more to find",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 39,
+            "words": 9
+          }
+        },
+        {
+          "id": "E3-02-X5",
+          "type": "review",
+          "text": "many other make see some write two out",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 38,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-02-X5",
+        "fallback_lesson": "E3-01"
+      },
+      "next_lesson_ids": [
+        "E3-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Common words 3",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:common words 3"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-03-X1",
+          "type": "guided",
+          "text": "may made number who been very after little sentence down me no live back",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 72,
+            "text_units": 72,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-03-X2",
+          "type": "mixed",
+          "text": "so up other than will place him an go way my no at more",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-03-X3",
+          "type": "application",
+          "text": "the animal ran under the big tree",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 33,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-03-X4",
+          "type": "mini_check",
+          "text": "we need to learn the answer at school",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 8
+          }
+        },
+        {
+          "id": "E3-03-X5",
+          "type": "review",
+          "text": "than take get part place only over think",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 40,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-03-X5",
+        "fallback_lesson": "E3-02"
+      },
+      "next_lesson_ids": [
+        "E3-04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-04",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Common words 4",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:common words 4"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-04-X1",
+          "type": "guided",
+          "text": "turn same must different well another form through land small home also tell read",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 81,
+            "text_units": 81,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-04-X2",
+          "type": "mixed",
+          "text": "how us into right they do but are another a were tell she has",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-04-X3",
+          "type": "application",
+          "text": "the children walk along the river at night",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 42,
+            "words": 8
+          }
+        },
+        {
+          "id": "E3-04-X4",
+          "type": "mini_check",
+          "text": "my family often eats together after work",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 40,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-04-X5",
+          "type": "review",
+          "text": "want end men mean need large does where",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 39,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-04-X5",
+        "fallback_lesson": "E3-03"
+      },
+      "next_lesson_ids": [
+        "E3-05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-05",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Letter pairs: th, sh, ch, wh",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:letter pairs: th, sh, ch, wh"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-05-X1",
+          "type": "guided",
+          "text": "fish such should who dash their show thing white rich them shall she chair",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 74,
+            "text_units": 74,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-05-X2",
+          "type": "mixed",
+          "text": "these how both we those short your dash a time ash teach at then",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-05-X3",
+          "type": "application",
+          "text": "she thinks the shop on the hill is cheap",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 40,
+            "words": 9
+          }
+        },
+        {
+          "id": "E3-05-X4",
+          "type": "mini_check",
+          "text": "they share the chair with each other",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-05-X5",
+          "type": "review",
+          "text": "think other north earth much when lash ash",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 42,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-05-X5",
+        "fallback_lesson": "E3-04"
+      },
+      "next_lesson_ids": [
+        "E3-06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-06",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Letter pairs: in, an, er, re, on",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:letter pairs: in, an, er, re, on"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-06-X1",
+          "type": "guided",
+          "text": "on fine line can cover together stand street free number father tiny sure are",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 77,
+            "text_units": 77,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-06-X2",
+          "type": "mixed",
+          "text": "drink was children great go when there sure how by where three land store",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 73,
+            "text_units": 73,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-06-X3",
+          "type": "application",
+          "text": "ten green plants stand in the garden",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-06-X4",
+          "type": "mini_check",
+          "text": "her brother read another story to us",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-06-X5",
+          "type": "review",
+          "text": "thing flower dance important red better other land",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 50,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-06-X5",
+        "fallback_lesson": "E3-05"
+      },
+      "next_lesson_ids": [
+        "E3-07"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-07",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Word endings: -ing, -ed, -ly",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:word endings: -ing, -ed, -ly"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-07-X1",
+          "type": "guided",
+          "text": "opened walking kindly asked jumped quietly playing singing slowly finished softly looked started gently",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 103,
+            "text_units": 103,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-07-X2",
+          "type": "mixed",
+          "text": "to write an looked on in walking for go slowly be will their about",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-07-X3",
+          "type": "application",
+          "text": "we were reading and singing quietly",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 35,
+            "words": 6
+          }
+        },
+        {
+          "id": "E3-07-X4",
+          "type": "mini_check",
+          "text": "the teacher smiled and slowly turned around",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-07-X5",
+          "type": "review",
+          "text": "looked slowly finished asked quietly reading opened jumped",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-07-X5",
+        "fallback_lesson": "E3-06"
+      },
+      "next_lesson_ids": [
+        "E3-08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-08",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Double letters",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:double letters"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-08-X1",
+          "type": "guided",
+          "text": "pass spell glass book ball room yellow took cook street still deep sleep off",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 76,
+            "text_units": 76,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-08-X2",
+          "type": "mixed",
+          "text": "an green noon pass feel with one he follow was from tree about sell",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 67,
+            "text_units": 67,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-08-X3",
+          "type": "application",
+          "text": "the little puppy will need a good dinner",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 40,
+            "words": 8
+          }
+        },
+        {
+          "id": "E3-08-X4",
+          "type": "mini_check",
+          "text": "keep the green apple in the small bowl",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 38,
+            "words": 8
+          }
+        },
+        {
+          "id": "E3-08-X5",
+          "type": "review",
+          "text": "hall feel pool different feet dinner poor fall",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 46,
+            "text_units": 46,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-08-X5",
+        "fallback_lesson": "E3-07"
+      },
+      "next_lesson_ids": [
+        "E3-09"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-09",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Longer words",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-08"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:longer words"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-09-X1",
+          "type": "guided",
+          "text": "different important yesterday neighbour information community beautiful together afternoon remember everything everybody question tomorrow",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 138,
+            "text_units": 138,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-09-X2",
+          "type": "mixed",
+          "text": "from together but time an use it remember see which question their into out",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 75,
+            "text_units": 75,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-09-X3",
+          "type": "application",
+          "text": "everybody remembers the beautiful afternoon",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 5
+          }
+        },
+        {
+          "id": "E3-09-X4",
+          "type": "mini_check",
+          "text": "the important question was difficult to answer",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 46,
+            "text_units": 46,
+            "words": 7
+          }
+        },
+        {
+          "id": "E3-09-X5",
+          "type": "review",
+          "text": "different understand together community everything neighbour information everybody",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 82,
+            "text_units": 82,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-09-X5",
+        "fallback_lesson": "E3-08"
+      },
+      "next_lesson_ids": [
+        "E3-10"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-10",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Alternating-hand words",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-09"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:alternating-hand words"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-10-X1",
+          "type": "guided",
+          "text": "pay then work both such dog corn dial got rug their the than chair",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-10-X2",
+          "type": "mixed",
+          "text": "up look would sir for corn half rush dish we box these body own",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 63,
+            "text_units": 63,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-10-X3",
+          "type": "application",
+          "text": "the girl and the boy both fix their bikes",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 41,
+            "words": 9
+          }
+        },
+        {
+          "id": "E3-10-X4",
+          "type": "mini_check",
+          "text": "dish towels hang by the window to dry",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 8
+          }
+        },
+        {
+          "id": "E3-10-X5",
+          "type": "review",
+          "text": "down fish hand cut lake also man air",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-10-X5",
+        "fallback_lesson": "E3-09"
+      },
+      "next_lesson_ids": [
+        "E3-11"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-11",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Short phrases and rhythm",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-10"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:short phrases and rhythm"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-11-X1",
+          "type": "guided",
+          "text": "from he there was not of have or and be are word the all",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 56,
+            "text_units": 56,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-11-X2",
+          "type": "mixed",
+          "text": "do his to has they word up and her look as see go so",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-11-X3",
+          "type": "application",
+          "text": "we walk to work and come back by bus",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 9
+          }
+        },
+        {
+          "id": "E3-11-X4",
+          "type": "mini_check",
+          "text": "a warm cup of tea helps on a cold day",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 10
+          }
+        },
+        {
+          "id": "E3-11-X5",
+          "type": "review",
+          "text": "when you said this were had in a",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 32,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-11-X5",
+        "fallback_lesson": "E3-10"
+      },
+      "next_lesson_ids": [
+        "E3-12"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E3-12",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E3",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Word fluency checkpoint",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "Type common words as whole patterns",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-11"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "words:word fluency checkpoint"
+      ],
+      "review_skills": [
+        "all_letters"
+      ],
+      "allowed_characters": [
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Read each word as a whole, then type it smoothly. Lowercase only, no punctuation yet.",
+        "bn": "প্রতিটি শব্দ পুরোটা পড়ে তারপর সাবলীলভাবে টাইপ করুন। শুধু ছোট হাতের অক্ষর, এখনো কোনো বিরামচিহ্ন নয়।"
+      },
+      "exercises": [
+        {
+          "id": "E3-12-X1",
+          "type": "guided",
+          "text": "important might once watch last such near far different hear why school girl saw",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 80,
+            "text_units": 80,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-12-X2",
+          "type": "mixed",
+          "text": "thought hear found study girl never answer will every food us about paper how",
+          "bank_ref": null,
+          "skill_targets": [
+            "words"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 77,
+            "text_units": 77,
+            "words": 14
+          }
+        },
+        {
+          "id": "E3-12-X3",
+          "type": "application",
+          "text": "the family planted three young trees last spring",
+          "bank_ref": null,
+          "skill_targets": [
+            "phrases"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 48,
+            "words": 8
+          }
+        },
+        {
+          "id": "E3-12-X4",
+          "type": "mini_check",
+          "text": "people often learn more when they practice a little each day",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 11
+          }
+        },
+        {
+          "id": "E3-12-X5",
+          "type": "review",
+          "text": "carry page even without second cut grow paper",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 45,
+            "text_units": 45,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "E3-12-X3",
+          "E3-12-X4"
+        ]
+      },
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E3-12-X5",
+        "fallback_lesson": "E3-11"
+      },
+      "next_lesson_ids": [
+        "E4-01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "words"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

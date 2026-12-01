@@ -1,0 +1,1084 @@
+{
+  "english": {
+    "sentence_sets": [
+      {
+        "id": "EN-SS-01",
+        "language": "en",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "The cat sleeps on the warm rug.\nWe eat dinner at seven.\nMy bag is by the door.\nThe lamp is on.\nHer shoes are red.",
+        "skill_tags": [
+          "home"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 113,
+          "text_units": 113,
+          "words": 26
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-02",
+        "language": "en",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "The bell rings at eight.\nOur teacher reads a story.\nI sharpen my pencil.\nWe sit in a circle.\nThe map shows our town.",
+        "skill_tags": [
+          "school"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 116,
+          "text_units": 116,
+          "words": 24
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-03",
+        "language": "en",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "It is cold this morning.\nClouds cover the hills.\nThe wind is strong today.\nRain falls on the roof.\nThe sun comes out at noon.",
+        "skill_tags": [
+          "weather"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 125,
+          "text_units": 125,
+          "words": 25
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-04",
+        "language": "en",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "I like hot soup.\nShe cuts the bread.\nThe tea is too sweet.\nWe share a mango.\nHe washes the plates.",
+        "skill_tags": [
+          "food"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 98,
+          "text_units": 98,
+          "words": 21
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-05",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "Our train leaves from platform two.\nPlease keep your ticket until the end of the trip.\nThe road winds through green fields.\nWe stopped for tea at a small village.\nThe driver waited while we took photos.",
+        "skill_tags": [
+          "travel"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 202,
+          "text_units": 202,
+          "words": 37
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-06",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "The meeting starts after lunch.\nPlease send me the final version.\nOur team finished the task early.\nCheck the dates before you print.\nShe answered every email by noon.",
+        "skill_tags": [
+          "work"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 167,
+          "text_units": 167,
+          "words": 29
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-07",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "Drink water during the day.\nA short walk can clear your mind.\nWash your hands before you eat.\nRest your eyes after long screen use.\nSleep helps the body recover.",
+        "skill_tags": [
+          "health"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 161,
+          "text_units": 161,
+          "words": 30
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-08",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "Birds gather on the wires at dusk.\nThe river is wide after the rains.\nBees visit the mustard flowers.\nTall palms line the old canal.\nFireflies glow above the pond.",
+        "skill_tags": [
+          "nature"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 163,
+          "text_units": 163,
+          "words": 30
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-09",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "The shop opens at ten.\nIs this jacket in a larger size?\nWe paid at the front counter.\nThe fruit stall sells fresh guavas.\nKeep the receipt in case you return it.",
+        "skill_tags": [
+          "shopping"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 161,
+          "text_units": 161,
+          "words": 32
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-10",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "sentence_practice",
+        "text": "Restart the router if the connection drops.\nStrong passwords mix words, numbers, and symbols.\nBack up your files at least once a week.\nThe update installs automatically overnight.\nNever share a code that arrives by text message.",
+        "skill_tags": [
+          "technology"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 228,
+          "text_units": 228,
+          "words": 37
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-11",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "sentence_practice",
+        "text": "Volunteers cleaned the riverbank on Saturday morning.\nThe library extended its hours during exam season.\nNeighbours organised a small book exchange.\nLocal farmers sell vegetables at the weekly market.\nThe new footbridge makes the school journey safer.",
+        "skill_tags": [
+          "community"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 251,
+          "text_units": 251,
+          "words": 37
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-SS-12",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "sentence_practice",
+        "text": "Patience often achieves what force cannot.\nMistakes are useful when we notice them.\nA calm mind makes careful decisions.\nHabits grow from small, repeated choices.\nProgress is easier to see when we look back.",
+        "skill_tags": [
+          "reflection"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 207,
+          "text_units": 207,
+          "words": 34
+        },
+        "editorial_status": "drafted_unreviewed"
+      }
+    ],
+    "paragraphs": [
+      {
+        "id": "EN-PA-01",
+        "language": "en",
+        "difficulty": "easy",
+        "purpose": "paragraph_practice",
+        "text": "Our street wakes up early. The baker opens his shop, and the smell of fresh bread fills the air. Children walk to school in small groups. By eight o'clock, the street is busy and loud.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 184,
+          "text_units": 184,
+          "words": 35
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PA-02",
+        "language": "en",
+        "difficulty": "easy",
+        "purpose": "paragraph_practice",
+        "text": "Every Friday, my family cleans the house together. My brother sweeps the floor, my sister wipes the windows, and I water the plants. When we finish, we drink cold lemon water on the balcony.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 190,
+          "text_units": 190,
+          "words": 34
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PA-03",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "paragraph_practice",
+        "text": "A good notebook helps you remember what matters. Write the date at the top of each page. Keep your notes short, and underline anything you must do later. At the end of the week, read through them and cross out the tasks you have finished.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 238,
+          "text_units": 238,
+          "words": 45
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PA-04",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "paragraph_practice",
+        "text": "The small bookshop on the corner has survived for forty years. Its shelves are crowded, and the owner knows where every title sits. Students come for used textbooks, while older readers search for poetry. The shop is quiet, but it is rarely empty.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 247,
+          "text_units": 247,
+          "words": 43
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PA-05",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "paragraph_practice",
+        "text": "Saving money does not require a large income. Start by writing down what you spend for one month. You may notice small costs that add up quickly. Choose one of them to reduce, and move the money you save into a separate account.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 228,
+          "text_units": 228,
+          "words": 43
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PA-06",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "paragraph_practice",
+        "text": "Clear instructions save time for everyone. Before you write them, think about the reader: what do they already know, and what do they need to do next? Use short steps, number them in order, and test the steps yourself. If someone still feels confused, rewrite the step that caused the problem.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 293,
+          "text_units": 293,
+          "words": 51
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PA-07",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "paragraph_practice",
+        "text": "Many towns now plant trees along busy roads. The trees give shade, reduce dust, and make walking more pleasant. However, young trees need care during their first few summers. Local groups often adopt a stretch of road, water the saplings, and replace any that do not survive.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 275,
+          "text_units": 275,
+          "words": 47
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PA-08",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "paragraph_practice",
+        "text": "When a customer complains, the first step is to listen without interrupting. Repeat the problem in your own words so they know you understand. Then explain what you can do and when it will happen. Even if you cannot solve everything, a clear and honest reply usually earns trust.",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 279,
+          "text_units": 279,
+          "words": 49
+        },
+        "editorial_status": "drafted_unreviewed"
+      }
+    ],
+    "punctuation_numbers": [
+      {
+        "id": "EN-PN-01",
+        "language": "en",
+        "difficulty": "easy",
+        "purpose": "punctuation_numbers",
+        "text": "Yes, I'm ready. Are you? Great! Let's start.",
+        "skill_tags": [
+          "punctuation"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 44,
+          "text_units": 44,
+          "words": 8
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PN-02",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "punctuation_numbers",
+        "text": "\"Where is the key?\" asked Ana. \"It's under the mat,\" said Joe.",
+        "skill_tags": [
+          "punctuation"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 62,
+          "text_units": 62,
+          "words": 12
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PN-03",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "punctuation_numbers",
+        "text": "Call 555-0142 between 9:00 and 17:30, Monday to Friday.",
+        "skill_tags": [
+          "numbers"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 55,
+          "text_units": 55,
+          "words": 9
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PN-04",
+        "language": "en",
+        "difficulty": "medium",
+        "purpose": "punctuation_numbers",
+        "text": "The course runs from 03/02/2027 to 28/04/2027, with a break on 15/03.",
+        "skill_tags": [
+          "dates"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 69,
+          "text_units": 69,
+          "words": 12
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PN-05",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "punctuation_numbers",
+        "text": "Total: $1,249.99 (incl. 5% tax) & free delivery over $50.",
+        "skill_tags": [
+          "symbols"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 57,
+          "text_units": 57,
+          "words": 10
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "EN-PN-06",
+        "language": "en",
+        "difficulty": "hard",
+        "purpose": "punctuation_numbers",
+        "text": "Ref #A-77 [urgent]: email support@example.com; reply within 24 hours!",
+        "skill_tags": [
+          "mixed"
+        ],
+        "suitable_for": [
+          "EN-QWERTY:E4+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 69,
+          "text_units": 69,
+          "words": 9
+        },
+        "editorial_status": "drafted_unreviewed"
+      }
+    ]
+  },
+  "bangla": {
+    "sentence_sets": [
+      {
+        "id": "BN-SS-01",
+        "language": "bn",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "আমাদের বাড়িতে একটি ছোট বাগান আছে।\nমা সকালে চা বানান।\nবাবা খবরের কাগজ পড়েন।\nআমার ঘরের জানালা খোলা।\nবিড়ালটি রোদে ঘুমাচ্ছে।",
+        "skill_tags": [
+          "home"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 123,
+          "text_units": 82,
+          "words": 21
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-02",
+        "language": "bn",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "সকাল আটটায় ঘণ্টা বাজে।\nশিক্ষক বোর্ডে লিখছেন।\nআমি খাতায় অঙ্ক কষি।\nটিফিনে আমরা মাঠে খেলি।\nছুটির পর বাড়ি ফিরি।",
+        "skill_tags": [
+          "school"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 110,
+          "text_units": 71,
+          "words": 19
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-03",
+        "language": "bn",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "আজ আকাশ মেঘলা।\nদুপুরে খুব গরম পড়েছে।\nসন্ধ্যায় ঠান্ডা বাতাস বইছে।\nরাতে বৃষ্টি হতে পারে।\nসকালে ঘন কুয়াশা ছিল।",
+        "skill_tags": [
+          "weather"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 110,
+          "text_units": 71,
+          "words": 19
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-04",
+        "language": "bn",
+        "difficulty": "easy",
+        "purpose": "sentence_practice",
+        "text": "আমি গরম ভাত খেতে ভালোবাসি।\nআজ দুপুরে ইলিশ মাছ রান্না হয়েছে।\nবিকালে মুড়ি আর চা খাই।\nআমের মৌসুমে বাজার ভরে যায়।\nখাবার আগে হাত ধুয়ে নিন।",
+        "skill_tags": [
+          "food"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 137,
+          "text_units": 92,
+          "words": 26
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-05",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "ট্রেন ছাড়ার আগে টিকিট দেখে নিন।\nলঞ্চে নদীর হাওয়া খুব আরামদায়ক।\nপথে আমরা একটি ছোট বাজারে থামলাম।\nপাহাড়ি রাস্তায় গাড়ি ধীরে চলে।\nযাত্রার আগে ব্যাগ গুছিয়ে রাখুন।",
+        "skill_tags": [
+          "travel"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 164,
+          "text_units": 103,
+          "words": 27
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-06",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "সভা দুপুরের খাবারের পর শুরু হবে।\nচূড়ান্ত খসড়াটি আমাকে পাঠান।\nআমাদের দল নির্ধারিত সময়ের আগেই কাজ শেষ করেছে।\nছাপানোর আগে তারিখগুলো মিলিয়ে নিন।\nতিনি দুপুরের মধ্যে সব ইমেইলের উত্তর দিয়েছেন।",
+        "skill_tags": [
+          "work"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 190,
+          "text_units": 125,
+          "words": 30
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-07",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "দিনে পর্যাপ্ত পানি পান করুন।\nঅল্প হাঁটলেও মন হালকা লাগে।\nদীর্ঘ সময় স্ক্রিনে তাকালে চোখকে বিশ্রাম দিন।\nঘুম শরীরকে নতুন করে সতেজ করে।\nনিয়মিত হাত ধোয়ার অভ্যাস গড়ে তুলুন।",
+        "skill_tags": [
+          "health"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 170,
+          "text_units": 109,
+          "words": 29
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-08",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "সন্ধ্যায় পাখিরা নীড়ে ফেরে।\nবর্ষায় নদী অনেক চওড়া হয়ে যায়।\nসরিষা ফুলে মৌমাছি ঘুরে বেড়ায়।\nপুকুরপাড়ে জোনাকি জ্বলে।\nপুরোনো খালের ধারে সারি সারি তালগাছ।",
+        "skill_tags": [
+          "nature"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 155,
+          "text_units": 92,
+          "words": 24
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-09",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "sentence_practice",
+        "text": "দোকান সকাল দশটায় খোলে।\nএই জামাটি কি বড় মাপে আছে?\nআমরা সামনের কাউন্টারে টাকা দিলাম।\nফলের দোকানে তাজা পেয়ারা পাওয়া যায়।\nরসিদটি যত্ন করে রেখে দিন।",
+        "skill_tags": [
+          "shopping"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 148,
+          "text_units": 98,
+          "words": 26
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-10",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "sentence_practice",
+        "text": "সংযোগ বিচ্ছিন্ন হলে রাউটার আবার চালু করুন।\nশক্তিশালী পাসওয়ার্ডে শব্দ, সংখ্যা ও চিহ্ন মেশানো থাকে।\nসপ্তাহে অন্তত একবার ফাইলের ব্যাকআপ রাখুন।\nহালনাগাদ রাতের বেলা নিজে থেকেই ইনস্টল হয়।\nখুদে বার্তায় আসা কোড কারও সঙ্গে ভাগ করবেন না।",
+        "skill_tags": [
+          "technology"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 230,
+          "text_units": 146,
+          "words": 37
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-11",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "sentence_practice",
+        "text": "শনিবার সকালে স্বেচ্ছাসেবকেরা নদীর পাড় পরিষ্কার করলেন।\nপরীক্ষার মৌসুমে পাঠাগার বেশি সময় খোলা থাকে।\nপ্রতিবেশীরা মিলে একটি ছোট বই বিনিময় কেন্দ্র চালু করেছেন।\nস্থানীয় কৃষকেরা সাপ্তাহিক হাটে সবজি বিক্রি করেন।\nনতুন সেতুর কারণে স্কুলে যাওয়া নিরাপদ হয়েছে।",
+        "skill_tags": [
+          "community"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 253,
+          "text_units": 155,
+          "words": 37
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-SS-12",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "sentence_practice",
+        "text": "ধৈর্য অনেক সময় জোরের চেয়ে বেশি কাজ করে।\nভুল চোখে পড়লে সেটিও শেখার সুযোগ।\nশান্ত মন সুচিন্তিত সিদ্ধান্ত নেয়।\nছোট ছোট পুনরাবৃত্তি থেকেই অভ্যাস গড়ে ওঠে।\nপেছনে ফিরে তাকালে উন্নতি সহজে বোঝা যায়।",
+        "skill_tags": [
+          "reflection"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 194,
+          "text_units": 122,
+          "words": 33
+        },
+        "editorial_status": "drafted_unreviewed"
+      }
+    ],
+    "paragraphs": [
+      {
+        "id": "BN-PA-01",
+        "language": "bn",
+        "difficulty": "easy",
+        "purpose": "paragraph_practice",
+        "text": "আমাদের পাড়ার সকাল শুরু হয় খুব ভোরে। মুদি দোকানি দোকান খোলেন, আর চায়ের দোকানে চুলা জ্বলে ওঠে। শিশুরা দল বেঁধে স্কুলে যায়। আটটার মধ্যে পুরো পাড়া কোলাহলে ভরে যায়।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 165,
+          "text_units": 105,
+          "words": 29
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PA-02",
+        "language": "bn",
+        "difficulty": "easy",
+        "purpose": "paragraph_practice",
+        "text": "প্রতি শুক্রবার আমরা সবাই মিলে ঘর পরিষ্কার করি। ভাই মেঝে ঝাড়ু দেয়, বোন জানালা মোছে, আর আমি গাছে পানি দিই। কাজ শেষে আমরা বারান্দায় বসে লেবুর শরবত খাই।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 151,
+          "text_units": 101,
+          "words": 28
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PA-03",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "paragraph_practice",
+        "text": "একটি ভালো খাতা জরুরি কথা মনে রাখতে সাহায্য করে। প্রতিটি পাতার ওপরে তারিখ লিখুন। কথাগুলো সংক্ষেপে লিখুন, আর পরে যা করতে হবে তার নিচে দাগ দিন। সপ্তাহ শেষে খাতাটি একবার পড়ে শেষ হওয়া কাজগুলো কেটে দিন।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 198,
+          "text_units": 132,
+          "words": 36
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PA-04",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "paragraph_practice",
+        "text": "মোড়ের ছোট বইয়ের দোকানটি চল্লিশ বছর ধরে টিকে আছে। তাকগুলো বইয়ে ঠাসা, আর মালিক জানেন কোন বই কোথায় আছে। ছাত্রছাত্রীরা পুরোনো পাঠ্যবই খুঁজতে আসে, আর প্রবীণ পাঠকেরা খোঁজেন কবিতার বই। দোকানটি নীরব, তবে কখনো খালি থাকে না।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 218,
+          "text_units": 146,
+          "words": 37
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PA-05",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "paragraph_practice",
+        "text": "সঞ্চয়ের জন্য বড় আয় লাগে না। প্রথমে এক মাস ধরে খরচের হিসাব লিখে রাখুন। দেখবেন, ছোট ছোট খরচ মিলে অনেক টাকা হয়ে যায়। এর মধ্যে একটি খরচ কমানোর চেষ্টা করুন, আর বাঁচানো টাকা আলাদা করে রাখুন।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 189,
+          "text_units": 131,
+          "words": 36
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PA-06",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "paragraph_practice",
+        "text": "স্পষ্ট নির্দেশনা সবার সময় বাঁচায়। নির্দেশনা লেখার আগে পাঠকের কথা ভাবুন: তিনি কী জানেন, আর এরপর তাঁকে কী করতে হবে? ধাপগুলো ছোট রাখুন, ক্রম অনুযায়ী নম্বর দিন, আর নিজে একবার মিলিয়ে দেখুন। কেউ বিভ্রান্ত হলে যে ধাপে সমস্যা হয়েছে, সেটি নতুন করে লিখুন।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 250,
+          "text_units": 164,
+          "words": 43
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PA-07",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "paragraph_practice",
+        "text": "অনেক শহরে এখন ব্যস্ত সড়কের পাশে গাছ লাগানো হচ্ছে। গাছ ছায়া দেয়, ধুলাবালি কমায় এবং হাঁটাকে আরামদায়ক করে। তবে কচি গাছের প্রথম কয়েক বছর যত্নের প্রয়োজন হয়। স্থানীয় সংগঠনগুলো অনেক সময় রাস্তার একটি অংশের দায়িত্ব নেয়, চারায় পানি দেয় এবং মরে যাওয়া চারার জায়গায় নতুন চারা লাগায়।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 287,
+          "text_units": 185,
+          "words": 47
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PA-08",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "paragraph_practice",
+        "text": "কোনো গ্রাহক অভিযোগ করলে প্রথম কাজ হলো মাঝপথে না থামিয়ে পুরো কথা শোনা। এরপর নিজের ভাষায় সমস্যাটি আবার বলুন, যাতে তিনি বোঝেন যে আপনি বিষয়টি ধরতে পেরেছেন। তারপর জানান আপনি কী করতে পারবেন এবং কখন। সব সমস্যার সমাধান সঙ্গে সঙ্গে না হলেও স্পষ্ট ও সৎ উত্তর সাধারণত আস্থা তৈরি করে।",
+        "skill_tags": [
+          "paragraph"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "All letters taught",
+        "measured": {
+          "code_points": 275,
+          "text_units": 189,
+          "words": 50
+        },
+        "editorial_status": "drafted_unreviewed"
+      }
+    ],
+    "punctuation_numbers": [
+      {
+        "id": "BN-PN-01",
+        "language": "bn",
+        "difficulty": "easy",
+        "purpose": "punctuation_numbers",
+        "text": "হ্যাঁ, আমি প্রস্তুত। তুমি? চমৎকার! চলো শুরু করি।",
+        "skill_tags": [
+          "punctuation"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 48,
+          "text_units": 31,
+          "words": 8
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PN-02",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "punctuation_numbers",
+        "text": "\"চাবিটা কোথায়?\" জিজ্ঞেস করল আনা। \"পাপোশের নিচে,\" বলল জয়।",
+        "skill_tags": [
+          "punctuation"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 58,
+          "text_units": 41,
+          "words": 9
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PN-03",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "punctuation_numbers",
+        "text": "অফিস খোলা থাকে রবিবার থেকে বৃহস্পতিবার, সকাল ৯টা থেকে বিকাল ৫টা পর্যন্ত।",
+        "skill_tags": [
+          "bangla_digits"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 72,
+          "text_units": 47,
+          "words": 12
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PN-04",
+        "language": "bn",
+        "difficulty": "medium",
+        "purpose": "punctuation_numbers",
+        "text": "প্রশিক্ষণ চলবে ০৩/০২/২০২৭ থেকে ২৮/০৪/২০২৭ পর্যন্ত; ১৫/০৩ তারিখে বিরতি।",
+        "skill_tags": [
+          "dates"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 70,
+          "text_units": 53,
+          "words": 9
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PN-05",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "punctuation_numbers",
+        "text": "মোট দাম ৳১,২৪৯.৫০ (৫% ভ্যাটসহ); অনলাইনে অর্ডার নম্বর 4521 দিয়ে খুঁজুন।",
+        "skill_tags": [
+          "mixed_digits"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 71,
+          "text_units": 53,
+          "words": 11
+        },
+        "editorial_status": "drafted_unreviewed"
+      },
+      {
+        "id": "BN-PN-06",
+        "language": "bn",
+        "difficulty": "hard",
+        "purpose": "punctuation_numbers",
+        "text": "সূত্র নং ক-৭৭ [জরুরি]: support@example.com ঠিকানায় ২৪ ঘণ্টার মধ্যে উত্তর দিন!",
+        "skill_tags": [
+          "mixed"
+        ],
+        "suitable_for": [
+          "BN-PHONETIC:BP-T01+",
+          "BN-FLUENCY:BF-S01+"
+        ],
+        "prerequisites": "Sentence punctuation and digits taught",
+        "measured": {
+          "code_points": 78,
+          "text_units": 59,
+          "words": 11
+        },
+        "editorial_status": "drafted_unreviewed"
+      }
+    ]
+  }
+}

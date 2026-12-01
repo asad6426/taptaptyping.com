@@ -1,0 +1,111 @@
+.crs-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+}
+.crs-card {
+    padding: 20px;
+    border: 1px solid var(--tt-border);
+    border-radius: 14px;
+    background: var(--tt-surface);
+}
+.crs-card h2 {
+    margin-top: 0;
+}
+.crs-meta {
+    color: var(--tt-muted);
+    font-size: 0.9rem;
+}
+.crs-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0 20px;
+}
+.crs-goal {
+    padding: 14px 18px;
+    border-left: 4px solid var(--tt-heading);
+    background: var(--tt-panel);
+    border-radius: 6px;
+}
+.crs-goal ul {
+    margin: 0 0 8px;
+    padding-left: 20px;
+}
+.crs-counter {
+    margin: 0;
+    color: var(--tt-heading);
+    font-weight: 600;
+}
+.crs-practice {
+    white-space: pre-wrap;
+}
+.crs-feedback, .crs-placement {
+    margin-top: 14px;
+    padding: 14px 18px;
+    border: 1px solid var(--tt-border);
+    border-radius: 10px;
+}
+.crs-result {
+    margin: 0 0 6px;
+    color: var(--tt-heading);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.crs-dashboard {
+    padding: 16px 18px;
+    border: 1px solid var(--tt-border);
+    border-radius: 12px;
+}
+.crs-dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    margin: 10px 0;
+}
+.crs-dl dt {
+    color: var(--tt-muted);
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+.crs-dl dd {
+    margin: 0;
+    color: var(--tt-heading);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+.crs-skill, .crs-badge {
+    display: inline-block;
+    margin: 0 4px;
+    padding: 1px 8px;
+    border: 1px solid var(--tt-border);
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+.crs-lessons {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+.crs-lesson {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--tt-border);
+}
+.crs-lesson a {
+    color: var(--tt-heading);
+    font-weight: 600;
+}
+.crs-id {
+    color: var(--tt-muted);
+    font-weight: 400;
+}
+/* States carry a text label, so colour is never the only signal. */
+.crs-passed .crs-badge:first-of-type, .crs-mastered .crs-badge:first-of-type {
+    border-color: var(--tt-correct);
+    color: var(--tt-correct);
+}

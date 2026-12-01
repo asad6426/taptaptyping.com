@@ -1,0 +1,900 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E7",
+  "lessons": [
+    {
+      "id": "E7-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Steady rhythm",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Build speed while keeping accuracy at or above 95%",
+        "Keep an even rhythm"
+      ],
+      "prerequisites": [
+        "E6-12"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "speed"
+      ],
+      "review_skills": [
+        "all"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Full character set.",
+      "instructions": {
+        "en": "Keep a steady pace. If accuracy drops below 95%, slow down on the next attempt.",
+        "bn": "সমান গতিতে টাইপ করুন। নির্ভুলতা ৯৫%-এর নিচে নামলে পরের বার একটু ধীরে লিখুন।"
+      },
+      "exercises": [
+        {
+          "id": "E7-01-X1",
+          "type": "application",
+          "text": "Type at an even pace, like walking rather than running. A steady rhythm keeps errors low and makes speed easier to build.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 121,
+            "text_units": 121,
+            "words": 22
+          }
+        },
+        {
+          "id": "E7-01-X2",
+          "type": "application",
+          "text": "Let each key take about the same time. If a word is hard, keep the rhythm and do not rush the easy words after it.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 114,
+            "text_units": 114,
+            "words": 25
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": {
+          "type": "personal",
+          "note": "Beat your own median for this duration. No fixed WPM gate."
+        }
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "switch_to_accuracy_practice",
+        "fallback_lesson": "E7-03"
+      },
+      "next_lesson_ids": [
+        "E7-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "speed"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E7-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "One-minute practice",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "Build speed while keeping accuracy at or above 95%",
+        "Keep an even rhythm"
+      ],
+      "prerequisites": [
+        "E7-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "speed"
+      ],
+      "review_skills": [
+        "all"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Full character set.",
+      "instructions": {
+        "en": "Keep a steady pace. If accuracy drops below 95%, slow down on the next attempt.",
+        "bn": "সমান গতিতে টাইপ করুন। নির্ভুলতা ৯৫%-এর নিচে নামলে পরের বার একটু ধীরে লিখুন।"
+      },
+      "exercises": [
+        {
+          "id": "E7-02-X1",
+          "type": "timed",
+          "text": "The morning market opens before sunrise. Farmers arrive with baskets of greens, fresh fish, and warm bread. Buyers move between the stalls, compare prices, and chat with friends. By eight o'clock, the busiest hour has passed, and the street grows calm again. Sellers count their money, pack the empty baskets, and plan for the next day.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 60
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 336,
+            "text_units": 336,
+            "words": 56
+          }
+        },
+        {
+          "id": "E7-02-X2",
+          "type": "timed",
+          "text": "A good desk setup helps you type comfortably. Keep the screen at eye level and the keyboard close. Rest your feet flat on the floor and relax your shoulders. Take short breaks to stretch your hands and look away from the screen.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 60
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 228,
+            "text_units": 228,
+            "words": 42
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": {
+          "type": "personal",
+          "note": "Beat your own median for this duration. No fixed WPM gate."
+        }
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "switch_to_accuracy_practice",
+        "fallback_lesson": "E7-03"
+      },
+      "next_lesson_ids": [
+        "E7-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "speed"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E7-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Accuracy under time",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "Build speed while keeping accuracy at or above 95%",
+        "Keep an even rhythm"
+      ],
+      "prerequisites": [
+        "E7-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "speed"
+      ],
+      "review_skills": [
+        "all"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Full character set.",
+      "instructions": {
+        "en": "Keep a steady pace. If accuracy drops below 95%, slow down on the next attempt.",
+        "bn": "সমান গতিতে টাইপ করুন। নির্ভুলতা ৯৫%-এর নিচে নামলে পরের বার একটু ধীরে লিখুন।"
+      },
+      "exercises": [
+        {
+          "id": "E7-03-X1",
+          "type": "timed",
+          "text": "Speed means little if the text is full of errors. In this exercise, aim for at least 97% accuracy. Slow down a little whenever you notice your fingers rushing ahead of your eyes, and keep a calm, steady pace until the timer ends.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 60
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 229,
+            "text_units": 229,
+            "words": 43
+          }
+        },
+        {
+          "id": "E7-03-X2",
+          "type": "timed",
+          "text": "When you check your results, look at accuracy first. Then compare your speed with your last attempt at the same length. Small, steady gains are a good sign.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 60
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 156,
+            "text_units": 156,
+            "words": 28
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": {
+          "type": "personal",
+          "note": "Beat your own median for this duration. No fixed WPM gate."
+        }
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "switch_to_accuracy_practice",
+        "fallback_lesson": "E7-03"
+      },
+      "next_lesson_ids": [
+        "E7-04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "speed"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E7-04",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Two-minute practice",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "Build speed while keeping accuracy at or above 95%",
+        "Keep an even rhythm"
+      ],
+      "prerequisites": [
+        "E7-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "speed"
+      ],
+      "review_skills": [
+        "all"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Full character set.",
+      "instructions": {
+        "en": "Keep a steady pace. If accuracy drops below 95%, slow down on the next attempt.",
+        "bn": "সমান গতিতে টাইপ করুন। নির্ভুলতা ৯৫%-এর নিচে নামলে পরের বার একটু ধীরে লিখুন।"
+      },
+      "exercises": [
+        {
+          "id": "E7-04-X1",
+          "type": "timed",
+          "text": "Rivers have shaped towns for thousands of years. People settled near water because it gave them fish, fertile land, and an easy way to travel. Boats carried rice, cloth, and news from one village to the next. Today many rivers are crossed by long bridges, yet boats still carry goods along their quiet stretches. In the rainy season, the water rises, and families who live nearby watch the banks closely. When the floods pass, the soil they leave behind helps the next crop grow. Life beside a river is busy, beautiful, and sometimes hard.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 120
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 539,
+            "text_units": 539,
+            "words": 94
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": {
+          "type": "personal",
+          "note": "Beat your own median for this duration. No fixed WPM gate."
+        }
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 1,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "switch_to_accuracy_practice",
+        "fallback_lesson": "E7-03"
+      },
+      "next_lesson_ids": [
+        "E7-05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "speed"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E7-05",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Burst and recover",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Build speed while keeping accuracy at or above 95%",
+        "Keep an even rhythm"
+      ],
+      "prerequisites": [
+        "E7-04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "speed"
+      ],
+      "review_skills": [
+        "all"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Full character set.",
+      "instructions": {
+        "en": "Keep a steady pace. If accuracy drops below 95%, slow down on the next attempt.",
+        "bn": "সমান গতিতে টাইপ করুন। নির্ভুলতা ৯৫%-এর নিচে নামলে পরের বার একটু ধীরে লিখুন।"
+      },
+      "exercises": [
+        {
+          "id": "E7-05-X1",
+          "type": "application",
+          "text": "Sprint: the quick team packed the boxes fast.\nRecover: now type slowly and check each letter.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 93,
+            "text_units": 93,
+            "words": 16
+          }
+        },
+        {
+          "id": "E7-05-X2",
+          "type": "application",
+          "text": "Sprint: many people walk home after work.\nRecover: breathe, relax your hands, and keep going.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 93,
+            "text_units": 93,
+            "words": 15
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": {
+          "type": "personal",
+          "note": "Beat your own median for this duration. No fixed WPM gate."
+        }
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "switch_to_accuracy_practice",
+        "fallback_lesson": "E7-03"
+      },
+      "next_lesson_ids": [
+        "E7-06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "speed"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E7-06",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Three-minute practice",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "Build speed while keeping accuracy at or above 95%",
+        "Keep an even rhythm"
+      ],
+      "prerequisites": [
+        "E7-05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "speed"
+      ],
+      "review_skills": [
+        "all"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Full character set.",
+      "instructions": {
+        "en": "Keep a steady pace. If accuracy drops below 95%, slow down on the next attempt.",
+        "bn": "সমান গতিতে টাইপ করুন। নির্ভুলতা ৯৫%-এর নিচে নামলে পরের বার একটু ধীরে লিখুন।"
+      },
+      "exercises": [
+        {
+          "id": "E7-06-X1",
+          "type": "timed",
+          "text": "Learning a new skill rarely happens in a straight line. Some days your fingers feel quick and sure; other days every word seems to fight back. Both kinds of day are normal. What matters is the habit of returning to practice, even for a few minutes. Over weeks, those short sessions add up. You begin to notice that common words flow without thought, that your hands find the right keys on their own, and that you can look at the screen instead of the keyboard. At that point, typing stops being a task you think about and becomes a tool you simply use. Keep your practice short, regular, and focused on accuracy, and let speed follow.",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 180
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 634,
+            "text_units": 634,
+            "words": 116
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": {
+          "type": "personal",
+          "note": "Beat your own median for this duration. No fixed WPM gate."
+        }
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 1,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "switch_to_accuracy_practice",
+        "fallback_lesson": "E7-03"
+      },
+      "next_lesson_ids": [
+        "E7-07"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "speed"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E7-07",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Mock work-style typing check",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "Build speed while keeping accuracy at or above 95%",
+        "Keep an even rhythm"
+      ],
+      "prerequisites": [
+        "E7-06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "speed"
+      ],
+      "review_skills": [
+        "all"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Full character set.",
+      "instructions": {
+        "en": "Keep a steady pace. If accuracy drops below 95%, slow down on the next attempt.",
+        "bn": "সমান গতিতে টাইপ করুন। নির্ভুলতা ৯৫%-এর নিচে নামলে পরের বার একটু ধীরে লিখুন।"
+      },
+      "exercises": [
+        {
+          "id": "E7-07-X1",
+          "type": "timed",
+          "text": "Subject: Updated delivery schedule\nDear colleagues,\nFrom next Monday, deliveries to the north warehouse will arrive between 7:00 and 9:00 am instead of the afternoon. Please plan staff shifts accordingly. Orders placed after 4:00 pm will be packed the following morning. If a customer asks about delays, explain the new timetable and offer the tracking link. Thank you for helping the change go smoothly.\nBest regards,\nOperations team",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 180
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 434,
+            "text_units": 434,
+            "words": 68
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": {
+          "type": "personal",
+          "note": "Beat your own median for this duration. No fixed WPM gate."
+        }
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 1,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "switch_to_accuracy_practice",
+        "fallback_lesson": "E7-03"
+      },
+      "next_lesson_ids": [
+        "E7-08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "speed"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E7-08",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E7",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Final course assessment",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "final_assessment",
+      "optional": false,
+      "objectives": [
+        "Show accurate typing on unseen text",
+        "Record a course result"
+      ],
+      "prerequisites": [
+        "E7-07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "final_assessment"
+      ],
+      "review_skills": [],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "en": "Two unseen passages in assessment mode. Corrections are allowed but counted.",
+        "bn": "মূল্যায়ন মোডে দুটি নতুন অনুচ্ছেদ। সংশোধন করা যাবে, তবে তা হিসাবে ধরা হবে।"
+      },
+      "exercises": [
+        {
+          "id": "E7-08-X1",
+          "type": "assessment",
+          "text": null,
+          "bank_ref": "EN-AS-03",
+          "skill_targets": [
+            "final"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "assessment_strict",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": null
+        },
+        {
+          "id": "E7-08-X2",
+          "type": "assessment",
+          "text": null,
+          "bank_ref": "EN-AS-04",
+          "skill_targets": [
+            "final"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "assessment_strict",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": null
+        }
+      ],
+      "assessment": {
+        "type": "final",
+        "rules_ref": "ASSESSMENT_AND_SCORING.md#final-assessment"
+      },
+      "pass_rules": {
+        "profile": "final",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "assessment"
+        ],
+        "speed_goal": null,
+        "note": "The course is passed on accuracy. Speed is reported, not gated."
+      },
+      "mastery_rules": null,
+      "remediation": {
+        "on_fail": "targeted_review_then_retest",
+        "retest_after_hours": 24
+      },
+      "next_lesson_ids": [],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "final"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

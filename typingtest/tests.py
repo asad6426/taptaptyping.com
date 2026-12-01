@@ -18,6 +18,11 @@ from .models import ContentItem, ContentReport, TestResult, TestSession, UserPre
 from .scoring import score_typed_text, split_units
 
 
+def setUpModule():
+    # Earlier test modules may have used up the limit already
+    tearDownModule()
+
+
 def tearDownModule():
     # These tests send enough requests to reach the site-wide limit per IP
     middleware._request_counts.clear()

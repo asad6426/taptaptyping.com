@@ -57,6 +57,7 @@
             this.settled = 0;
             this.attempts = 0;
             this.correctAttempts = 0;
+            this.unitCounts = {};
             this.corrections = 0;
             this.pending = '';
             this.startedAt = null;
@@ -72,6 +73,11 @@
         /** Text still being composed by an IME. Never scored, never starts the timer. */
         compose(text) {
             if (!this.finished) this.pending = text || '';
+        }
+
+        /** Attempts and errors for each target text unit, as {unit: [attempts, errors]}. */
+        unitStats() {
+            return JSON.parse(JSON.stringify(this.unitCounts));
         }
 
         /** The committed text. The page restores this when input is rejected. */
@@ -129,7 +135,14 @@
         settle(upTo) {
             for (let i = this.settled; i < upTo; i++) {
                 this.attempts++;
-                if (this.units[i] === this.target[i]) this.correctAttempts++;
+                const ok = this.units[i] === this.target[i];
+                if (ok) this.correctAttempts++;
+                const unit = this.target[i];
+                if (unit !== undefined) {
+                    const counts = this.unitCounts[unit] || (this.unitCounts[unit] = [0, 0]);
+                    counts[0]++;
+                    if (!ok) counts[1]++;
+                }
             }
             this.settled = Math.max(this.settled, upTo);
         }

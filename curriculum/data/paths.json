@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "status": "proposed_defaults_configurable",
+  "english": {
+    "placement": {
+      "exercises": ["E0-02-X1", "E0-02-X2"],
+      "measure": "net_wpm and accuracy on EN-AS-01 and EN-AS-02, assessment_strict mode",
+      "rules": [
+        {"if": "learner stops early or accuracy < 0.85", "start": "E1-01", "path": "absolute_beginner"},
+        {"if": "accuracy >= 0.85 and net_wpm < 15", "start": "E1-01", "path": "absolute_beginner", "offer_test_out": ["E1-12"]},
+        {"if": "accuracy >= 0.90 and 15 <= net_wpm < 25", "start": "E2-07", "path": "existing_typist", "offer_test_out": ["E2-16"]},
+        {"if": "accuracy >= 0.92 and 25 <= net_wpm < 40", "start": "E3-01", "path": "existing_typist", "offer_test_out": ["E3-12", "E4-12"]},
+        {"if": "accuracy >= 0.95 and net_wpm >= 40", "start": "E5-01", "path": "existing_typist", "offer_test_out": ["E5-08", "E6-12"]}
+      ],
+      "note": "Thresholds are product guesses to tune with real data. A learner can always choose an earlier start."
+    },
+    "test_out": {
+      "how": "Take the module checkpoint first. Passing at mastery level (>= 0.98 on two unseen texts) marks the module's lessons as skipped-by-test, not completed or mastered.",
+      "retry_limit_per_day": 2
+    },
+    "job_preparation": {
+      "start": "E0-02",
+      "then": ["E6-01", "E6-02", "E6-04", "E6-06", "E6-09", "E6-10", "E6-12", "E7-02", "E7-04", "E7-06", "E7-07"],
+      "note": "Generic practice only. It does not represent any official examination or employer standard."
+    },
+    "returning_learner": "See ADAPTIVE_ENGINE.md, section Return after time away."
+  },
+  "bangla": {
+    "track_choice": {
+      "question": "Do you already type Bangla comfortably with an input method?",
+      "no": "BN-PHONETIC",
+      "yes": "BN-FLUENCY",
+      "not_sure": "take BN-S03 first"
+    },
+    "placement": {
+      "exercises": ["BN-S03-X1", "BN-S03-X2"],
+      "measure": "accuracy and net text units per minute (CPM) on BN-AS-01 and BN-AS-02",
+      "rules": [
+        {"if": "cannot produce the text or accuracy < 0.80", "start": "BP-F01", "track": "BN-PHONETIC"},
+        {"if": "accuracy >= 0.80 and errors are mostly conjuncts", "start": "BP-C01", "track": "BN-PHONETIC"},
+        {"if": "accuracy >= 0.90 and cpm < 60", "start": "BP-W01", "track": "BN-PHONETIC"},
+        {"if": "accuracy >= 0.92 and cpm >= 60", "start": "BF-W01", "track": "BN-FLUENCY"},
+        {"if": "accuracy >= 0.95 and cpm >= 100", "start": "BF-S01", "track": "BN-FLUENCY", "offer_test_out": ["BF-K01"]}
+      ],
+      "note": "CPM thresholds are uncalibrated guesses. Bangla speed depends heavily on the input method, so speed is only compared for the same method."
+    },
+    "job_preparation": {
+      "start": "BN-S03",
+      "then": ["BF-R01", "BF-R02", "BF-R03", "BF-R04", "BF-R05", "BF-R06", "BF-A01", "BF-A02", "BF-T01", "BF-T02", "BF-T03", "BF-K02"],
+      "note": "Generic office text. No official examination requirements are implied."
+    }
+  }
+}

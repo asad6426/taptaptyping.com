@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://taptaptyping.com/schemas/lesson.schema.json",
+  "title": "TapTapTyping lesson",
+  "type": "object",
+  "required": ["id", "version", "course_id", "module_id", "language", "interface_language", "input_method", "keyboard_layout",
+               "title", "level", "kind", "optional", "objectives", "prerequisites", "prerequisites_any", "estimated_duration_seconds",
+               "new_skills", "review_skills", "allowed_characters", "instructions", "exercises", "assessment", "pass_rules",
+               "mastery_rules", "remediation", "next_lesson_ids", "next_by_track", "optional_next_ids", "tags",
+               "editorial_status", "mapping_validation_status"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^(E[0-7]-\\d{2}|BN-S\\d{2}|BP-[FKVCWTP]\\d{2}|BF-[WCSKPRAT]\\d{2})$"},
+    "version": {"type": "string"},
+    "course_id": {"enum": ["EN-QWERTY", "BN-SHARED", "BN-PHONETIC", "BN-FLUENCY"]},
+    "module_id": {"type": "string"},
+    "language": {"enum": ["en", "bn"]},
+    "interface_language": {"enum": ["en", "bn"]},
+    "input_method": {"enum": ["direct_keyboard", "bangla_phonetic_unspecified", "learner_selected"]},
+    "keyboard_layout": {"type": ["string", "null"], "description": "us_qwerty for English; null where no layout is assumed"},
+    "title": {"type": "string"},
+    "title_translation": {"type": ["string", "null"]},
+    "level": {"enum": ["beginner", "beginner_plus", "intermediate", "advanced", "any"]},
+    "kind": {"enum": ["standard", "review", "checkpoint", "orientation", "setup", "placement", "timed", "final_assessment"]},
+    "optional": {"type": "boolean"},
+    "objectives": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "prerequisites": {"type": "array", "items": {"type": "string"}, "description": "All must be passed or skipped by test"},
+    "prerequisites_any": {"type": "array", "items": {"type": "string"}, "description": "At least one must be passed; used where two tracks join"},
+    "estimated_duration_seconds": {"type": "integer", "minimum": 60},
+    "new_skills": {"type": "array", "items": {"type": "string"}},
+    "review_skills": {"type": "array", "items": {"type": "string"}},
+    "allowed_characters": {
+      "description": "List of characters for restricted English lessons; 'checked_by_validator' for Bangla letter lessons; null when unrestricted",
+      "oneOf": [{"type": "array", "items": {"type": "string"}}, {"const": "checked_by_validator"}, {"type": "null"}]
+    },
+    "restriction_note": {"type": ["string", "null"]},
+    "instructions": {"type": "object", "properties": {"en": {"type": "string"}, "bn": {"type": "string"}}},
+    "exercises": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/exercise"}},
+    "assessment": {"type": ["object", "null"]},
+    "pass_rules": {"$ref": "#/$defs/pass_rules"},
+    "mastery_rules": {"oneOf": [{"type": "null"}, {"type": "object", "required": ["min_accuracy", "distinct_exercises", "must_include_unseen_text", "min_text_units_each"]}]},
+    "remediation": {"type": ["object", "null"]},
+    "next_lesson_ids": {"type": "array", "items": {"type": "string"}},
+    "next_by_track": {"type": ["object", "null"], "additionalProperties": {"type": "string"}},
+    "optional_next_ids": {"type": "array", "items": {"type": "string"}},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "editorial_status": {"enum": ["drafted_unreviewed", "in_review", "approved", "rejected"]},
+    "mapping_validation_status": {"enum": ["not_applicable_standard_qwerty", "output_focused_no_keystroke_claims", "verified", "unverified"]}
+  },
+  "$defs": {
+    "exercise": {
+      "type": "object",
+      "required": ["id", "type", "text", "bank_ref", "skill_targets", "hint_policy", "correction_policy", "completion", "eligibility", "measured"],
+      "properties": {
+        "id": {"type": "string"},
+        "type": {"enum": ["guided", "mixed", "application", "mini_check", "review", "timed", "assessment", "setup"]},
+        "text": {"type": ["string", "null"], "description": "NFC text; null only when bank_ref is set"},
+        "bank_ref": {"type": ["string", "null"]},
+        "skill_targets": {"type": "array", "items": {"type": "string"}},
+        "hint_policy": {"enum": ["keyboard_guide_and_finger_hints", "finger_hint_after_error", "hint_on_request", "no_hints"]},
+        "correction_policy": {"enum": ["learning", "learning_counted", "assessment_strict"]},
+        "completion": {"type": "object", "required": ["type"], "properties": {"type": {"enum": ["complete_text", "timed"]}, "seconds": {"type": "integer"}}},
+        "eligibility": {"type": "object"},
+        "measured": {"type": ["object", "null"], "properties": {"code_points": {"type": "integer"}, "text_units": {"type": "integer"}, "words": {"type": "integer"}}}
+      }
+    },
+    "pass_rules": {
+      "type": "object",
+      "required": ["profile", "min_accuracy", "evaluated_on", "speed_goal"],
+      "properties": {
+        "profile": {"enum": ["standard", "beginner", "participation", "final"]},
+        "min_accuracy": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "evaluated_on": {"type": "array", "items": {"type": "string"}},
+        "speed_goal": {"type": ["object", "null"]}
+      }
+    }
+  }
+}

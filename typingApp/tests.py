@@ -84,7 +84,8 @@ class HomepageTests(TestCase):
 
     def test_home_links_to_every_section(self):
         response = self.client.get('/')
-        for path in ('/taptap/', '/typing-lessons/', '/typingGames/', '/leaderboard/',
+        self.assertContains(response, 'class="home-card" href="https://taptaptyping.com/lessons/"')
+        for path in ('/taptap/', '/typingGames/', '/leaderboard/',
                      '/dashboard/', '/certificate/', '/blogs/'):
             self.assertContains(response, f'class="home-card" href="{path}"')
 

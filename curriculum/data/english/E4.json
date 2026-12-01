@@ -1,0 +1,3062 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E4",
+  "lessons": [
+    {
+      "id": "E4-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Capital letters and full stops",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: capital letters and full stops",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E3-12"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:.",
+        "capital_sentence_start"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        ",",
+        ".",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-01-X1",
+          "type": "guided",
+          "text": "The sun is up. We walk to school. It is a warm day.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 13
+          }
+        },
+        {
+          "id": "E4-01-X2",
+          "type": "mixed",
+          "text": "My friend has a red bike. She rides it to the park. I take the bus.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 67,
+            "text_units": 67,
+            "words": 16
+          }
+        },
+        {
+          "id": "E4-01-X3",
+          "type": "application",
+          "text": "Our class starts at nine. The teacher writes a plan on the board. We read the plan and begin our work. The room is quiet and calm.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 130,
+            "text_units": 130,
+            "words": 27
+          }
+        },
+        {
+          "id": "E4-01-X4",
+          "type": "mini_check",
+          "text": "Dad cooks rice for dinner. The kitchen smells good. We set the table.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 69,
+            "text_units": 69,
+            "words": 13
+          }
+        },
+        {
+          "id": "E4-01-X5",
+          "type": "review",
+          "text": "Start each sentence with a capital. End it with a full stop.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 12
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-01-X5",
+        "fallback_lesson": "E3-12"
+      },
+      "next_lesson_ids": [
+        "E4-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Commas in lists and pauses",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: commas in lists and pauses",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:,"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        ",",
+        ".",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-02-X1",
+          "type": "guided",
+          "text": "We need eggs, milk, and bread. Red, blue, and green are bright.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 63,
+            "text_units": 63,
+            "words": 12
+          }
+        },
+        {
+          "id": "E4-02-X2",
+          "type": "mixed",
+          "text": "After lunch, we went outside. The air was cool, fresh, and clean.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 65,
+            "text_units": 65,
+            "words": 12
+          }
+        },
+        {
+          "id": "E4-02-X3",
+          "type": "application",
+          "text": "On Monday, Rina visited the market. She bought rice, onions, and fish. Later, she cooked a simple meal for her family.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 118,
+            "text_units": 118,
+            "words": 21
+          }
+        },
+        {
+          "id": "E4-02-X4",
+          "type": "mini_check",
+          "text": "Before the test, Amir slept well. He felt calm, ready, and awake.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 65,
+            "text_units": 65,
+            "words": 12
+          }
+        },
+        {
+          "id": "E4-02-X5",
+          "type": "review",
+          "text": "Use a comma between items in a list, and after a short opening phrase.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 70,
+            "text_units": 70,
+            "words": 14
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-02-X5",
+        "fallback_lesson": "E4-01"
+      },
+      "next_lesson_ids": [
+        "E4-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Apostrophes",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: apostrophes",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:'"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "'",
+        ",",
+        ".",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-03-X1",
+          "type": "guided",
+          "text": "It's late. Don't run. We're nearly there. That's Sam's coat.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-03-X2",
+          "type": "mixed",
+          "text": "I can't find my keys. They're not in Mina's bag, and they aren't on the desk.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 77,
+            "text_units": 77,
+            "words": 16
+          }
+        },
+        {
+          "id": "E4-03-X3",
+          "type": "application",
+          "text": "Today's lesson is short. You'll type a few sentences, and it's fine to slow down. Your teacher's advice is simple. Aim for accuracy first.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 138,
+            "text_units": 138,
+            "words": 24
+          }
+        },
+        {
+          "id": "E4-03-X4",
+          "type": "mini_check",
+          "text": "We've finished the plan. Let's check the team's notes before we leave.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 70,
+            "text_units": 70,
+            "words": 12
+          }
+        },
+        {
+          "id": "E4-03-X5",
+          "type": "review",
+          "text": "An apostrophe joins words like don't, or shows that something belongs to someone.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 81,
+            "text_units": 81,
+            "words": 13
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-03-X5",
+        "fallback_lesson": "E4-02"
+      },
+      "next_lesson_ids": [
+        "E4-04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-04",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Question marks",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: question marks",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:?"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "'",
+        ",",
+        ".",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-04-X1",
+          "type": "guided",
+          "text": "Where is the station? Is it far? Can we walk there?",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 11
+          }
+        },
+        {
+          "id": "E4-04-X2",
+          "type": "mixed",
+          "text": "Did you eat lunch? Yes, I had soup. Would you like some tea?",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 13
+          }
+        },
+        {
+          "id": "E4-04-X3",
+          "type": "application",
+          "text": "The new student looked around. Where should she sit? Who could help her? A friendly girl smiled and pointed to an empty chair. Was it free? It was.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 147,
+            "text_units": 147,
+            "words": 28
+          }
+        },
+        {
+          "id": "E4-04-X4",
+          "type": "mini_check",
+          "text": "What time does the shop open? Is it open on Friday?",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 51,
+            "words": 11
+          }
+        },
+        {
+          "id": "E4-04-X5",
+          "type": "review",
+          "text": "End a direct question with a question mark.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-04-X5",
+        "fallback_lesson": "E4-03"
+      },
+      "next_lesson_ids": [
+        "E4-05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-05",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Exclamation marks",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: exclamation marks",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:!"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "'",
+        ",",
+        ".",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-05-X1",
+          "type": "guided",
+          "text": "Watch out! The floor is wet. Well done! You finished.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 53,
+            "text_units": 53,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-05-X2",
+          "type": "mixed",
+          "text": "What a lovely garden! Did you plant these flowers yourself?",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-05-X3",
+          "type": "application",
+          "text": "The match was close. With one minute left, our team scored! Everyone cheered. What a game it was!",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 97,
+            "text_units": 97,
+            "words": 18
+          }
+        },
+        {
+          "id": "E4-05-X4",
+          "type": "mini_check",
+          "text": "Hurry up! The bus is here. Thank you for waiting!",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 49,
+            "text_units": 49,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-05-X5",
+          "type": "review",
+          "text": "Use an exclamation mark for strong feeling. One is enough.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 10
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-05-X5",
+        "fallback_lesson": "E4-04"
+      },
+      "next_lesson_ids": [
+        "E4-06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-06",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Quotation marks",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: quotation marks",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:\""
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "\"",
+        "'",
+        ",",
+        ".",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-06-X1",
+          "type": "guided",
+          "text": "She said, \"Good morning.\" He replied, \"Hello.\"",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 46,
+            "text_units": 46,
+            "words": 7
+          }
+        },
+        {
+          "id": "E4-06-X2",
+          "type": "mixed",
+          "text": "\"Is the library open?\" asked Tom. \"Yes, until six,\" said the guard.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 67,
+            "text_units": 67,
+            "words": 12
+          }
+        },
+        {
+          "id": "E4-06-X3",
+          "type": "application",
+          "text": "My grandmother often says, \"Small steps every day add up.\" I think of her words when practice feels slow. \"Keep going,\" I tell myself.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 134,
+            "text_units": 134,
+            "words": 24
+          }
+        },
+        {
+          "id": "E4-06-X4",
+          "type": "mini_check",
+          "text": "\"Please close the door,\" said the nurse. \"It is cold outside.\"",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 62,
+            "text_units": 62,
+            "words": 11
+          }
+        },
+        {
+          "id": "E4-06-X5",
+          "type": "review",
+          "text": "Put the exact words someone says inside quotation marks.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 56,
+            "text_units": 56,
+            "words": 9
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-06-X5",
+        "fallback_lesson": "E4-05"
+      },
+      "next_lesson_ids": [
+        "E4-07"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-07",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Colons",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: colons",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation::"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "\"",
+        "'",
+        ",",
+        ".",
+        ":",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-07-X1",
+          "type": "guided",
+          "text": "Bring three things: a pen, a notebook, and water.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 49,
+            "text_units": 49,
+            "words": 9
+          }
+        },
+        {
+          "id": "E4-07-X2",
+          "type": "mixed",
+          "text": "The rule is simple: check your work before you send it.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 11
+          }
+        },
+        {
+          "id": "E4-07-X3",
+          "type": "application",
+          "text": "Here is the plan for Saturday: meet at the gate, walk to the lake, and eat lunch under the trees. Remember one thing: bring a hat.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 130,
+            "text_units": 130,
+            "words": 26
+          }
+        },
+        {
+          "id": "E4-07-X4",
+          "type": "mini_check",
+          "text": "The shop sells two items: fresh bread and hot tea.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 50,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-07-X5",
+          "type": "review",
+          "text": "A colon can introduce a list or an explanation.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 9
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-07-X5",
+        "fallback_lesson": "E4-06"
+      },
+      "next_lesson_ids": [
+        "E4-08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-08",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Semicolons",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: semicolons",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:;"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "\"",
+        "'",
+        ",",
+        ".",
+        ":",
+        ";",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-08-X1",
+          "type": "guided",
+          "text": "It rained all day; we stayed inside.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 7
+          }
+        },
+        {
+          "id": "E4-08-X2",
+          "type": "mixed",
+          "text": "The bus was late; however, we still arrived on time.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-08-X3",
+          "type": "application",
+          "text": "Some people type fast; others type carefully. Both skills matter; accuracy comes first, and speed grows with practice.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 118,
+            "text_units": 118,
+            "words": 18
+          }
+        },
+        {
+          "id": "E4-08-X4",
+          "type": "mini_check",
+          "text": "The room was quiet; everyone was reading.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 41,
+            "words": 7
+          }
+        },
+        {
+          "id": "E4-08-X5",
+          "type": "review",
+          "text": "A semicolon joins two closely related sentences.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 48,
+            "words": 7
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-08-X5",
+        "fallback_lesson": "E4-07"
+      },
+      "next_lesson_ids": [
+        "E4-09"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-09",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Hyphens",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: hyphens",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-08"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:-"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "\"",
+        "'",
+        ",",
+        "-",
+        ".",
+        ":",
+        ";",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-09-X1",
+          "type": "guided",
+          "text": "a well-known song, a two-day trip, a part-time job",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 50,
+            "words": 9
+          }
+        },
+        {
+          "id": "E4-09-X2",
+          "type": "mixed",
+          "text": "My brother-in-law works a full-time job at a well-run shop.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-09-X3",
+          "type": "application",
+          "text": "Our sister-in-law planned a three-hour picnic. The kids played a long, fun game of tag in the sun-warmed grass.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 111,
+            "text_units": 111,
+            "words": 19
+          }
+        },
+        {
+          "id": "E4-09-X4",
+          "type": "mini_check",
+          "text": "She has a part-time role and a well-paid side project.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 54,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-09-X5",
+          "type": "review",
+          "text": "A hyphen joins words that work together as one idea.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 52,
+            "words": 10
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-09-X5",
+        "fallback_lesson": "E4-08"
+      },
+      "next_lesson_ids": [
+        "E4-10"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-10",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Mixed punctuation",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: mixed punctuation",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-09"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e4:e4-10"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "\"",
+        "'",
+        ",",
+        "-",
+        ".",
+        ":",
+        ";",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-10-X1",
+          "type": "guided",
+          "text": "Wait! Did you lock the door? \"Yes,\" said Ana, \"it's locked.\"",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 11
+          }
+        },
+        {
+          "id": "E4-10-X2",
+          "type": "mixed",
+          "text": "Remember: check the date; check the time; then press send.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 10
+          }
+        },
+        {
+          "id": "E4-10-X3",
+          "type": "application",
+          "text": "The market was busy. \"Two kilos of rice, please,\" said Mr Khan. The seller smiled: \"Anything else?\" He shook his head. \"That's all, thank you!\"",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 143,
+            "text_units": 143,
+            "words": 25
+          }
+        },
+        {
+          "id": "E4-10-X4",
+          "type": "mini_check",
+          "text": "Is the report ready? Not yet; I'll finish it today. \"Great!\" said Lee.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 70,
+            "text_units": 70,
+            "words": 13
+          }
+        },
+        {
+          "id": "E4-10-X5",
+          "type": "review",
+          "text": "Read the whole sentence first, then type each mark in its place.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 12
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-10-X5",
+        "fallback_lesson": "E4-09"
+      },
+      "next_lesson_ids": [
+        "E4-11"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-11",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Short paragraphs with care",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: short paragraphs with care",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-10"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e4:e4-11"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "\"",
+        "'",
+        ",",
+        "-",
+        ".",
+        ":",
+        ";",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-11-X1",
+          "type": "guided",
+          "text": "Good typing starts with calm hands. Keep your eyes on the text, not the keys.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 77,
+            "text_units": 77,
+            "words": 15
+          }
+        },
+        {
+          "id": "E4-11-X2",
+          "type": "mixed",
+          "text": "Every day, Nadia practises for five minutes. She doesn't rush; she aims for clean, careful work.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 96,
+            "text_units": 96,
+            "words": 16
+          }
+        },
+        {
+          "id": "E4-11-X3",
+          "type": "application",
+          "text": "Last year, Omar could barely type a short message. He practised a little every evening. At first, progress was slow. Now he writes emails with ease, and he's proud of his steady work.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 183,
+            "text_units": 183,
+            "words": 33
+          }
+        },
+        {
+          "id": "E4-11-X4",
+          "type": "mini_check",
+          "text": "A clear message saves time. Check names, dates, and numbers before you send it.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 79,
+            "text_units": 79,
+            "words": 14
+          }
+        },
+        {
+          "id": "E4-11-X5",
+          "type": "review",
+          "text": "If you make a mistake, pause, fix it, and continue at a steady pace.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 68,
+            "text_units": 68,
+            "words": 14
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-11-X5",
+        "fallback_lesson": "E4-10"
+      },
+      "next_lesson_ids": [
+        "E4-12"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E4-12",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E4",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Sentence accuracy checkpoint",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "Practise: sentence accuracy checkpoint",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-11"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e4:e4-12"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals"
+      ],
+      "allowed_characters": [
+        " ",
+        "!",
+        "\"",
+        "'",
+        ",",
+        "-",
+        ".",
+        ":",
+        ";",
+        "?",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type each sentence exactly, including capitals and punctuation. Read ahead so your hands keep moving.",
+        "bn": "বড় হাতের অক্ষর ও বিরামচিহ্নসহ প্রতিটি বাক্য হুবহু টাইপ করুন। সামনের অংশ আগে পড়ে নিন, যাতে হাত না থামে।"
+      },
+      "exercises": [
+        {
+          "id": "E4-12-X1",
+          "type": "guided",
+          "text": "The lights went out. Nobody moved. Then someone laughed, and we all relaxed.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 76,
+            "text_units": 76,
+            "words": 13
+          }
+        },
+        {
+          "id": "E4-12-X2",
+          "type": "mixed",
+          "text": "\"Could you help me?\" asked the visitor. \"Of course,\" said Rita. \"Where are you going?\"",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 86,
+            "text_units": 86,
+            "words": 15
+          }
+        },
+        {
+          "id": "E4-12-X3",
+          "type": "application",
+          "text": "The festival began at dusk: lanterns glowed, drums played, and children danced. It's a night people remember; the whole town joins in, young and old.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 149,
+            "text_units": 149,
+            "words": 25
+          }
+        },
+        {
+          "id": "E4-12-X4",
+          "type": "mini_check",
+          "text": "Is everything ready? Almost: we still need chairs, cups, and a table-cloth.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 75,
+            "text_units": 75,
+            "words": 12
+          }
+        },
+        {
+          "id": "E4-12-X5",
+          "type": "review",
+          "text": "Checkpoint passed? Next, you will learn the number row.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 9
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "E4-12-X3",
+          "E4-12-X4"
+        ]
+      },
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E4-12-X5",
+        "fallback_lesson": "E4-11"
+      },
+      "next_lesson_ids": [
+        "E5-01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e4"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

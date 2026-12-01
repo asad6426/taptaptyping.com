@@ -1,0 +1,1587 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E5",
+  "lessons": [
+    {
+      "id": "E5-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Number row: 1 to 5",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: number row: 1 to 5",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E4-12"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:1",
+        "punctuation:2",
+        "punctuation:3",
+        "punctuation:4",
+        "punctuation:5"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-01-X1",
+          "type": "guided",
+          "text": "1 2 3 4 5 11 22 33 44 55 12 34 45 51 23",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 39,
+            "words": 15
+          }
+        },
+        {
+          "id": "E5-01-X2",
+          "type": "mixed",
+          "text": "15 24 31 42 53 135 241 352",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 26,
+            "text_units": 26,
+            "words": 8
+          }
+        },
+        {
+          "id": "E5-01-X3",
+          "type": "application",
+          "text": "We need 2 pens, 3 books, and 5 sheets of paper.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 11
+          }
+        },
+        {
+          "id": "E5-01-X4",
+          "type": "mini_check",
+          "text": "Room 14 is on floor 2. Bus 35 stops at gate 1.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 46,
+            "text_units": 46,
+            "words": 12
+          }
+        },
+        {
+          "id": "E5-01-X5",
+          "type": "review",
+          "text": "Keep your fingers anchored on the home row when you reach up.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 12
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-01-X5",
+        "fallback_lesson": "E4-12"
+      },
+      "next_lesson_ids": [
+        "E5-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E5-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Number row: 6 to 0",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: number row: 6 to 0",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:6",
+        "punctuation:7",
+        "punctuation:8",
+        "punctuation:9",
+        "punctuation:0"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-02-X1",
+          "type": "guided",
+          "text": "6 7 8 9 0 66 77 88 99 00 67 89 90 06",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 14
+          }
+        },
+        {
+          "id": "E5-02-X2",
+          "type": "mixed",
+          "text": "608 795 860 970 1 2 3 4 5 6 7 8 9 0",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 35,
+            "words": 14
+          }
+        },
+        {
+          "id": "E5-02-X3",
+          "type": "application",
+          "text": "The hall seats 980 people. Doors open at 7 and close at 10.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 13
+          }
+        },
+        {
+          "id": "E5-02-X4",
+          "type": "mini_check",
+          "text": "Flight 609 leaves from gate 8. Seats 46 and 47 are free.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 56,
+            "text_units": 56,
+            "words": 12
+          }
+        },
+        {
+          "id": "E5-02-X5",
+          "type": "review",
+          "text": "Return to the home row after each number.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 41,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-02-X5",
+        "fallback_lesson": "E5-01"
+      },
+      "next_lesson_ids": [
+        "E5-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E5-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Numbers in sentences",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: numbers in sentences",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e5:e5-03"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-03-X1",
+          "type": "guided",
+          "text": "10 20 30 40 50 60 70 80 90 100",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 30,
+            "text_units": 30,
+            "words": 10
+          }
+        },
+        {
+          "id": "E5-03-X2",
+          "type": "mixed",
+          "text": "125 340 465 1,000 2,500 9,999",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 29,
+            "text_units": 29,
+            "words": 6
+          }
+        },
+        {
+          "id": "E5-03-X3",
+          "type": "application",
+          "text": "Our team sold 125 tickets on Monday and 340 on Tuesday. That is 465 in two days.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 80,
+            "text_units": 80,
+            "words": 17
+          }
+        },
+        {
+          "id": "E5-03-X4",
+          "type": "mini_check",
+          "text": "The library has 2,500 books and 18 computers. It opened in 1998.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 12
+          }
+        },
+        {
+          "id": "E5-03-X5",
+          "type": "review",
+          "text": "Type numbers digit by digit; accuracy matters more than speed.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 62,
+            "text_units": 62,
+            "words": 10
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-03-X5",
+        "fallback_lesson": "E5-02"
+      },
+      "next_lesson_ids": [
+        "E5-04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E5-04",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Dates and times",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: dates and times",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:/"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-04-X1",
+          "type": "guided",
+          "text": "01/02 15/06 31/12 07:30 12:00 18:45",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 35,
+            "words": 6
+          }
+        },
+        {
+          "id": "E5-04-X2",
+          "type": "mixed",
+          "text": "Mon 09:00, Wed 14:30, Fri 16:15",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 31,
+            "words": 6
+          }
+        },
+        {
+          "id": "E5-04-X3",
+          "type": "application",
+          "text": "The meeting is on 12/05/2026 at 10:30. Please arrive by 10:15.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 62,
+            "text_units": 62,
+            "words": 11
+          }
+        },
+        {
+          "id": "E5-04-X4",
+          "type": "mini_check",
+          "text": "Train times: 06:45, 09:20, and 17:55. The last one is on 31/12.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 63,
+            "text_units": 63,
+            "words": 12
+          }
+        },
+        {
+          "id": "E5-04-X5",
+          "type": "review",
+          "text": "Check every digit in a date or time before you continue.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 56,
+            "text_units": 56,
+            "words": 11
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-04-X5",
+        "fallback_lesson": "E5-03"
+      },
+      "next_lesson_ids": [
+        "E5-05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E5-05",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Money, percentages and #",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: money, percentages and #",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:$",
+        "punctuation:%",
+        "punctuation:&",
+        "punctuation:#"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-05-X1",
+          "type": "guided",
+          "text": "$5 $20 $150 10% 25% 50% A & B #1 #2",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 35,
+            "words": 11
+          }
+        },
+        {
+          "id": "E5-05-X2",
+          "type": "mixed",
+          "text": "$3.50 $12.99 15% off #7 & #8",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 28,
+            "text_units": 28,
+            "words": 7
+          }
+        },
+        {
+          "id": "E5-05-X3",
+          "type": "application",
+          "text": "The jacket costs $45, but today it is 20% off. Tea & cake cost $6.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 15
+          }
+        },
+        {
+          "id": "E5-05-X4",
+          "type": "mini_check",
+          "text": "Prices rose by 3% this year. A book now costs $12 & a pen costs $2.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 67,
+            "text_units": 67,
+            "words": 16
+          }
+        },
+        {
+          "id": "E5-05-X5",
+          "type": "review",
+          "text": "Hold Shift with the opposite hand when you type a symbol.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 57,
+            "text_units": 57,
+            "words": 11
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-05-X5",
+        "fallback_lesson": "E5-04"
+      },
+      "next_lesson_ids": [
+        "E5-06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E5-06",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Email-style addresses",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: email-style addresses",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:@",
+        "punctuation:_"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-06-X1",
+          "type": "guided",
+          "text": "name@example.com my_file team@example.org",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 41,
+            "words": 3
+          }
+        },
+        {
+          "id": "E5-06-X2",
+          "type": "mixed",
+          "text": "info@example.org user_01 team.lead@example.net",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 46,
+            "text_units": 46,
+            "words": 3
+          }
+        },
+        {
+          "id": "E5-06-X3",
+          "type": "application",
+          "text": "Write to help@example.com or sales_team@example.org for support.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 7
+          }
+        },
+        {
+          "id": "E5-06-X4",
+          "type": "mini_check",
+          "text": "My work address is first.last@example.net and my username is green_leaf_7.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 74,
+            "text_units": 74,
+            "words": 10
+          }
+        },
+        {
+          "id": "E5-06-X5",
+          "type": "review",
+          "text": "Example addresses use example.com, which is reserved for examples.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 9
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-06-X5",
+        "fallback_lesson": "E5-05"
+      },
+      "next_lesson_ids": [
+        "E5-07"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E5-07",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Brackets and slashes",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: brackets and slashes",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "punctuation:(",
+        "punctuation:)",
+        "punctuation:[",
+        "punctuation:]"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-07-X1",
+          "type": "guided",
+          "text": "( ) [ ] (a) [b] (yes) [no]",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 26,
+            "text_units": 26,
+            "words": 8
+          }
+        },
+        {
+          "id": "E5-07-X2",
+          "type": "mixed",
+          "text": "(see page 4) [draft] (two) [three]",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 34,
+            "text_units": 34,
+            "words": 6
+          }
+        },
+        {
+          "id": "E5-07-X3",
+          "type": "application",
+          "text": "Bring your ID (passport or card) and the form [page 2]. Answer yes/no.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 70,
+            "text_units": 70,
+            "words": 13
+          }
+        },
+        {
+          "id": "E5-07-X4",
+          "type": "mini_check",
+          "text": "The guide (2nd edition) lists 3 routes [north, east, and south].",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 11
+          }
+        },
+        {
+          "id": "E5-07-X5",
+          "type": "review",
+          "text": "Type opening and closing brackets as a pair, then check them.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 11
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-07-X5",
+        "fallback_lesson": "E5-06"
+      },
+      "next_lesson_ids": [
+        "E5-08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E5-08",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E5",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Numbers and symbols checkpoint",
+      "title_translation": null,
+      "level": "intermediate",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "Practise: numbers and symbols checkpoint",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e5:e5-08"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Reach up from the home row for each number or symbol, then return. Check every digit.",
+        "bn": "প্রতিটি সংখ্যা বা চিহ্নের জন্য হোম রো থেকে আঙুল তুলুন, তারপর ফিরিয়ে আনুন। প্রতিটি অঙ্ক মিলিয়ে নিন।"
+      },
+      "exercises": [
+        {
+          "id": "E5-08-X1",
+          "type": "guided",
+          "text": "12/10 08:45 $7.20 15% #3 (A) [B]",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 32,
+            "words": 7
+          }
+        },
+        {
+          "id": "E5-08-X2",
+          "type": "mixed",
+          "text": "contact@example.com user_9 2,750",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 32,
+            "words": 3
+          }
+        },
+        {
+          "id": "E5-08-X3",
+          "type": "application",
+          "text": "Order #4521 (2 items) ships on 09/11 at 14:00. Total: $38.50, a 10% saving. Questions? Email orders@example.com.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 112,
+            "text_units": 112,
+            "words": 17
+          }
+        },
+        {
+          "id": "E5-08-X4",
+          "type": "mini_check",
+          "text": "Room [B12] holds 30 people & opens at 08:30. Booking ref: rb_2026/15.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 69,
+            "text_units": 69,
+            "words": 12
+          }
+        },
+        {
+          "id": "E5-08-X5",
+          "type": "review",
+          "text": "Checkpoint passed? Next comes real-world typing.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 48,
+            "words": 6
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "E5-08-X3",
+          "E5-08-X4"
+        ]
+      },
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E5-08-X5",
+        "fallback_lesson": "E5-07"
+      },
+      "next_lesson_ids": [
+        "E6-01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e5"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

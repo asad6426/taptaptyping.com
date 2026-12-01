@@ -1,0 +1,328 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E0",
+  "lessons": [
+    {
+      "id": "E0-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E0",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Welcome: posture and home position",
+      "title_translation": "স্বাগতম: বসার ভঙ্গি ও হোম পজিশন",
+      "level": "beginner",
+      "kind": "orientation",
+      "optional": false,
+      "objectives": [
+        "Sit comfortably with relaxed shoulders",
+        "Find the F and J bumps without looking",
+        "Rest fingers on the home row"
+      ],
+      "prerequisites": [],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 180,
+      "new_skills": [
+        "posture",
+        "home_position"
+      ],
+      "review_skills": [],
+      "allowed_characters": [
+        "f",
+        "j",
+        " "
+      ],
+      "restriction_note": "Orientation only. F, J and Space are practised properly in E1-01.",
+      "instructions": {
+        "en": "Feel for the small bumps on F and J. Rest your index fingers there and the other fingers beside them. Press F, J and Space gently.",
+        "bn": "F আর J-এর ছোট উঁচু দাগ খুঁজুন। দুই তর্জনী সেখানে রাখুন, বাকি আঙুল পাশে। আলতো করে F, J আর Space চাপুন।"
+      },
+      "exercises": [
+        {
+          "id": "E0-01-X1",
+          "type": "setup",
+          "text": "f j f j f j",
+          "bank_ref": null,
+          "skill_targets": [
+            "home_position"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 11,
+            "text_units": 11,
+            "words": 6
+          }
+        },
+        {
+          "id": "E0-01-X2",
+          "type": "setup",
+          "text": "ff jj ff jj",
+          "bank_ref": null,
+          "skill_targets": [
+            "home_position"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 11,
+            "text_units": 11,
+            "words": 4
+          }
+        },
+        {
+          "id": "E0-01-X3",
+          "type": "mini_check",
+          "text": "fj jf fj jf",
+          "bank_ref": null,
+          "skill_targets": [
+            "home_position"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 11,
+            "text_units": 11,
+            "words": 4
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "participation",
+        "min_accuracy": null,
+        "evaluated_on": [],
+        "speed_goal": null,
+        "note": "Completing the activity is enough. It is not scored as passed or failed."
+      },
+      "mastery_rules": null,
+      "remediation": null,
+      "next_lesson_ids": [
+        "E0-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "orientation"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E0-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E0",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Placement check",
+      "title_translation": "স্তর নির্ধারণী পরীক্ষা",
+      "level": "any",
+      "kind": "placement",
+      "optional": false,
+      "objectives": [
+        "Measure current accuracy and speed",
+        "Suggest a starting point"
+      ],
+      "prerequisites": [
+        "E0-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 240,
+      "new_skills": [
+        "placement"
+      ],
+      "review_skills": [],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "en": "Type the two passages. You can stop early if they are too hard. Your result only chooses where to start.",
+        "bn": "দুটি অনুচ্ছেদ টাইপ করুন। কঠিন লাগলে আগেই থামতে পারেন। ফলাফল শুধু কোথা থেকে শুরু করবেন তা ঠিক করে।"
+      },
+      "exercises": [
+        {
+          "id": "E0-02-X1",
+          "type": "assessment",
+          "text": null,
+          "bank_ref": "EN-AS-01",
+          "skill_targets": [
+            "placement"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "assessment_strict",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": null
+        },
+        {
+          "id": "E0-02-X2",
+          "type": "assessment",
+          "text": null,
+          "bank_ref": "EN-AS-02",
+          "skill_targets": [
+            "placement"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "assessment_strict",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": null
+        }
+      ],
+      "assessment": {
+        "type": "placement",
+        "rules_ref": "paths.json#/english/placement"
+      },
+      "pass_rules": {
+        "profile": "participation",
+        "min_accuracy": null,
+        "evaluated_on": [],
+        "speed_goal": null,
+        "note": "Completing the activity is enough. It is not scored as passed or failed."
+      },
+      "mastery_rules": null,
+      "remediation": null,
+      "next_lesson_ids": [
+        "E0-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "placement"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E0-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E0",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Choose your path and check your setup",
+      "title_translation": "পথ বেছে নিন ও সেটআপ যাচাই করুন",
+      "level": "any",
+      "kind": "setup",
+      "optional": false,
+      "objectives": [
+        "Confirm the keyboard types the expected characters",
+        "Choose a learning path"
+      ],
+      "prerequisites": [
+        "E0-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 120,
+      "new_skills": [
+        "path_choice"
+      ],
+      "review_skills": [],
+      "allowed_characters": null,
+      "restriction_note": "Setup check. Any learner can type this, so it is not restricted.",
+      "instructions": {
+        "en": "Type the line below to check your keyboard. Then choose: start from the basics, follow your placement result, or practise for work.",
+        "bn": "কীবোর্ড ঠিক আছে কি না দেখতে নিচের লাইনটি টাইপ করুন। তারপর বেছে নিন: একদম শুরু থেকে, স্তর পরীক্ষার ফল অনুযায়ী, নাকি কাজের জন্য অনুশীলন।"
+      },
+      "exercises": [
+        {
+          "id": "E0-03-X1",
+          "type": "setup",
+          "text": "This is my keyboard check: a b c 1 2 3.",
+          "bank_ref": null,
+          "skill_targets": [
+            "setup"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 39,
+            "words": 11
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "participation",
+        "min_accuracy": null,
+        "evaluated_on": [],
+        "speed_goal": null,
+        "note": "Completing the activity is enough. It is not scored as passed or failed."
+      },
+      "mastery_rules": null,
+      "remediation": null,
+      "next_lesson_ids": [
+        "E1-01"
+      ],
+      "next_by_track": {
+        "absolute_beginner": "E1-01",
+        "existing_typist": "placement_result",
+        "job_preparation": "E6-01"
+      },
+      "optional_next_ids": [],
+      "tags": [
+        "setup",
+        "paths"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

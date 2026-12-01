@@ -1,0 +1,99 @@
+{
+  "version": "1.0.0",
+  "editorial_status": "drafted_unreviewed",
+  "note": "Bangla strings need native-speaker review. {placeholders} are filled by the app.",
+  "strings": {
+    "continue_lesson": {
+      "en": "Continue: {lesson_title}",
+      "bn": "চালিয়ে যান: {lesson_title}"
+    },
+    "continue_lesson_detail": {
+      "en": "You stopped at exercise {n} of {total}. It takes about {minutes} minutes to finish.",
+      "bn": "আপনি {total}টির মধ্যে {n} নম্বর অনুশীলনে থেমেছিলেন। শেষ করতে প্রায় {minutes} মিনিট লাগবে।"
+    },
+    "daily_plan_intro": {
+      "en": "Today's plan takes about {minutes} minutes: a warm-up, a short review, something new, and a quick check.",
+      "bn": "আজকের পরিকল্পনায় প্রায় {minutes} মিনিট লাগবে: একটু ওয়ার্ম-আপ, ছোট পুনরালোচনা, নতুন কিছু, আর একটি দ্রুত যাচাই।"
+    },
+    "daily_plan_short": {
+      "en": "Only have 2 minutes? Here is a shorter plan.",
+      "bn": "হাতে মাত্র ২ মিনিট? এই ছোট পরিকল্পনাটি নিন।"
+    },
+    "improvement_accuracy": {
+      "en": "Your accuracy on {skill} rose from {before}% to {after}% this week.",
+      "bn": "এই সপ্তাহে {skill}-এ আপনার নির্ভুলতা {before}% থেকে বেড়ে {after}% হয়েছে।"
+    },
+    "improvement_speed": {
+      "en": "On {duration} tests, your median speed went from {before} to {after} WPM.",
+      "bn": "{duration} পরীক্ষায় আপনার মধ্যম গতি {before} থেকে {after} WPM হয়েছে।"
+    },
+    "improvement_none_yet": {
+      "en": "Not enough practice yet to compare. A few more sessions will show your trend.",
+      "bn": "তুলনা করার মতো যথেষ্ট অনুশীলন এখনো হয়নি। আরও কয়েকবার অনুশীলন করলে আপনার অগ্রগতি দেখা যাবে।"
+    },
+    "return_after_absence": {
+      "en": "Welcome back. We'll start with a two-minute review of {skill} before moving on.",
+      "bn": "আবার স্বাগতম। এগোনোর আগে {skill} নিয়ে দুই মিনিটের একটু পুনরালোচনা করে নিই।"
+    },
+    "return_long_absence": {
+      "en": "Welcome back. It's been a while, so a short check will find the right place to continue. You keep all your progress.",
+      "bn": "আবার স্বাগতম। অনেকদিন পর এলেন, তাই একটি ছোট যাচাই করে ঠিক জায়গা থেকে শুরু করব। আপনার আগের সব অগ্রগতি থেকে যাবে।"
+    },
+    "reminder_opt_in": {
+      "en": "Would you like a reminder to practise? Choose a day and time, or skip. You can turn it off at any time.",
+      "bn": "অনুশীলনের কথা মনে করিয়ে দেব? দিন ও সময় বেছে নিন, অথবা বাদ দিন। যেকোনো সময় বন্ধ করতে পারবেন।"
+    },
+    "reminder_message": {
+      "en": "Your 5-minute plan is ready when you are.",
+      "bn": "আপনার ৫ মিনিটের পরিকল্পনা তৈরি আছে, সময় পেলে শুরু করুন।"
+    },
+    "weekly_summary": {
+      "en": "This week: {days} practice days, {minutes} active minutes. Most improved: {skill}. Needs practice: {weak_skill}.",
+      "bn": "এই সপ্তাহে: {days} দিন অনুশীলন, {minutes} মিনিট সক্রিয় সময়। সবচেয়ে উন্নতি: {skill}। আরও অনুশীলন দরকার: {weak_skill}।"
+    },
+    "next_recommended": {
+      "en": "Next: {lesson_title}. {reason}",
+      "bn": "এরপর: {lesson_title}। {reason}"
+    },
+    "next_reason_weak_skill": {
+      "en": "It practises {skill}, which needs work.",
+      "bn": "এতে {skill} অনুশীলন হবে, যেটিতে আরও চর্চা দরকার।"
+    },
+    "next_reason_new": {
+      "en": "You are ready for new material.",
+      "bn": "আপনি নতুন কিছু শেখার জন্য প্রস্তুত।"
+    },
+    "result_achievement": {
+      "en": "Well done: {achievement}.",
+      "bn": "চমৎকার: {achievement}।"
+    },
+    "result_passed": {
+      "en": "Passed with {accuracy}% accuracy.",
+      "bn": "{accuracy}% নির্ভুলতায় উত্তীর্ণ।"
+    },
+    "result_not_yet": {
+      "en": "Not passed yet: {accuracy}% accuracy, and {target}% is needed. Try the short review, then have another go with new text.",
+      "bn": "এখনো উত্তীর্ণ হয়নি: নির্ভুলতা {accuracy}%, দরকার {target}%। ছোট পুনরালোচনাটি করুন, তারপর নতুন লেখা দিয়ে আবার চেষ্টা করুন।"
+    },
+    "result_mastered": {
+      "en": "Mastered: 98% or better on two different texts.",
+      "bn": "আয়ত্ত হয়েছে: দুটি আলাদা লেখায় ৯৮% বা তার বেশি নির্ভুলতা।"
+    },
+    "break_reminder": {
+      "en": "You've practised for {minutes} minutes. A short break to stretch your hands and rest your eyes may help.",
+      "bn": "আপনি {minutes} মিনিট অনুশীলন করেছেন। হাত টানটান করে চোখকে একটু বিশ্রাম দিলে ভালো লাগতে পারে।"
+    },
+    "results_screen_reader_summary": {
+      "en": "Exercise complete. Accuracy {accuracy} percent. Speed {speed} words per minute. {errors} errors left uncorrected.",
+      "bn": "অনুশীলন শেষ। নির্ভুলতা {accuracy} শতাংশ। গতি প্রতি মিনিটে {speed} শব্দ। {errors}টি ভুল সংশোধন হয়নি।"
+    },
+    "personal_best_challenge": {
+      "en": "Your best on this test is {best} WPM at {accuracy}% accuracy. Try to match it with the same accuracy.",
+      "bn": "এই পরীক্ষায় আপনার সেরা ফল {best} WPM, নির্ভুলতা {accuracy}%। একই নির্ভুলতায় সেটি ছোঁয়ার চেষ্টা করুন।"
+    },
+    "mistake_collection": {
+      "en": "Your mistake collection has {count} items. Practise them in 2 minutes.",
+      "bn": "আপনার ভুলের তালিকায় {count}টি আছে। ২ মিনিটে এগুলো অনুশীলন করুন।"
+    }
+  }
+}

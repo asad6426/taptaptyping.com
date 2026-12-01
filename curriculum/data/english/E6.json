@@ -1,0 +1,2351 @@
+{
+  "course_id": "EN-QWERTY",
+  "module_id": "E6",
+  "lessons": [
+    {
+      "id": "E6-01",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Short messages",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: short messages",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E5-08"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-01"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-01-X1",
+          "type": "guided",
+          "text": "Hi Sara, running 10 minutes late. See you soon!",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 9
+          }
+        },
+        {
+          "id": "E6-01-X2",
+          "type": "mixed",
+          "text": "Thanks for the notes. Can we talk at 3? I'll call you.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 54,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-01-X3",
+          "type": "application",
+          "text": "Hi team, the shop opens late tomorrow because of a delivery. Please arrive at 10:00 instead of 9:00. Thanks!",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 108,
+            "text_units": 108,
+            "words": 19
+          }
+        },
+        {
+          "id": "E6-01-X4",
+          "type": "mini_check",
+          "text": "Got it, thanks. I'll bring the keys and lock up at 6.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 53,
+            "text_units": 53,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-01-X5",
+          "type": "review",
+          "text": "Keep messages short and check names and times.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 46,
+            "text_units": 46,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-01-X5",
+        "fallback_lesson": "E5-08"
+      },
+      "next_lesson_ids": [
+        "E6-02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-02",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Writing a short email",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: writing a short email",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-02"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-02-X1",
+          "type": "guided",
+          "text": "Dear Mr Rahman,\nThank you for your quick reply.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 9
+          }
+        },
+        {
+          "id": "E6-02-X2",
+          "type": "mixed",
+          "text": "Hello Ms Lee,\nI am writing to confirm our meeting on Thursday at 2:00 pm.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 73,
+            "text_units": 73,
+            "words": 15
+          }
+        },
+        {
+          "id": "E6-02-X3",
+          "type": "application",
+          "text": "Dear Ms Akter,\nThank you for sending the schedule. I have checked the dates and everything looks correct. I will share it with the team today.\nKind regards,\nNabil",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 162,
+            "text_units": 162,
+            "words": 29
+          }
+        },
+        {
+          "id": "E6-02-X4",
+          "type": "mini_check",
+          "text": "Hi Tom,\nCould you send the updated price list by Friday? Thanks in advance.\nBest wishes,\nAnika",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 94,
+            "text_units": 94,
+            "words": 17
+          }
+        },
+        {
+          "id": "E6-02-X5",
+          "type": "review",
+          "text": "Use a greeting, one clear purpose, and a polite close.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 54,
+            "words": 10
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-02-X5",
+        "fallback_lesson": "E6-01"
+      },
+      "next_lesson_ids": [
+        "E6-03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-03",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Notes and to-do lists",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: notes and to-do lists",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-03"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-03-X1",
+          "type": "guided",
+          "text": "To do:\n- call the bank\n- buy printer paper\n- send invoice #88",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 14
+          }
+        },
+        {
+          "id": "E6-03-X2",
+          "type": "mixed",
+          "text": "Notes, 4 June:\n- room booked for 2 hours\n- bring laptop & charger",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 65,
+            "text_units": 65,
+            "words": 14
+          }
+        },
+        {
+          "id": "E6-03-X3",
+          "type": "application",
+          "text": "Weekly tasks:\n- Monday: update the sales sheet\n- Wednesday: check stock levels\n- Friday: send the summary to the manager",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 120,
+            "text_units": 120,
+            "words": 21
+          }
+        },
+        {
+          "id": "E6-03-X4",
+          "type": "mini_check",
+          "text": "Shopping list:\n- rice (5 kg)\n- lentils\n- 2 bars of soap",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 13
+          }
+        },
+        {
+          "id": "E6-03-X5",
+          "type": "review",
+          "text": "Line breaks matter in lists. Press Enter at the end of each line.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 65,
+            "text_units": 65,
+            "words": 13
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-03-X5",
+        "fallback_lesson": "E6-02"
+      },
+      "next_lesson_ids": [
+        "E6-04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-04",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Forms and addresses",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: forms and addresses",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-04"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-04-X1",
+          "type": "guided",
+          "text": "Name: Laila Haque\nCity: Sylhet\nPostcode: 3100",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 45,
+            "text_units": 45,
+            "words": 7
+          }
+        },
+        {
+          "id": "E6-04-X2",
+          "type": "mixed",
+          "text": "Address: House 12, Road 5, Green Avenue\nPhone: 0123-456-789",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 59,
+            "text_units": 59,
+            "words": 9
+          }
+        },
+        {
+          "id": "E6-04-X3",
+          "type": "application",
+          "text": "Full name: Karim Ahmed\nDate of birth: 14/02/1995\nEmail: karim.ahmed@example.com\nAddress: Flat 3B, 22 Lake Road, Khulna 9100",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 123,
+            "text_units": 123,
+            "words": 18
+          }
+        },
+        {
+          "id": "E6-04-X4",
+          "type": "mini_check",
+          "text": "Company: Blue River Traders\nContact: Mina Das\nEmail: mina@example.org",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 69,
+            "text_units": 69,
+            "words": 9
+          }
+        },
+        {
+          "id": "E6-04-X5",
+          "type": "review",
+          "text": "Copy every letter and digit exactly. Forms need precision.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 58,
+            "text_units": 58,
+            "words": 9
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-04-X5",
+        "fallback_lesson": "E6-03"
+      },
+      "next_lesson_ids": [
+        "E6-05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-05",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Clear instructions",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: clear instructions",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-05"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-05-X1",
+          "type": "guided",
+          "text": "1. Switch on the printer.\n2. Load the paper.\n3. Press Start.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-05-X2",
+          "type": "mixed",
+          "text": "To reset your password, open Settings, choose Account, and select Reset.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 72,
+            "text_units": 72,
+            "words": 11
+          }
+        },
+        {
+          "id": "E6-05-X3",
+          "type": "application",
+          "text": "How to clean the screen:\n1. Turn the monitor off.\n2. Wipe it gently with a soft, dry cloth.\n3. Never spray liquid directly onto the screen.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 139,
+            "text_units": 139,
+            "words": 27
+          }
+        },
+        {
+          "id": "E6-05-X4",
+          "type": "mini_check",
+          "text": "Before you leave, turn off the lights, close the windows, and lock the door.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 76,
+            "text_units": 76,
+            "words": 14
+          }
+        },
+        {
+          "id": "E6-05-X5",
+          "type": "review",
+          "text": "Number steps in order and keep each step short.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 47,
+            "words": 9
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-05-X5",
+        "fallback_lesson": "E6-04"
+      },
+      "next_lesson_ids": [
+        "E6-06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-06",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Customer replies",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: customer replies",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-06"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-06-X1",
+          "type": "guided",
+          "text": "Thank you for your message. We are sorry for the delay.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 55,
+            "text_units": 55,
+            "words": 11
+          }
+        },
+        {
+          "id": "E6-06-X2",
+          "type": "mixed",
+          "text": "Your order #2391 has been shipped and should arrive within 3 days.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-06-X3",
+          "type": "application",
+          "text": "Dear customer,\nThank you for contacting us. We have checked your account and refunded $15 to your card. The money should appear within 5 working days. Please let us know if you need anything else.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 196,
+            "text_units": 196,
+            "words": 35
+          }
+        },
+        {
+          "id": "E6-06-X4",
+          "type": "mini_check",
+          "text": "We are happy to help. Could you share your order number so we can check?",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 72,
+            "text_units": 72,
+            "words": 15
+          }
+        },
+        {
+          "id": "E6-06-X5",
+          "type": "review",
+          "text": "Be polite, specific, and helpful.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 33,
+            "words": 5
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-06-X5",
+        "fallback_lesson": "E6-05"
+      },
+      "next_lesson_ids": [
+        "E6-07"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-07",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Meeting summaries",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: meeting summaries",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-07"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-07-X1",
+          "type": "guided",
+          "text": "Meeting: Planning\nDate: 03/03\nPresent: Asha, Ben, Chen",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 54,
+            "words": 8
+          }
+        },
+        {
+          "id": "E6-07-X2",
+          "type": "mixed",
+          "text": "Decision: launch the new menu on 1 April. Owner: Ben.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 53,
+            "text_units": 53,
+            "words": 10
+          }
+        },
+        {
+          "id": "E6-07-X3",
+          "type": "application",
+          "text": "Summary of today's meeting:\n- The budget was approved.\n- Asha will contact the printer by Tuesday.\n- Next meeting: 10 March at 11:00.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 133,
+            "text_units": 133,
+            "words": 24
+          }
+        },
+        {
+          "id": "E6-07-X4",
+          "type": "mini_check",
+          "text": "Action items: Chen updates the website; Asha books the hall.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 60,
+            "text_units": 60,
+            "words": 10
+          }
+        },
+        {
+          "id": "E6-07-X5",
+          "type": "review",
+          "text": "Summaries list decisions, owners, and dates.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 44,
+            "words": 6
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-07-X5",
+        "fallback_lesson": "E6-06"
+      },
+      "next_lesson_ids": [
+        "E6-08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-08",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Short report paragraphs",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: short report paragraphs",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-08"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-08-X1",
+          "type": "guided",
+          "text": "Sales rose by 8% in May compared with April.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 44,
+            "words": 9
+          }
+        },
+        {
+          "id": "E6-08-X2",
+          "type": "mixed",
+          "text": "Most customers visited on weekends, especially between 4 and 7 pm.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 11
+          }
+        },
+        {
+          "id": "E6-08-X3",
+          "type": "application",
+          "text": "In the first quarter, the shop served 1,240 customers. Weekend sales were strongest, and online orders grew steadily. Next quarter, we plan to extend opening hours on Fridays and review stock more often.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 203,
+            "text_units": 203,
+            "words": 33
+          }
+        },
+        {
+          "id": "E6-08-X4",
+          "type": "mini_check",
+          "text": "Staff training finished on time, and customer complaints fell by a third.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 73,
+            "text_units": 73,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-08-X5",
+          "type": "review",
+          "text": "State the fact, give a number, and explain what it means.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 57,
+            "text_units": 57,
+            "words": 11
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-08-X5",
+        "fallback_lesson": "E6-07"
+      },
+      "next_lesson_ids": [
+        "E6-09"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-09",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Data entry",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: data entry",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-08"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-09"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-09-X1",
+          "type": "guided",
+          "text": "ID 1042 | Rina Paul | Accounts | 2019",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 37,
+            "words": 9
+          }
+        },
+        {
+          "id": "E6-09-X2",
+          "type": "mixed",
+          "text": "ID 1043 | Jamal Uddin | Sales | 2021",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 9
+          }
+        },
+        {
+          "id": "E6-09-X3",
+          "type": "application",
+          "text": "ID 2001 | Farid Hasan | Support | 0171-555-0101\nID 2002 | Lina Chowdhury | Design | 0171-555-0102\nID 2003 | Omar Faruk | Finance | 0171-555-0103",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 144,
+            "text_units": 144,
+            "words": 27
+          }
+        },
+        {
+          "id": "E6-09-X4",
+          "type": "mini_check",
+          "text": "SKU 88-120 | Blue notebook | qty 40 | $2.75",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 43,
+            "words": 10
+          }
+        },
+        {
+          "id": "E6-09-X5",
+          "type": "review",
+          "text": "In data entry, one wrong digit is a real error. Check before you move on.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 73,
+            "text_units": 73,
+            "words": 15
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-09-X5",
+        "fallback_lesson": "E6-08"
+      },
+      "next_lesson_ids": [
+        "E6-10"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-10",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Proofreading and correction",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "Practise: proofreading and correction",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-09"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-10"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-10-X1",
+          "type": "guided",
+          "text": "Type the corrected sentence: The meeting is on Monday at nine.",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 62,
+            "text_units": 62,
+            "words": 11
+          }
+        },
+        {
+          "id": "E6-10-X2",
+          "type": "mixed",
+          "text": "Type it correctly: Please send the file to the whole team today.",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 64,
+            "text_units": 64,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-10-X3",
+          "type": "application",
+          "text": "Read each line, then type the corrected version.\nThe report is due on Friday.\nOur office is closed on public holidays.\nPlease check your spelling before sending.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 161,
+            "text_units": 161,
+            "words": 27
+          }
+        },
+        {
+          "id": "E6-10-X4",
+          "type": "mini_check",
+          "text": "Type the corrected sentence: Their train arrives at the station at noon.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 72,
+            "text_units": 72,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-10-X5",
+          "type": "review",
+          "text": "Slow down when you correct. Fixing a mistake is part of good typing.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 68,
+            "text_units": 68,
+            "words": 13
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-10-X5",
+        "fallback_lesson": "E6-09"
+      },
+      "next_lesson_ids": [
+        "E6-12"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [
+        "E6-11"
+      ],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-11",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Optional: simple code-style text",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "standard",
+      "optional": true,
+      "objectives": [
+        "Practise: optional: simple code-style text",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-10"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-11"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Optional specialist lesson. Code-style text needs exact spacing and symbols. Skip it if you do not need it.",
+        "bn": "ঐচ্ছিক বিশেষ পাঠ। কোডের মতো লেখায় ফাঁকা জায়গা ও চিহ্ন হুবহু লাগে। দরকার না হলে বাদ দিতে পারেন।"
+      },
+      "exercises": [
+        {
+          "id": "E6-11-X1",
+          "type": "guided",
+          "text": "total = price * quantity",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 24,
+            "text_units": 24,
+            "words": 5
+          }
+        },
+        {
+          "id": "E6-11-X2",
+          "type": "mixed",
+          "text": "if score >= 95:\n    print(\"Passed\")",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 35,
+            "words": 5
+          }
+        },
+        {
+          "id": "E6-11-X3",
+          "type": "application",
+          "text": "def greet(name):\n    return \"Hello, \" + name\n\nprint(greet(\"Rina\"))",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 66,
+            "text_units": 66,
+            "words": 8
+          }
+        },
+        {
+          "id": "E6-11-X4",
+          "type": "mini_check",
+          "text": "items = [1, 2, 3]\ncount = len(items)",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 36,
+            "words": 8
+          }
+        },
+        {
+          "id": "E6-11-X5",
+          "type": "review",
+          "text": "Code needs exact spacing and symbols. This lesson is optional.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 62,
+            "text_units": 62,
+            "words": 10
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": null,
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-11-X5",
+        "fallback_lesson": "E6-10"
+      },
+      "next_lesson_ids": [
+        "E6-12"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6",
+        "optional",
+        "specialist"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    },
+    {
+      "id": "E6-12",
+      "version": "1.0.0",
+      "course_id": "EN-QWERTY",
+      "module_id": "E6",
+      "language": "en",
+      "interface_language": "en",
+      "input_method": "direct_keyboard",
+      "keyboard_layout": "us_qwerty",
+      "title": "Real-world typing checkpoint",
+      "title_translation": null,
+      "level": "advanced",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "Practise: real-world typing checkpoint",
+        "Keep accuracy at or above 95%"
+      ],
+      "prerequisites": [
+        "E6-10"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [
+        "e6:e6-12"
+      ],
+      "review_skills": [
+        "all_letters",
+        "capitals",
+        "punctuation"
+      ],
+      "allowed_characters": null,
+      "restriction_note": "Uses the full US QWERTY character set taught so far.",
+      "instructions": {
+        "en": "Type the text as it would appear in real use, with line breaks where shown. Accuracy matters more than speed.",
+        "bn": "বাস্তবে যেভাবে লেখা হয় সেভাবে টাইপ করুন; যেখানে লাইন ভাঙা আছে সেখানে Enter চাপুন। গতির চেয়ে নির্ভুলতা জরুরি।"
+      },
+      "exercises": [
+        {
+          "id": "E6-12-X1",
+          "type": "guided",
+          "text": "Hi Ravi, the delivery is confirmed for 15/08 at 9:30. Thanks!",
+          "bank_ref": null,
+          "skill_targets": [
+            "focus"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 61,
+            "text_units": 61,
+            "words": 11
+          }
+        },
+        {
+          "id": "E6-12-X2",
+          "type": "mixed",
+          "text": "Dear Ms Begum,\nPlease find the signed form attached.\nRegards,\nTanvir",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 68,
+            "text_units": 68,
+            "words": 11
+          }
+        },
+        {
+          "id": "E6-12-X3",
+          "type": "application",
+          "text": "Notice: The office will close at 3:00 pm on Thursday for staff training. Urgent requests can be sent to help@example.com. Normal hours resume on Friday at 9:00 am. Thank you for your patience.",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 192,
+            "text_units": 192,
+            "words": 33
+          }
+        },
+        {
+          "id": "E6-12-X4",
+          "type": "mini_check",
+          "text": "Order summary: 3 chairs ($45 each) and 1 table ($120). Total: $255.",
+          "bank_ref": null,
+          "skill_targets": [
+            "accuracy"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 67,
+            "text_units": 67,
+            "words": 12
+          }
+        },
+        {
+          "id": "E6-12-X5",
+          "type": "review",
+          "text": "Checkpoint passed? Next, build steady speed in E7.",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard"
+            ]
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 50,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "E6-12-X3",
+          "E6-12-X4"
+        ]
+      },
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "E6-12-X5",
+        "fallback_lesson": "E6-10"
+      },
+      "next_lesson_ids": [
+        "E7-01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "e6"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "not_applicable_standard_qwerty"
+    }
+  ]
+}

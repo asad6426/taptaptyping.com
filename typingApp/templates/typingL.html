@@ -379,6 +379,7 @@
   <div class="header">
     <h1>Classic Lessons</h1>
     <p>Your step-by-step journey to typing mastery.</p>
+    <p class="progress-note"><a href="https://taptaptyping.com/lessons/">New: full English and Bangla typing courses with progress tracking</a></p>
     <p class="progress-note">
       {% if user.is_authenticated %}Each lesson shows your best accuracy.{% else %}<a href="{% url 'login' %}">Sign in</a> to save your progress.{% endif %}
       A lesson is completed at {{ lesson_pass_accuracy }}% accuracy with at least {{ lesson_min_correct_chars }} correct characters.

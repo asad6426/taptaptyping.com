@@ -1,0 +1,71 @@
+{% extends "base2.html" %}
+{% load static %}
+{% block title %}{% if lesson %}{{ lesson.title }}{% else %}{{ intro }}{% endif %} | TapTapTyping{% endblock %}
+{% block meta_description %}{% if lesson %}{{ instruction }}{% else %}{{ intro }}{% endif %}{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'typingtest/typing.css' %}"><link rel="stylesheet" href="{% static 'courses/courses.css' %}">{% endblock %}
+
+{% block content %}
+<main class="tt-page" lang="{{ language }}">
+  <p class="tt-note"><a href="{% url 'courses:course' slug %}">{% if language == 'bn' %}← কোর্সে ফিরুন{% else %}← Back to the course{% endif %}</a></p>
+  {% if lesson %}
+    <h1>{{ lesson.title }}</h1>
+    {% if lesson.title_translation %}<p class="tt-intro" lang="{% if language == 'bn' %}en{% else %}bn{% endif %}">{{ lesson.title_translation }}</p>{% endif %}
+    <p class="crs-meta">{{ lesson.id }} · {{ status }} · ~{{ minutes_estimate }} {% if language == 'bn' %}মিনিট{% else %}min{% endif %}</p>
+    <section class="crs-goal" aria-label="{% if language == 'bn' %}লক্ষ্য{% else %}Goal{% endif %}">
+      <ul>{% for objective in lesson.objectives %}<li>{{ objective }}</li>{% endfor %}</ul>
+      <p>{{ instruction }}</p>
+      {% if instruction_other %}<p class="tt-note" lang="{% if language == 'bn' %}en{% else %}bn{% endif %}">{{ instruction_other }}</p>{% endif %}
+      {% if not_done %}<p class="tt-note">{% if language == 'bn' %}আগে এই পাঠ শেষ করলে সহজ হবে:{% else %}This is easier after:{% endif %} {{ not_done|join:", " }}</p>{% endif %}
+    </section>
+  {% else %}
+    <h1>{{ intro }}</h1>
+    {% if cold_start %}<p class="tt-intro">{% if language == 'bn' %}প্রথম কয়েকটি পাঠ ক্রম অনুযায়ী চলবে; এরপর পরিকল্পনা আপনার দুর্বল জায়গা অনুযায়ী সাজানো হবে।{% else %}Your first few lessons follow the course order. After that, the plan adapts to what needs practice.{% endif %}</p>{% endif %}
+    {% if minutes == 5 %}<p class="tt-note"><a href="{{ short_url }}">{{ short_copy }}</a></p>{% endif %}
+  {% endif %}
+  {% if not reviewed %}<p class="tt-note">{% if language == 'bn' %}এই পাঠের লেখা নতুন এবং এখনো পর্যালোচনা হয়নি; ভুল থাকতে পারে।{% else %}This lesson's text is new and has not been reviewed yet.{% endif %}</p>{% endif %}
+
+  <div class="tt-toolbar">
+    <p class="crs-counter" id="exerciseCounter" aria-live="polite"></p>
+    <div class="tt-stats">
+      <div class="tt-stat"><span id="timerLabel">Progress</span><strong id="timerValue">0%</strong></div>
+      <div class="tt-stat"><span>{% if language == 'bn' %}নির্ভুলতা{% else %}Accuracy{% endif %}</span><strong id="liveAccuracy">-</strong></div>
+    </div>
+  </div>
+
+  <div class="tt-practice crs-practice tt-script-{% if language == 'bn' %}bengali{% else %}latin{% endif %}" id="practiceText" dir="{{ direction }}" lang="{{ language }}" tabindex="0" role="group" aria-label="{% if language == 'bn' %}অনুশীলনের লেখা{% else %}Practice text{% endif %}"></div>
+  <label class="visually-hidden" for="typingInput">{% if language == 'bn' %}এখানে টাইপ করুন{% else %}Type here{% endif %}</label>
+  <textarea class="tt-input tt-script-{% if language == 'bn' %}bengali{% else %}latin{% endif %}" id="typingInput" lang="{{ language }}" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+  <p class="tt-status" id="typingStatus" role="status"></p>
+
+  <section class="crs-feedback" id="exerciseFeedback" hidden>
+    <p class="crs-result" id="resultLine"></p>
+    <p class="visually-hidden" id="srSummary" role="status"></p>
+    <p class="tt-note" id="saveNote"></p>
+    <p class="tt-note" id="breakNote"></p>
+    <div class="tt-custom-buttons">
+      <button type="button" class="tt-button" id="nextExercise" hidden></button>
+      <button type="button" class="tt-button tt-secondary" id="skipExercise" hidden></button>
+    </div>
+  </section>
+
+  <section class="crs-placement" id="placementBox" hidden>
+    <p id="placementText"></p>
+    <a class="tt-button" id="placementLink" href="#">{% if language == 'bn' %}এখান থেকে শুরু করুন{% else %}Start here{% endif %}</a>
+  </section>
+
+  <section class="tt-results" id="lessonSummary" hidden aria-labelledby="summaryTitle">
+    <h2 id="summaryTitle" tabindex="-1"></h2>
+    <div id="summaryLines"></div>
+    <div class="tt-custom-buttons">
+      {% if config.nextUrl %}<a class="tt-button" id="nextLessonLink" href="{{ config.nextUrl }}">{% if language == 'bn' %}পরের পাঠ{% else %}Next lesson{% endif %}: {{ config.nextTitle }}</a>{% else %}<span id="nextLessonLink" hidden></span>{% endif %}
+      <button type="button" class="tt-button tt-secondary" id="reviewButton" hidden>{% if language == 'bn' %}ছোট পুনরালোচনা করুন{% else %}Do the short review{% endif %}</button>
+      <button type="button" class="tt-button tt-secondary" id="retryButton" hidden>{% if language == 'bn' %}আবার চেষ্টা করুন{% else %}Try again{% endif %}</button>
+      <a class="tt-button tt-secondary" href="{% url 'courses:course' slug %}">{% if language == 'bn' %}কোর্সে ফিরুন{% else %}Back to the course{% endif %}</a>
+    </div>
+  </section>
+</main>
+
+{{ config|json_script:"playerConfig" }}
+<script src="{% static 'typingtest/engine.js' %}"></script>
+<script src="{% static 'courses/player.js' %}"></script>
+{% endblock %}

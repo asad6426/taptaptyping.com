@@ -1,0 +1,166 @@
+{
+  "english": [
+    {
+      "id": "EN-AS-01",
+      "language": "en",
+      "difficulty": "placement:short",
+      "purpose": "assessment",
+      "text": "The garden behind our house is small, but it is full of life. Every morning, birds visit the guava tree, and in the afternoon, my grandmother sits in the shade with a cup of tea.",
+      "skill_tags": [
+        "placement"
+      ],
+      "suitable_for": [
+        "EN-QWERTY:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 178,
+        "text_units": 178,
+        "words": 35
+      },
+      "editorial_status": "drafted_unreviewed"
+    },
+    {
+      "id": "EN-AS-02",
+      "language": "en",
+      "difficulty": "placement:long",
+      "purpose": "assessment",
+      "text": "Learning to type well is a little like learning to ride a bicycle. At first, you think about every movement, and progress feels slow. With regular practice, your hands begin to remember the way. One day you notice that you are thinking about your words, not the keys, and the skill has become your own.",
+      "skill_tags": [
+        "placement"
+      ],
+      "suitable_for": [
+        "EN-QWERTY:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 302,
+        "text_units": 302,
+        "words": 55
+      },
+      "editorial_status": "drafted_unreviewed"
+    },
+    {
+      "id": "EN-AS-03",
+      "language": "en",
+      "difficulty": "final:standard",
+      "purpose": "assessment",
+      "text": "Every town has a story, and ours begins with the river. Long ago, traders stopped here to rest, buy food, and repair their boats. A market grew beside the landing, then a school, then a row of houses with tiled roofs. Today the river is quieter, but on festival days the banks fill with lights, music, and families who still gather where the town began.",
+      "skill_tags": [
+        "final"
+      ],
+      "suitable_for": [
+        "EN-QWERTY:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 353,
+        "text_units": 353,
+        "words": 65
+      },
+      "editorial_status": "drafted_unreviewed"
+    },
+    {
+      "id": "EN-AS-04",
+      "language": "en",
+      "difficulty": "final:work",
+      "purpose": "assessment",
+      "text": "Dear Mr Hossain,\nThank you for your interest in our printing service. As requested, I have attached a quote for 500 brochures (A5, full colour) at $0.42 each. Delivery takes 5 working days after you approve the final design. Please reply by 20 March if you would like to proceed.\nKind regards,\nFarah",
+      "skill_tags": [
+        "final"
+      ],
+      "suitable_for": [
+        "EN-QWERTY:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 299,
+        "text_units": 299,
+        "words": 53
+      },
+      "editorial_status": "drafted_unreviewed"
+    }
+  ],
+  "bangla": [
+    {
+      "id": "BN-AS-01",
+      "language": "bn",
+      "difficulty": "placement:short",
+      "purpose": "assessment",
+      "text": "আমাদের বাড়ির পেছনে একটি ছোট বাগান আছে। প্রতিদিন সকালে পেয়ারা গাছে পাখিরা আসে, আর বিকালে দাদি ছায়ায় বসে চা খান।",
+      "skill_tags": [
+        "placement"
+      ],
+      "suitable_for": [
+        "BN:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 114,
+        "text_units": 74,
+        "words": 20
+      },
+      "editorial_status": "drafted_unreviewed"
+    },
+    {
+      "id": "BN-AS-02",
+      "language": "bn",
+      "difficulty": "placement:long",
+      "purpose": "assessment",
+      "text": "ভালোভাবে টাইপ শেখা অনেকটা সাইকেল চালানো শেখার মতো। শুরুতে প্রতিটি নড়াচড়া নিয়ে ভাবতে হয়, তাই অগ্রগতি ধীর মনে হয়। নিয়মিত অনুশীলনে হাত পথ চিনে নেয়। একদিন দেখা যায়, আপনি কী লিখবেন তা নিয়ে ভাবছেন, কোন বোতাম চাপবেন তা নিয়ে নয়।",
+      "skill_tags": [
+        "placement"
+      ],
+      "suitable_for": [
+        "BN:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 231,
+        "text_units": 154,
+        "words": 40
+      },
+      "editorial_status": "drafted_unreviewed"
+    },
+    {
+      "id": "BN-AS-03",
+      "language": "bn",
+      "difficulty": "final:standard",
+      "purpose": "assessment",
+      "text": "প্রতিটি শহরের একটি গল্প আছে, আর আমাদের শহরের গল্প শুরু হয় নদী থেকে। বহু আগে বণিকেরা এখানে নৌকা ভিড়িয়ে বিশ্রাম নিতেন, খাবার কিনতেন আর নৌকা মেরামত করতেন। ঘাটের পাশে বাজার গড়ে ওঠে, তারপর একটি বিদ্যালয়, তারপর টালির ছাদের সারি সারি বাড়ি। আজ নদী অনেক শান্ত, তবে উৎসবের দিনে তীর ভরে ওঠে আলো, গান আর মানুষের ভিড়ে।",
+      "skill_tags": [
+        "final"
+      ],
+      "suitable_for": [
+        "BN:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 312,
+        "text_units": 215,
+        "words": 56
+      },
+      "editorial_status": "drafted_unreviewed"
+    },
+    {
+      "id": "BN-AS-04",
+      "language": "bn",
+      "difficulty": "final:work",
+      "purpose": "assessment",
+      "text": "জনাব হোসেন,\nআমাদের মুদ্রণ সেবায় আগ্রহ প্রকাশের জন্য ধন্যবাদ। আপনার অনুরোধ অনুযায়ী ৫০০টি পুস্তিকার (এ৫, পূর্ণ রঙিন) দরপত্র সংযুক্ত করা হলো; প্রতিটির দাম ৳৪২। চূড়ান্ত নকশা অনুমোদনের পর ৫ কর্মদিবসের মধ্যে সরবরাহ করা হবে। কাজটি করতে চাইলে অনুগ্রহ করে ২০ মার্চের মধ্যে জানান।\nশুভেচ্ছান্তে,\nফারহা",
+      "skill_tags": [
+        "final"
+      ],
+      "suitable_for": [
+        "BN:placement_or_final"
+      ],
+      "prerequisites": "All letters taught",
+      "measured": {
+        "code_points": 293,
+        "text_units": 194,
+        "words": 45
+      },
+      "editorial_status": "drafted_unreviewed"
+    }
+  ]
+}

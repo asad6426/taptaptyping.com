@@ -1,0 +1,4828 @@
+{
+  "course_id": "BN-FLUENCY",
+  "lessons": [
+    {
+      "id": "BF-W01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF1-words",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "প্রচলিত শব্দ ১",
+      "title_translation": "Common words 1",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: প্রচলিত শব্দ ১",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BN-S03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-W01-X1",
+          "type": "guided",
+          "text": "আমি তুমি আমরা তোমরা সে তারা আপনি",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 22,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-W01-X2",
+          "type": "mixed",
+          "text": "কে কী কেন কখন কোথায় কেমন",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 25,
+            "text_units": 18,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-W01-X3",
+          "type": "application",
+          "text": "এই সেই ওই এখানে সেখানে সবসময় মাঝে মাঝে",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 28,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-W01-X4",
+          "type": "mini_check",
+          "text": "হ্যাঁ না ধন্যবাদ দুঃখিত অনুগ্রহ করে",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 20,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-W01-X5",
+          "type": "review",
+          "text": "আমি আমরা আপনি",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 13,
+            "text_units": 10,
+            "words": 3
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-W01-X5"
+      },
+      "next_lesson_ids": [
+        "BF-W02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-W02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF1-words",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "প্রচলিত শব্দ ২: ঘর ও খাবার",
+      "title_translation": "Common words 2: home and food",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: প্রচলিত শব্দ ২: ঘর ও খাবার",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-W01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-W02-X1",
+          "type": "guided",
+          "text": "পরিবার সন্তান অভিভাবক প্রতিবেশী আত্মীয়স্বজন",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 26,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W02-X2",
+          "type": "mixed",
+          "text": "রান্নাঘর বারান্দা আলমারি বিছানা জানালা",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W02-X3",
+          "type": "application",
+          "text": "সকালের নাশতা দুপুরের খাবার রাতের খাবার",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 25,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-W02-X4",
+          "type": "mini_check",
+          "text": "সবজি মসলা ডাল ভর্তা ভাজি তরকারি",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 21,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-W02-X5",
+          "type": "review",
+          "text": "পরিবার রান্নাঘর তরকারি",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 22,
+            "text_units": 14,
+            "words": 3
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-W02-X5"
+      },
+      "next_lesson_ids": [
+        "BF-W03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-W03",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF1-words",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "প্রচলিত শব্দ ৩: অফিস",
+      "title_translation": "Common words 3: office",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: প্রচলিত শব্দ ৩: অফিস",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-W02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-W03-X1",
+          "type": "guided",
+          "text": "অফিস কর্মকর্তা কর্মচারী ব্যবস্থাপক বিভাগ",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 23,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W03-X2",
+          "type": "mixed",
+          "text": "আবেদন অনুমোদন স্বাক্ষর তারিখ নথি",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W03-X3",
+          "type": "application",
+          "text": "সভা আলোচনা সিদ্ধান্ত প্রতিবেদন বাজেট",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W03-X4",
+          "type": "mini_check",
+          "text": "চুক্তি হিসাবরক্ষণ গ্রাহক সেবা যোগাযোগ",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W03-X5",
+          "type": "review",
+          "text": "আবেদন সিদ্ধান্ত প্রতিবেদন",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 25,
+            "text_units": 14,
+            "words": 3
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-W03-X5"
+      },
+      "next_lesson_ids": [
+        "BF-W04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-W04",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF1-words",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "প্রচলিত শব্দ ৪: শিক্ষা ও সমাজ",
+      "title_translation": "Common words 4: education and society",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: প্রচলিত শব্দ ৪: শিক্ষা ও সমাজ",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-W03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-W04-X1",
+          "type": "guided",
+          "text": "শিক্ষা বিদ্যালয় বিশ্ববিদ্যালয় পাঠ্যবই পরীক্ষা",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 23,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W04-X2",
+          "type": "mixed",
+          "text": "স্বাস্থ্য চিকিৎসা হাসপাতাল ওষুধ পরামর্শ",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 22,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-W04-X3",
+          "type": "application",
+          "text": "পরিবেশ জলবায়ু বৃক্ষরোপণ পরিচ্ছন্নতা",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 21,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-W04-X4",
+          "type": "mini_check",
+          "text": "সংবাদ সাংবাদিক পত্রিকা প্রকাশনা",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 17,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-W04-X5",
+          "type": "review",
+          "text": "শিক্ষা স্বাস্থ্য পরিবেশ",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 23,
+            "text_units": 10,
+            "words": 3
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-W04-X5"
+      },
+      "next_lesson_ids": [
+        "BF-C01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-C01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF1-words",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "যুক্তবর্ণে ভরা শব্দ ১",
+      "title_translation": "Conjunct-heavy words 1",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: যুক্তবর্ণে ভরা শব্দ ১",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-W04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-C01-X1",
+          "type": "guided",
+          "text": "ক্ষমতা লক্ষ্য দক্ষতা পরীক্ষার্থী",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 15,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-C01-X2",
+          "type": "mixed",
+          "text": "উজ্জ্বল স্বাস্থ্যকর সম্মান সম্পূর্ণ",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 16,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-C01-X3",
+          "type": "application",
+          "text": "ঐতিহ্য সাহিত্য ব্যক্তিত্ব রাষ্ট্র",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 14,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-C01-X4",
+          "type": "mini_check",
+          "text": "শৃঙ্খলা উদ্যোক্তা পদ্ধতি সংস্কৃতি",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 15,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-C01-X5",
+          "type": "review",
+          "text": "লক্ষ্য উজ্জ্বল সংস্কৃতি",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 23,
+            "text_units": 10,
+            "words": 3
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-C01-X5"
+      },
+      "next_lesson_ids": [
+        "BF-C02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-C02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF1-words",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "যুক্তবর্ণে ভরা শব্দ ২",
+      "title_translation": "Conjunct-heavy words 2",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: যুক্তবর্ণে ভরা শব্দ ২",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-C01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-C02-X1",
+          "type": "guided",
+          "text": "অর্থনৈতিক প্রযুক্তি বৈজ্ঞানিক ব্যবস্থাপনা",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 20,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-C02-X2",
+          "type": "mixed",
+          "text": "আন্তর্জাতিক স্বাধীনতা মুক্তিযুদ্ধ",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 15,
+            "words": 3
+          }
+        },
+        {
+          "id": "BF-C02-X3",
+          "type": "application",
+          "text": "প্রাতিষ্ঠানিক দৃষ্টিভঙ্গি পরিসংখ্যান",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 16,
+            "words": 3
+          }
+        },
+        {
+          "id": "BF-C02-X4",
+          "type": "mini_check",
+          "text": "স্বতঃস্ফূর্ত বিশ্বস্ততা উৎকর্ষ",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 30,
+            "text_units": 14,
+            "words": 3
+          }
+        },
+        {
+          "id": "BF-C02-X5",
+          "type": "review",
+          "text": "প্রযুক্তি স্বাধীনতা দৃষ্টিভঙ্গি",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 13,
+            "words": 3
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-C02-X5"
+      },
+      "next_lesson_ids": [
+        "BN-S04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-S01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF2-sentences",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাক্য: পুরোনো বটগাছ",
+      "title_translation": "Sentences: the old banyan tree",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাক্য: পুরোনো বটগাছ",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BN-S07"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-S01-X1",
+          "type": "guided",
+          "text": "নদীর ধারে একটি পুরোনো বটগাছ আছে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 23,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-S01-X2",
+          "type": "mixed",
+          "text": "গাছটির ছায়ায় পথিকেরা বিশ্রাম নেয়।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-S01-X3",
+          "type": "application",
+          "text": "গ্রামের মানুষ বিশ্বাস করেন, বটগাছটি শত বছরের পুরোনো। গ্রীষ্মের দুপুরে এর নিচে বসে অনেকে গল্প করেন। শিশুরা ঝুরি ধরে দোল খায়।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 124,
+            "text_units": 81,
+            "words": 21
+          }
+        },
+        {
+          "id": "BF-S01-X4",
+          "type": "mini_check",
+          "text": "প্রবীণেরা গাছটিকে গ্রামের ইতিহাসের সাক্ষী মনে করেন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 30,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-S01-X5",
+          "type": "review",
+          "text": "বাক্য শেষে দাঁড়ি দিতে ভুলবেন না।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 19,
+            "words": 6
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-S01-X5"
+      },
+      "next_lesson_ids": [
+        "BF-S02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-S02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF2-sentences",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাক্য: কথোপকথন",
+      "title_translation": "Sentences: dialogue",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাক্য: কথোপকথন",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-S01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-S02-X1",
+          "type": "guided",
+          "text": "\"তুমি কি আজ অফিসে যাবে?\" রাহাত জিজ্ঞেস করল।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 30,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-S02-X2",
+          "type": "mixed",
+          "text": "\"না, আজ বাসা থেকে কাজ করব,\" নীলা উত্তর দিল।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 32,
+            "words": 9
+          }
+        },
+        {
+          "id": "BF-S02-X3",
+          "type": "application",
+          "text": "\"বাজার থেকে কী আনতে হবে?\" বাবা জানতে চাইলেন। মা বললেন, \"চাল, ডাল আর কিছু সবজি।\" বাবা তালিকাটি লিখে নিয়ে বেরিয়ে পড়লেন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 120,
+            "text_units": 83,
+            "words": 21
+          }
+        },
+        {
+          "id": "BF-S02-X4",
+          "type": "mini_check",
+          "text": "\"ট্রেন কি সময়মতো ছাড়বে?\" যাত্রী জিজ্ঞেস করলেন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 30,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-S02-X5",
+          "type": "review",
+          "text": "উদ্ধৃতিচিহ্নের ভেতরে হুবহু কথাটি লিখুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 23,
+            "words": 5
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-S02-X5"
+      },
+      "next_lesson_ids": [
+        "BF-S03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-S03",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF2-sentences",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাক্য: তথ্য",
+      "title_translation": "Sentences: information",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাক্য: তথ্য",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-S02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-S03-X1",
+          "type": "guided",
+          "text": "বাংলাদেশে ছয়টি ঋতু রয়েছে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 27,
+            "text_units": 16,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-S03-X2",
+          "type": "mixed",
+          "text": "বর্ষাকালে প্রচুর বৃষ্টি হয় এবং নদীগুলো ভরে ওঠে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 48,
+            "text_units": 29,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-S03-X3",
+          "type": "application",
+          "text": "হাঁটা অনেকের কাছে সহজ ব্যায়াম। কেউ সকালে হাঁটেন, কেউ সন্ধ্যায়। হাঁটার সময় আরামদায়ক জুতা পরা ভালো।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 101,
+            "text_units": 64,
+            "words": 16
+          }
+        },
+        {
+          "id": "BF-S03-X4",
+          "type": "mini_check",
+          "text": "শীতকালে কুয়াশার কারণে অনেক সময় যানবাহন ধীরে চলে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 50,
+            "text_units": 34,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-S03-X5",
+          "type": "review",
+          "text": "তথ্য লেখার সময় নাম ও সংখ্যা মিলিয়ে নিন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 26,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-S03-X5"
+      },
+      "next_lesson_ids": [
+        "BF-S04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-S04",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF2-sentences",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাক্য: বিরামচিহ্ন মিশ্র",
+      "title_translation": "Sentences: mixed punctuation",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাক্য: বিরামচিহ্ন মিশ্র",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-S03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-S04-X1",
+          "type": "guided",
+          "text": "আহা! কী চমৎকার দৃশ্য।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 21,
+            "text_units": 15,
+            "words": 4
+          }
+        },
+        {
+          "id": "BF-S04-X2",
+          "type": "mixed",
+          "text": "সে বলল, \"আজ নয়; কাল যাব।\"",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 26,
+            "text_units": 22,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-S04-X3",
+          "type": "application",
+          "text": "প্রিয় রিয়া, তোমার চিঠি পেয়ে খুশি হয়েছি। তুমি কেমন আছ? এখানে সবাই ভালো আছে; শুধু খুব গরম পড়েছে। তাড়াতাড়ি উত্তর দিও!",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 121,
+            "text_units": 78,
+            "words": 21
+          }
+        },
+        {
+          "id": "BF-S04-X4",
+          "type": "mini_check",
+          "text": "সতর্কতা: ভেজা মেঝেতে সাবধানে হাঁটুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 22,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-S04-X5",
+          "type": "review",
+          "text": "বিরামচিহ্ন বাক্যের অর্থ পরিষ্কার করে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 21,
+            "words": 5
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-S04-X5"
+      },
+      "next_lesson_ids": [
+        "BF-K01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-K01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF-checkpoints",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "চেকপয়েন্ট: বাক্য",
+      "title_translation": "Checkpoint: sentences",
+      "level": "intermediate",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: চেকপয়েন্ট: বাক্য",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-S04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-K01-X1",
+          "type": "guided",
+          "text": "আজ আকাশ পরিষ্কার, বাতাস নরম।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 28,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-K01-X2",
+          "type": "mixed",
+          "text": "\"চলো, নদীর ধারে হাঁটতে যাই,\" বলল অনু।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 28,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-K01-X3",
+          "type": "application",
+          "text": "নদীর ধারে পৌঁছে তারা দেখল, জেলেরা জাল গুটিয়ে ফিরছে। নৌকাগুলো সারি সারি বাঁধা। সূর্য ডোবার আগে আকাশ লাল হয়ে উঠল।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 113,
+            "text_units": 73,
+            "words": 20
+          }
+        },
+        {
+          "id": "BF-K01-X4",
+          "type": "mini_check",
+          "text": "ফেরার পথে তারা গরম চা আর মুড়ি খেল।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 25,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-K01-X5",
+          "type": "review",
+          "text": "চেকপয়েন্ট শেষ হলে অনুচ্ছেদে যান।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 20,
+            "words": 5
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "BF-K01-X1",
+          "BF-K01-X2",
+          "BF-K01-X3",
+          "BF-K01-X4",
+          "BF-K01-X5"
+        ]
+      },
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-K01-X5"
+      },
+      "next_lesson_ids": [
+        "BF-P01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-P01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF3-paragraphs",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "অনুচ্ছেদ: শহরের সকাল",
+      "title_translation": "Paragraph: morning in the city",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: অনুচ্ছেদ: শহরের সকাল",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-K01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-P01-X1",
+          "type": "guided",
+          "text": "শহরের সকাল শুরু হয় খুব তাড়াতাড়ি।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 23,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-P01-X2",
+          "type": "mixed",
+          "text": "ভোরে রাস্তায় ঝাড়ুদারেরা কাজ করেন, আর দুধওয়ালা বাড়ি বাড়ি দুধ পৌঁছে দেন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 75,
+            "text_units": 45,
+            "words": 12
+          }
+        },
+        {
+          "id": "BF-P01-X3",
+          "type": "application",
+          "text": "শহরের সকাল শুরু হয় ব্যস্ততায়। বাসস্ট্যান্ডে মানুষের লম্বা সারি দেখা যায়। স্কুলের পোশাক পরে শিশুরা অভিভাবকের হাত ধরে হাঁটে। চায়ের দোকানে খবরের কাগজ হাতে কেউ কেউ গল্প জমান। ধীরে ধীরে রাস্তায় গাড়ির সংখ্যা বাড়ে, আর শহর পুরোপুরি জেগে ওঠে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 240,
+            "text_units": 149,
+            "words": 39
+          }
+        },
+        {
+          "id": "BF-P01-X4",
+          "type": "mini_check",
+          "text": "দুপুরের দিকে রোদ চড়লে রাস্তার ভিড় কিছুটা কমে আসে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 32,
+            "words": 9
+          }
+        },
+        {
+          "id": "BF-P01-X5",
+          "type": "review",
+          "text": "অনুচ্ছেদে চোখ রাখুন, কীবোর্ডে নয়।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 34,
+            "text_units": 20,
+            "words": 5
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-P01-X5"
+      },
+      "next_lesson_ids": [
+        "BF-P02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-P02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF3-paragraphs",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "অনুচ্ছেদ: প্রযুক্তি ও যোগাযোগ",
+      "title_translation": "Paragraph: technology and communication",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: অনুচ্ছেদ: প্রযুক্তি ও যোগাযোগ",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-P01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-P02-X1",
+          "type": "guided",
+          "text": "মোবাইল ফোন আমাদের যোগাযোগ সহজ করেছে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 26,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-P02-X2",
+          "type": "mixed",
+          "text": "দূরে থাকা আত্মীয়ের সাথে এখন মুহূর্তেই কথা বলা যায়।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 32,
+            "words": 9
+          }
+        },
+        {
+          "id": "BF-P02-X3",
+          "type": "application",
+          "text": "প্রযুক্তি আমাদের জীবনকে নানাভাবে বদলে দিয়েছে। আগে চিঠি পৌঁছাতে কয়েক দিন লাগত, এখন বার্তা যায় কয়েক সেকেন্ডে। অনলাইনে বিল পরিশোধ, টিকিট কেনা কিংবা পড়াশোনাও সম্ভব। তবে প্রযুক্তির সুবিধা নিতে হলে সচেতন থাকা জরুরি।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 214,
+            "text_units": 135,
+            "words": 33
+          }
+        },
+        {
+          "id": "BF-P02-X4",
+          "type": "mini_check",
+          "text": "অচেনা লিংকে ক্লিক করার আগে সতর্ক থাকুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 25,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-P02-X5",
+          "type": "review",
+          "text": "লম্বা অনুচ্ছেদে ছন্দ ধরে রাখুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 31,
+            "text_units": 18,
+            "words": 5
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-P02-X5"
+      },
+      "next_lesson_ids": [
+        "BF-P03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-P03",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF3-paragraphs",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "অনুচ্ছেদ: গ্রামের হাট",
+      "title_translation": "Paragraph: the village market",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: অনুচ্ছেদ: গ্রামের হাট",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-P02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-P03-X1",
+          "type": "guided",
+          "text": "গ্রামের হাট বসে সপ্তাহে দুই দিন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 32,
+            "text_units": 20,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-P03-X2",
+          "type": "mixed",
+          "text": "দূরদূরান্ত থেকে মানুষ পণ্য নিয়ে হাটে আসে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 25,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-P03-X3",
+          "type": "application",
+          "text": "হাটের দিনে সকাল থেকেই ভিড় শুরু হয়। কেউ আনেন ধান, কেউ সবজি, কেউ আবার হাতে তৈরি বাঁশের ঝুড়ি। ক্রেতা-বিক্রেতার দরদামে চারপাশ মুখর হয়ে ওঠে। বিকেলের দিকে বেচাকেনা শেষ হলে সবাই বাড়ির পথ ধরে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 189,
+            "text_units": 127,
+            "words": 33
+          }
+        },
+        {
+          "id": "BF-P03-X4",
+          "type": "mini_check",
+          "text": "হাট শুধু কেনাবেচার জায়গা নয়, দেখা-সাক্ষাতেরও জায়গা।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 54,
+            "text_units": 33,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-P03-X5",
+          "type": "review",
+          "text": "বানান মিলিয়ে নিয়ে তবেই গতি বাড়ান।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 36,
+            "text_units": 22,
+            "words": 6
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-P03-X5"
+      },
+      "next_lesson_ids": [
+        "BF-R01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-R01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF4-real-world",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাস্তব লেখা: ছোট বার্তা",
+      "title_translation": "Real-world: short messages",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাস্তব লেখা: ছোট বার্তা",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-P03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-R01-X1",
+          "type": "guided",
+          "text": "আমি ১০ মিনিট দেরিতে আসছি। দুঃখিত।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 23,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-R01-X2",
+          "type": "mixed",
+          "text": "ফাইলটি পেয়েছি, ধন্যবাদ। বিকালে দেখে জানাব।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 27,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-R01-X3",
+          "type": "application",
+          "text": "সবাইকে জানাচ্ছি, আগামীকালের মিটিং সকাল ১১টার বদলে দুপুর ১২টায় হবে। সময়মতো উপস্থিত থাকার অনুরোধ রইল।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 101,
+            "text_units": 70,
+            "words": 15
+          }
+        },
+        {
+          "id": "BF-R01-X4",
+          "type": "mini_check",
+          "text": "ঠিক আছে, আমি চাবি নিয়ে আসব।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 28,
+            "text_units": 20,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-R01-X5",
+          "type": "review",
+          "text": "বার্তা ছোট ও স্পষ্ট রাখুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 26,
+            "text_units": 15,
+            "words": 5
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-R01-X5"
+      },
+      "next_lesson_ids": [
+        "BF-R02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-R02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF4-real-world",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাস্তব লেখা: ইমেইল",
+      "title_translation": "Real-world: email",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাস্তব লেখা: ইমেইল",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-R01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-R02-X1",
+          "type": "guided",
+          "text": "প্রিয় জনাব করিম,\nআপনার দ্রুত উত্তরের জন্য ধন্যবাদ।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 33,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-R02-X2",
+          "type": "mixed",
+          "text": "বিষয়: ছুটির আবেদন\nশ্রদ্ধেয় স্যার,",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 35,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-R02-X3",
+          "type": "application",
+          "text": "বিষয়: সভার সময়সূচি\nপ্রিয় সহকর্মীবৃন্দ,\nআগামী বৃহস্পতিবার বেলা ৩টায় সম্মেলনকক্ষে মাসিক সভা অনুষ্ঠিত হবে। আলোচ্যসূচি সংযুক্ত করা হলো। সবার উপস্থিতি কাম্য।\nধন্যবাদান্তে,\nরুমানা হক",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 180,
+            "text_units": 110,
+            "words": 24
+          }
+        },
+        {
+          "id": "BF-R02-X4",
+          "type": "mini_check",
+          "text": "প্রিয় তানিয়া,\nপ্রতিবেদনটি শুক্রবারের মধ্যে পাঠালে ভালো হয়।\nশুভেচ্ছান্তে,\nআসিফ",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 80,
+            "text_units": 44,
+            "words": 10
+          }
+        },
+        {
+          "id": "BF-R02-X5",
+          "type": "review",
+          "text": "ইমেইলে সম্বোধন, মূল কথা ও সমাপ্তি থাকুক।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 27,
+            "words": 7
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-R02-X5"
+      },
+      "next_lesson_ids": [
+        "BF-R03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-R03",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF4-real-world",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাস্তব লেখা: নোটিশ",
+      "title_translation": "Real-world: notice",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাস্তব লেখা: নোটিশ",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-R02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-R03-X1",
+          "type": "guided",
+          "text": "নোটিশ\nআগামী ১৬ ডিসেম্বর অফিস বন্ধ থাকবে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 27,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-R03-X2",
+          "type": "mixed",
+          "text": "এতদ্বারা সকল শিক্ষার্থীকে জানানো যাচ্ছে যে,",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 43,
+            "text_units": 23,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-R03-X3",
+          "type": "application",
+          "text": "নোটিশ\nএতদ্বারা সংশ্লিষ্ট সকলকে জানানো যাচ্ছে যে, বিদ্যালয়ের বার্ষিক পরীক্ষা আগামী ০৫/১২/২০২৬ তারিখ থেকে শুরু হবে। পরীক্ষার সময়সূচি নোটিশ বোর্ডে টাঙানো হয়েছে।\nপ্রধান শিক্ষক",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 174,
+            "text_units": 105,
+            "words": 24
+          }
+        },
+        {
+          "id": "BF-R03-X4",
+          "type": "mini_check",
+          "text": "বিশেষ দ্রষ্টব্য: পরীক্ষার হলে মোবাইল ফোন আনা নিষেধ।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 51,
+            "text_units": 32,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-R03-X5",
+          "type": "review",
+          "text": "নোটিশে তারিখ ও সময় সঠিক কি না দেখে নিন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 28,
+            "words": 9
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-R03-X5"
+      },
+      "next_lesson_ids": [
+        "BF-R04"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-R04",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF4-real-world",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাস্তব লেখা: ফর্ম ও তথ্য",
+      "title_translation": "Real-world: forms and details",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাস্তব লেখা: ফর্ম ও তথ্য",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-R03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-R04-X1",
+          "type": "guided",
+          "text": "নাম: মো. সাকিব হাসান\nপিতার নাম: আব্দুল হাসান",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 30,
+            "words": 8
+          }
+        },
+        {
+          "id": "BF-R04-X2",
+          "type": "mixed",
+          "text": "ঠিকানা: বাসা ১২, সড়ক ৪, মিরপুর, ঢাকা",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 27,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-R04-X3",
+          "type": "application",
+          "text": "নাম: ফারহানা ইসলাম\nজন্মতারিখ: ১৪/০৩/১৯৯৮\nমোবাইল: 01700-000000\nইমেইল: farhana@example.com\nপেশা: শিক্ষক",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 101,
+            "text_units": 84,
+            "words": 11
+          }
+        },
+        {
+          "id": "BF-R04-X4",
+          "type": "mini_check",
+          "text": "প্রতিষ্ঠান: সবুজ বাংলা লিমিটেড\nযোগাযোগ: info@example.org",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 56,
+            "text_units": 40,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-R04-X5",
+          "type": "review",
+          "text": "ফর্মে প্রতিটি অক্ষর ও সংখ্যা হুবহু লিখুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 41,
+            "text_units": 24,
+            "words": 7
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-R04-X5"
+      },
+      "next_lesson_ids": [
+        "BF-R05"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-R05",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF4-real-world",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাস্তব লেখা: দাপ্তরিক আবেদন",
+      "title_translation": "Real-world: formal application",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাস্তব লেখা: দাপ্তরিক আবেদন",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-R04"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-R05-X1",
+          "type": "guided",
+          "text": "বরাবর,\nব্যবস্থাপক,\nসবুজ বাংলা লিমিটেড",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 24,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-R05-X2",
+          "type": "mixed",
+          "text": "বিষয়: তিন দিনের ছুটির আবেদন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 29,
+            "text_units": 21,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-R05-X3",
+          "type": "application",
+          "text": "জনাব,\nবিনীত নিবেদন এই যে, পারিবারিক প্রয়োজনে আমার আগামী ১০ থেকে ১২ তারিখ পর্যন্ত তিন দিনের ছুটি প্রয়োজন। এ সময়ের জরুরি কাজগুলো সহকর্মী জনাব রাশেদকে বুঝিয়ে দিয়েছি। অতএব, অনুগ্রহ করে ছুটি মঞ্জুর করার জন্য অনুরোধ করছি।\nবিনীত,\nশাহানা পারভীন",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 241,
+            "text_units": 162,
+            "words": 39
+          }
+        },
+        {
+          "id": "BF-R05-X4",
+          "type": "mini_check",
+          "text": "সংযুক্তি: ছুটির ফরম (১ পাতা)",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 28,
+            "text_units": 19,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-R05-X5",
+          "type": "review",
+          "text": "দাপ্তরিক লেখায় ভাষা ভদ্র ও সংক্ষিপ্ত রাখুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 25,
+            "words": 7
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-R05-X5"
+      },
+      "next_lesson_ids": [
+        "BF-R06"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-R06",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF4-real-world",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "বাস্তব লেখা: সংক্ষিপ্ত প্রতিবেদন",
+      "title_translation": "Real-world: short report",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: বাস্তব লেখা: সংক্ষিপ্ত প্রতিবেদন",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-R05"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-R06-X1",
+          "type": "guided",
+          "text": "মাসিক বিক্রয় প্রতিবেদন: নভেম্বর ২০২৬",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 37,
+            "text_units": 24,
+            "words": 5
+          }
+        },
+        {
+          "id": "BF-R06-X2",
+          "type": "mixed",
+          "text": "এ মাসে মোট বিক্রি গত মাসের তুলনায় ১২% বেড়েছে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 31,
+            "words": 9
+          }
+        },
+        {
+          "id": "BF-R06-X3",
+          "type": "application",
+          "text": "নভেম্বর মাসে দোকানে মোট ৮৪০ জন ক্রেতা এসেছেন। শীতের পোশাকের চাহিদা সবচেয়ে বেশি ছিল। অনলাইন অর্ডারও ধীরে ধীরে বাড়ছে। আগামী মাসে মজুত ব্যবস্থাপনা আরও জোরদার করার পরিকল্পনা রয়েছে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 179,
+            "text_units": 118,
+            "words": 28
+          }
+        },
+        {
+          "id": "BF-R06-X4",
+          "type": "mini_check",
+          "text": "সুপারিশ: সপ্তাহে দুইবার মজুত হিসাব মেলানো।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 42,
+            "text_units": 27,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-R06-X5",
+          "type": "review",
+          "text": "প্রতিবেদনে তথ্য, সংখ্যা ও সিদ্ধান্ত আলাদা করে লিখুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 52,
+            "text_units": 30,
+            "words": 8
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-R06-X5"
+      },
+      "next_lesson_ids": [
+        "BF-A01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-A01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF5-accuracy",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "নির্ভুল বানান ও সংশোধন",
+      "title_translation": "Accurate spelling and correction",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: নির্ভুল বানান ও সংশোধন",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-R06"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-A01-X1",
+          "type": "guided",
+          "text": "শুদ্ধ বানানে লিখুন: পরীক্ষা, সম্মান, উজ্জ্বল",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 44,
+            "text_units": 25,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-A01-X2",
+          "type": "mixed",
+          "text": "মিলিয়ে লিখুন: কি (হ্যাঁ বা না উত্তরের প্রশ্নে) আর কী (কোন জিনিস বোঝাতে)",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 72,
+            "text_units": 44,
+            "words": 13
+          }
+        },
+        {
+          "id": "BF-A01-X3",
+          "type": "application",
+          "text": "নিচের বাক্যগুলো শুদ্ধভাবে টাইপ করুন।\nতুমি কি আজ আসবে?\nতোমার নাম কী?\nসে কী সুন্দর গান গায়!",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 90,
+            "text_units": 60,
+            "words": 17
+          }
+        },
+        {
+          "id": "BF-A01-X4",
+          "type": "mini_check",
+          "text": "শুদ্ধ বানানে লিখুন: মুহূর্ত, পরিচ্ছন্ন, ব্যবহার",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 47,
+            "text_units": 27,
+            "words": 6
+          }
+        },
+        {
+          "id": "BF-A01-X5",
+          "type": "review",
+          "text": "ভুল হলে মুছে আবার লিখুন; তাড়াহুড়ো নয়।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 40,
+            "text_units": 26,
+            "words": 7
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-A01-X5"
+      },
+      "next_lesson_ids": [
+        "BF-A02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-A02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF5-accuracy",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "দেখতে কাছাকাছি অক্ষর ও সংখ্যা",
+      "title_translation": "Look-alike characters and digits",
+      "level": "intermediate",
+      "kind": "standard",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: দেখতে কাছাকাছি অক্ষর ও সংখ্যা",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-A01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-A02-X1",
+          "type": "guided",
+          "text": "ড় আর ড, ঢ় আর ঢ, য় আর য আলাদা অক্ষর।",
+          "bank_ref": null,
+          "skill_targets": [
+            "guided"
+          ],
+          "hint_policy": "keyboard_guide_and_finger_hints",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 31,
+            "words": 11
+          }
+        },
+        {
+          "id": "BF-A02-X2",
+          "type": "mixed",
+          "text": "বাংলা ১ আর ইংরেজি 1 আলাদা সংখ্যা।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mixed"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 33,
+            "text_units": 21,
+            "words": 7
+          }
+        },
+        {
+          "id": "BF-A02-X3",
+          "type": "application",
+          "text": "পাড় ও পার, বড় ও বর: প্রতিটি জোড়ার অর্থ আলাদা। তাই অক্ষর মিলিয়ে টাইপ করুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "application"
+          ],
+          "hint_policy": "hint_on_request",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 77,
+            "text_units": 53,
+            "words": 15
+          }
+        },
+        {
+          "id": "BF-A02-X4",
+          "type": "mini_check",
+          "text": "এই কাজে ২৫টি ফাইল ও 25 MB জায়গা লাগবে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "mini_check"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 39,
+            "text_units": 30,
+            "words": 9
+          }
+        },
+        {
+          "id": "BF-A02-X5",
+          "type": "review",
+          "text": "দেখতে কাছাকাছি অক্ষরে আরও সতর্ক থাকুন।",
+          "bank_ref": null,
+          "skill_targets": [
+            "review"
+          ],
+          "hint_policy": "finger_hint_after_error",
+          "correction_policy": "learning",
+          "completion": {
+            "type": "complete_text"
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 38,
+            "text_units": 25,
+            "words": 6
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "mini_check"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": "BF-A02-X5"
+      },
+      "next_lesson_ids": [
+        "BF-T01"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-T01",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF6-timed",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "সময় ধরে অনুশীলন: ১ মিনিট",
+      "title_translation": "Timed practice: 1 minute",
+      "level": "intermediate",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: সময় ধরে অনুশীলন: ১ মিনিট",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-A02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-T01-X1",
+          "type": "timed",
+          "text": "গ্রামের পাঠাগারটি ছোট হলেও সেখানে অনেক বই আছে। প্রতিদিন বিকালে কয়েকজন ছাত্রছাত্রী সেখানে পড়তে আসে। গ্রন্থাগারিক যত্ন করে বইগুলো তাকে সাজিয়ে রাখেন। কেউ নতুন বই চাইলে তিনি খাতায় নাম লিখে বইটি দেন। ছুটির দিনে সেখানে গল্প পড়ার আসর বসে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 60
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 236,
+            "text_units": 153,
+            "words": 39
+          }
+        },
+        {
+          "id": "BF-T01-X2",
+          "type": "timed",
+          "text": "রান্নাঘরে মা ভাত চড়িয়েছেন। পাশের চুলায় ডাল ফুটছে। ছোট বোন পেঁয়াজ কাটছে, আর বাবা বাজার থেকে তাজা মাছ এনেছেন। দুপুরে সবাই মিলে খেতে বসার আনন্দই আলাদা।",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 60
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 152,
+            "text_units": 100,
+            "words": 26
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": null
+      },
+      "next_lesson_ids": [
+        "BF-T02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-T02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF6-timed",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "সময় ধরে অনুশীলন: ২ মিনিট",
+      "title_translation": "Timed practice: 2 minutes",
+      "level": "intermediate",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: সময় ধরে অনুশীলন: ২ মিনিট",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-T01"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-T02-X1",
+          "type": "timed",
+          "text": "নদীমাতৃক দেশে নৌকা ছিল যাতায়াতের প্রধান বাহন। একসময় হাটবাজারে পণ্য আনা-নেওয়া, আত্মীয়ের বাড়ি যাওয়া কিংবা দূরের শহরে পৌঁছানো, সবকিছুই হতো নৌকায়। মাঝিরা ভাটিয়ালি গান গেয়ে দাঁড় টানতেন। এখন সড়ক আর সেতুর সংখ্যা বেড়েছে, তবু অনেক এলাকায় নৌকার কদর কমেনি। বর্ষায় যখন মাঠঘাট পানিতে ডুবে যায়, তখন নৌকাই হয়ে ওঠে ভরসা। নদীর বুকে পাল তোলা নৌকা দেখলে আজও মন ভরে যায়।",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 120
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 367,
+            "text_units": 243,
+            "words": 60
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": null
+      },
+      "next_lesson_ids": [
+        "BF-T03"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-T03",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF6-timed",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "সময় ধরে অনুশীলন: ৩ মিনিট",
+      "title_translation": "Timed practice: 3 minutes",
+      "level": "intermediate",
+      "kind": "timed",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: সময় ধরে অনুশীলন: ৩ মিনিট",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-T02"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-T03-X1",
+          "type": "timed",
+          "text": "নতুন কোনো দক্ষতা শেখা সব সময় সোজা পথে এগোয় না। কোনো দিন আঙুল দ্রুত চলে, আবার কোনো দিন প্রতিটি শব্দেই ভুল হয়। দুই রকম দিনই স্বাভাবিক। আসল কথা হলো নিয়মিত ফিরে আসা, প্রতিদিন অল্প হলেও অনুশীলন করা। কয়েক সপ্তাহ পর দেখা যায়, প্রচলিত শব্দগুলো আর ভাবতে হয় না, যুক্তবর্ণ লিখতেও আগের মতো আটকে যেতে হয় না। তখন টাইপ করা আর আলাদা কোনো কাজ মনে হয় না; এটি হয়ে ওঠে মনের কথা প্রকাশের সহজ উপায়। তাই অনুশীলন ছোট রাখুন, নিয়মিত রাখুন, আর নির্ভুলতাকে আগে গুরুত্ব দিন। গতি নিজে থেকেই বাড়বে।",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 180
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 480,
+            "text_units": 332,
+            "words": 89
+          }
+        }
+      ],
+      "assessment": null,
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": null
+      },
+      "next_lesson_ids": [
+        "BF-K02"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    },
+    {
+      "id": "BF-K02",
+      "version": "1.0.0",
+      "course_id": "BN-FLUENCY",
+      "module_id": "BF-checkpoints",
+      "language": "bn",
+      "interface_language": "bn",
+      "input_method": "learner_selected",
+      "keyboard_layout": null,
+      "title": "চেকপয়েন্ট: বাস্তব লেখা ও সময়",
+      "title_translation": "Checkpoint: real-world text and time",
+      "level": "intermediate",
+      "kind": "checkpoint",
+      "optional": false,
+      "objectives": [
+        "অনুশীলন: চেকপয়েন্ট: বাস্তব লেখা ও সময়",
+        "নির্ভুলতা ৯৫% বা তার বেশি রাখা"
+      ],
+      "prerequisites": [
+        "BF-T03"
+      ],
+      "prerequisites_any": [],
+      "estimated_duration_seconds": 300,
+      "new_skills": [],
+      "review_skills": [
+        "previous_lessons"
+      ],
+      "allowed_characters": null,
+      "restriction_note": null,
+      "instructions": {
+        "bn": "লেখাটি মন দিয়ে পড়ুন, তারপর নির্ভুলভাবে টাইপ করুন। ভুল হলে মুছে ঠিক করুন।",
+        "en": "Read the text carefully, then type it accurately. Fix mistakes as you go."
+      },
+      "exercises": [
+        {
+          "id": "BF-K02-X1",
+          "type": "timed",
+          "text": "বিষয়: পরিদর্শন সংক্রান্ত নির্দেশনা\nপ্রিয় সহকর্মীবৃন্দ,\nআগামী মঙ্গলবার সকাল ১০টায় প্রধান কার্যালয়ের একটি দল আমাদের শাখা পরিদর্শনে আসবে। সবাইকে নির্ধারিত সময়ের অন্তত আধা ঘণ্টা আগে উপস্থিত থাকতে অনুরোধ করা হলো। প্রতিটি বিভাগ নিজ নিজ নথিপত্র গুছিয়ে রাখবে। কোনো প্রশ্ন থাকলে অফিস ব্যবস্থাপকের সঙ্গে যোগাযোগ করুন।\nধন্যবাদান্তে,\nশাখা ব্যবস্থাপক",
+          "bank_ref": null,
+          "skill_targets": [
+            "speed",
+            "consistency"
+          ],
+          "hint_policy": "no_hints",
+          "correction_policy": "learning_counted",
+          "completion": {
+            "type": "timed",
+            "seconds": 120
+          },
+          "eligibility": {
+            "devices": [
+              "desktop_physical_keyboard",
+              "laptop_keyboard",
+              "touch_text_practice"
+            ],
+            "results_grouped_by_device": true
+          },
+          "measured": {
+            "code_points": 343,
+            "text_units": 212,
+            "words": 48
+          }
+        }
+      ],
+      "assessment": {
+        "type": "checkpoint",
+        "exercise_ids": [
+          "BF-K02-X1"
+        ]
+      },
+      "pass_rules": {
+        "profile": "standard",
+        "min_accuracy": 0.95,
+        "evaluated_on": [
+          "timed",
+          "application"
+        ],
+        "speed_goal": null
+      },
+      "mastery_rules": {
+        "min_accuracy": 0.98,
+        "distinct_exercises": 2,
+        "must_include_unseen_text": true,
+        "min_text_units_each": 40
+      },
+      "remediation": {
+        "on_fail": "repeat_with_new_text",
+        "review_exercise": null
+      },
+      "next_lesson_ids": [
+        "BN-S08"
+      ],
+      "next_by_track": null,
+      "optional_next_ids": [],
+      "tags": [
+        "fluency"
+      ],
+      "editorial_status": "drafted_unreviewed",
+      "mapping_validation_status": "output_focused_no_keystroke_claims"
+    }
+  ]
+}
