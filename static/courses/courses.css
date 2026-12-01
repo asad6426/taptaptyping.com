@@ -225,12 +225,19 @@
     --crs-key-bg: #ffffff;
     --crs-key-border: #cdd7db;
     --crs-key-text: #3a4a50;
+    --crs-key-next: #8cc3f5;
+    --crs-key-next-border: #4a9ae8;
+    --crs-hand-line: rgba(90, 100, 105, 0.55);
+    --crs-hand-fill: rgba(255, 255, 255, 0.18);
+    --crs-hand-active-fill: rgba(31, 111, 214, 0.12);
     --f-lp: #fde7ef; --f-lr: #fff0d9; --f-lm: #fdf8d3; --f-li: #e4f6e4;
     --f-ri: #e1f1fb; --f-rm: #ebe6fb; --f-rr: #f7e4f7; --f-rp: #e6f3f1; --f-th: #eef1f3;
 }
 .tt-page[data-theme="dark"] {
     --crs-ok-bg: #17402a; --crs-bad-bg: #5c1a14; --crs-accent: #7fb6ff; --crs-on-accent: #0b1d24;
     --crs-key-bg: #15313a; --crs-key-border: #2f525c; --crs-key-text: #d6e4e8;
+    --crs-key-next: #1f5a8f; --crs-key-next-border: #7fb6ff;
+    --crs-hand-line: rgba(200, 215, 220, 0.55); --crs-hand-fill: rgba(16, 41, 47, 0.15); --crs-hand-active-fill: rgba(127, 182, 255, 0.15);
     --f-lp: #3a2430; --f-lr: #3a3020; --f-lm: #36351d; --f-li: #1f3a24;
     --f-ri: #1c3242; --f-rm: #2a2742; --f-rr: #3a2339; --f-rp: #1d3532; --f-th: #24333a;
 }
@@ -379,18 +386,23 @@
     opacity: 0;
     resize: none;
 }
+.crs-kb-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 820px;
+    margin: 6px auto 0;
+    padding-bottom: 96px;
+    overflow: hidden;
+    user-select: none;
+}
 .crs-keyboard {
     display: flex;
     flex-direction: column;
-    gap: 5px;
-    width: 100%;
-    max-width: 780px;
-    margin: 18px auto 0;
-    user-select: none;
+    gap: 6px;
 }
 .kb-row {
     display: flex;
-    gap: 5px;
+    gap: 6px;
 }
 .kb-key {
     position: relative;
@@ -400,100 +412,78 @@
     align-items: center;
     justify-content: center;
     min-width: 0;
-    height: 46px;
+    height: 52px;
     border: 1px solid var(--crs-key-border);
-    border-radius: 7px;
+    border-radius: 4px;
     background: var(--crs-key-bg);
     color: var(--crs-key-text);
-    font-size: 1.05rem;
-    line-height: 1.1;
-    box-shadow: 0 2px 0 var(--crs-key-border);
+    font-size: 1.5rem;
+    line-height: 1;
 }
-.kb-key small {
-    font-size: 0.75rem;
+.kb-key small, .kb-key b {
+    font-size: 1rem;
+    font-weight: 400;
 }
+.kb-key small { margin-bottom: 4px; }
 .kb-word {
     align-items: flex-start;
     justify-content: flex-end;
-    padding: 0 0 5px 8px;
-    font-size: 0.72rem;
+    padding: 0 0 6px 8px;
+    font-size: 0.8rem;
 }
+.kb-w12 { flex-grow: 1.2; }
 .kb-w15 { flex-grow: 1.5; }
 .kb-w18 { flex-grow: 1.8; }
 .kb-w20 { flex-grow: 2; }
 .kb-w22 { flex-grow: 2.2; }
 .kb-w25 { flex-grow: 2.5; }
 .kb-w28 { flex-grow: 2.8; }
-.kb-space { flex: 0 1 46%; margin: 0 auto; }
+.kb-space { flex-grow: 6.5; }
 .kb-home::after {
     content: "";
     position: absolute;
-    bottom: 6px;
+    bottom: 7px;
     width: 10px;
     height: 2px;
     border-radius: 1px;
     background: currentColor;
 }
-.f-lp { background: var(--f-lp); } .f-lr { background: var(--f-lr); } .f-lm { background: var(--f-lm); }
-.f-li { background: var(--f-li); } .f-ri { background: var(--f-ri); } .f-rm { background: var(--f-rm); }
-.f-rr { background: var(--f-rr); } .f-rp { background: var(--f-rp); } .f-th { background: var(--f-th); }
 .kb-key.is-next {
-    border-color: var(--crs-accent);
-    background: var(--crs-accent);
-    color: var(--crs-on-accent);
-    box-shadow: 0 0 0 3px rgba(31, 111, 214, 0.25);
-    transform: translateY(1px);
+    border-color: var(--crs-key-next-border);
+    background: var(--crs-key-next);
+    color: var(--crs-key-text);
+}
+.crs-hands {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+.kb-hands-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+.kb-finger, .kb-palm-edge {
+    fill: var(--crs-hand-fill);
+    stroke: var(--crs-hand-line);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.kb-palm-edge { fill: none; }
+.kb-palm { fill: var(--crs-hand-fill); stroke: none; }
+.kb-finger-active {
+    fill: var(--crs-hand-active-fill);
+    stroke: var(--crs-accent);
+    stroke-width: 3;
 }
 .crs-finger {
     min-height: 1.4em;
-    margin: 10px 0 0;
+    margin: 14px 0 6px;
     color: var(--tt-muted);
     text-align: center;
     font-size: 0.95rem;
-}
-.crs-hands {
-    display: flex;
-    justify-content: center;
-    gap: 70px;
-    margin-top: 6px;
-}
-.hand {
-    position: relative;
-    display: flex;
-    align-items: flex-end;
-    gap: 6px;
-    height: 104px;
-    padding-bottom: 34px;
-}
-.palm {
-    position: absolute;
-    bottom: 0;
-    left: 4px;
-    right: 4px;
-    height: 44px;
-    border: 2px solid var(--crs-key-border);
-    border-radius: 14px 14px 22px 22px;
-    background: var(--tt-surface);
-}
-.finger {
-    position: relative;
-    z-index: 1;
-    width: 22px;
-    border: 2px solid var(--crs-key-border);
-    border-radius: 11px 11px 6px 6px;
-    transition: translate 0.12s, background 0.12s;
-}
-.finger-lp, .finger-rp { height: 44px; }
-.finger-lr, .finger-rr { height: 58px; }
-.finger-lm, .finger-rm { height: 66px; }
-.finger-li, .finger-ri { height: 60px; }
-.finger-th { height: 34px; width: 24px; }
-.hand-left .finger-th { rotate: 32deg; margin-left: 4px; }
-.hand-right .finger-th { rotate: -32deg; margin-right: 4px; }
-.finger.is-next {
-    border-color: var(--crs-accent);
-    background: var(--crs-accent);
-    translate: 0 -6px;
 }
 .crs-side {
     display: grid;
@@ -519,18 +509,17 @@
 }
 @media (prefers-reduced-motion: reduce) {
     .crs-stage .crs-practice .unit.current { animation: none; }
-    .finger, .crs-progress span { transition: none; }
+    .crs-progress span { transition: none; }
 }
 @media (max-width: 860px) {
     .crs-board { grid-template-columns: 1fr; gap: 8px; }
     .crs-side { grid-template-columns: repeat(3, 1fr); order: -1; gap: 10px; padding-top: 0; }
     .crs-side-stat strong { font-size: 1.6rem; }
-    .crs-hands { gap: 30px; }
 }
 @media (max-width: 640px) {
     .crs-size-m { --crs-text: 1.7rem; }
     .crs-size-l { --crs-text: 2.1rem; }
-    .crs-keyboard, .crs-hands, .crs-finger { display: none; }
+    .crs-kb-wrap, .crs-finger { display: none; }
     /* Phones type through their own keyboard, so the field is shown */
     .crs-hidden-input .crs-input {
         position: static;

@@ -53,9 +53,11 @@
       <textarea class="tt-input crs-input tt-script-{% if language == 'bn' %}bengali{% else %}latin{% endif %}" id="typingInput" lang="{{ language }}" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
       <p class="tt-status" id="typingStatus" role="status"></p>
       {% if language != 'bn' %}
-      <div class="crs-keyboard" id="keyboard" aria-hidden="true"></div>
       <p class="crs-finger" id="fingerHint"></p>
-      <div class="crs-hands" id="hands" aria-hidden="true"></div>
+      <div class="crs-kb-wrap" id="keyboardWrap" aria-hidden="true">
+        <div class="crs-keyboard" id="keyboard"></div>
+        <div class="crs-hands" id="hands"></div>
+      </div>
       {% endif %}
     </div>
     <aside class="crs-side" aria-label="{% if language == 'bn' %}চলতি ফল{% else %}Live results{% endif %}">

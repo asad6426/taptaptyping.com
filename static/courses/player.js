@@ -78,8 +78,9 @@
     }
 
     function applyPrefs() {
-        if (keyboardEl) keyboardEl.hidden = !prefs.keyboard;
+        if (keyboardEl) $('keyboardWrap').hidden = !prefs.keyboard;
         if (handsEl) handsEl.hidden = !prefs.hands;
+        if (keyboard) keyboard.redraw();
         if (fingerHint) fingerHint.hidden = !prefs.keyboard && !prefs.hands;
         [['toggleKeyboard', prefs.keyboard], ['toggleHands', prefs.hands], ['toggleSound', prefs.sound]].forEach(([id, on]) => {
             if ($(id)) $(id).setAttribute('aria-pressed', String(on));
