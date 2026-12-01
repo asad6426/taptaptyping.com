@@ -28,7 +28,6 @@
         th: ['Space'],
     };
     const HOME = { lp: 'a', lr: 's', lm: 'd', li: 'f', ri: 'j', rm: 'k', rr: 'l', rp: ';' };
-    const WIDTH = { lp: 0.66, lr: 0.74, lm: 0.78, li: 0.8, ri: 0.8, rm: 0.78, rr: 0.74, rp: 0.66 };
     const NAMES = {
         en: { lp: 'left little finger', lr: 'left ring finger', lm: 'left middle finger', li: 'left index finger',
             ri: 'right index finger', rm: 'right middle finger', rr: 'right ring finger', rp: 'right little finger', th: 'thumb',
@@ -53,23 +52,35 @@
 
     const n = (v) => v.toFixed(1);
 
-    /** A finger: a capsule from the tip A to the base B, open at the base so it joins the palm. */
-    function finger(A, B, r) {
-        const len = Math.hypot(B.x - A.x, B.y - A.y) || 1;
-        const d = { x: (B.x - A.x) / len, y: (B.y - A.y) / len };
-        const p = { x: -d.y, y: d.x };
-        const k = r * 1.33;
-        const a1 = { x: A.x + p.x * r, y: A.y + p.y * r };
-        const a2 = { x: A.x - p.x * r, y: A.y - p.y * r };
-        const outline = `M${n(B.x + p.x * r)},${n(B.y + p.y * r)} L${n(a1.x)},${n(a1.y)} `
-            + `C${n(a1.x - d.x * k)},${n(a1.y - d.y * k)} ${n(a2.x - d.x * k)},${n(a2.y - d.y * k)} ${n(a2.x)},${n(a2.y)} `
-            + `L${n(B.x - p.x * r)},${n(B.y - p.y * r)}`;
-        // Fingernail near the tip
-        const c = { x: A.x + d.x * r * 0.75, y: A.y + d.y * r * 0.75 };
-        const s = r * 0.5;
-        const nail = `M${n(c.x + p.x * s)},${n(c.y + p.y * s)} C${n(c.x + p.x * s - d.x * s * 1.6)},${n(c.y + p.y * s - d.y * s * 1.6)} `
-            + `${n(c.x - p.x * s - d.x * s * 1.6)},${n(c.y - p.y * s - d.y * s * 1.6)} ${n(c.x - p.x * s)},${n(c.y - p.y * s)}`;
-        return outline + ' ' + nail;
+    /**
+     * A finger: a tube along a curve from the tip A to the base B (below the keyboard), bending
+     * through C. Narrower at the tip, with a rounded fingertip.
+     */
+    function finger(A, C, B, tipWidth, baseWidth) {
+        const steps = 16;
+        const left = [];
+        const right = [];
+        for (let i = 0; i <= steps; i++) {
+            const t = i / steps;
+            const u = 1 - t;
+            const x = u * u * A.x + 2 * u * t * C.x + t * t * B.x;
+            const y = u * u * A.y + 2 * u * t * C.y + t * t * B.y;
+            const dx = 2 * u * (C.x - A.x) + 2 * t * (B.x - C.x);
+            const dy = 2 * u * (C.y - A.y) + 2 * t * (B.y - C.y);
+            const len = Math.hypot(dx, dy) || 1;
+            const w = (tipWidth + (baseWidth - tipWidth) * Math.min(1, t * 1.8)) / 2;
+            left.push([x - (dy / len) * w, y + (dx / len) * w]);
+            right.push([x + (dy / len) * w, y - (dx / len) * w]);
+        }
+        const len0 = Math.hypot(C.x - A.x, C.y - A.y) || 1;
+        const d = { x: (C.x - A.x) / len0, y: (C.y - A.y) / len0 };
+        const k = tipWidth / 2 * 1.33;
+        const pt = (q) => `${n(q[0])},${n(q[1])}`;
+        let path = 'M' + pt(right[steps]);
+        for (let i = steps - 1; i >= 0; i--) path += ' L' + pt(right[i]);
+        path += ` C${n(right[0][0] - d.x * k)},${n(right[0][1] - d.y * k)} ${n(left[0][0] - d.x * k)},${n(left[0][1] - d.y * k)} ${pt(left[0])}`;
+        for (let i = 1; i <= steps; i++) path += ' L' + pt(left[i]);
+        return path + ' Z';
     }
 
     function create(keyboardEl, handsEl, language) {
@@ -108,77 +119,95 @@
         let lit = [];
         let reach = {}; // finger → key it is reaching for
 
-        function draw() {
-            if (!svg || !keyboardEl.offsetWidth || handsEl.hidden) return;
+        const LEAN = { lp: 1.35, lr: 1.15, lm: 1.0, li: 0.85, ri: 0.85, rm: 1.0, rr: 1.15, rp: 1.35 };
+        const SCALE = { lp: 0.78, lr: 0.88, lm: 0.92, li: 0.9, ri: 0.9, rm: 0.92, rr: 0.88, rp: 0.78, tl: 1, tr: 1 };
+        const ORDER = ['lp', 'lr', 'lm', 'li', 'tl', 'rp', 'rr', 'rm', 'ri', 'tr'];
+        const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let current = null;
+        let frameId = null;
+
+        /** Where every finger rests or reaches, in the hands layer's coordinates. */
+        function layout() {
             const box = handsEl.getBoundingClientRect();
-            const kb = keyboardEl.getBoundingClientRect();
-            const W = box.width;
-            const H = box.height;
             const rect = (name) => keys[name].getBoundingClientRect();
             const center = (name) => {
                 const r = rect(name);
                 return { x: r.left - box.left + r.width / 2, y: r.top - box.top + r.height / 2 };
             };
             const kw = rect('f').width;
-            const kh = rect('f').height;
-            const baseY = kb.bottom - box.top + kh * 0.45;
+            const bottom = box.height + kw * 0.8;
             const space = rect('Space');
-            const shapes = [];
-
-            ['l', 'r'].forEach((side) => {
-                const order = side === 'l' ? ['lp', 'lr', 'lm', 'li'] : ['ri', 'rm', 'rr', 'rp'];
-                const homes = order.map((f) => center(HOME[f]));
-                const middle = (homes[0].x + homes[3].x) / 2;
-                const bases = {};
-                order.forEach((f, i) => {
-                    const home = homes[i];
-                    const drop = f[1] === 'p' ? kh * 0.45 : f[1] === 'i' ? kh * 0.15 : f[1] === 'r' ? kh * 0.05 : 0;
-                    bases[f] = { x: home.x + (middle - home.x) * 0.12, y: baseY + drop };
-                    const tip = reach[f] ? center(reach[f]) : { x: home.x, y: home.y + kh * 0.1 };
-                    shapes.push({ d: finger(tip, bases[f], kw * WIDTH[f] / 2), active: !!reach[f] });
-                });
-                const pinky = side === 'l' ? 'lp' : 'rp';
-                const index = side === 'l' ? 'li' : 'ri';
-                const out = side === 'l' ? -1 : 1;
-                const outerX = bases[pinky].x + out * kw * WIDTH[pinky] / 2;
-                const innerX = bases[index].x - out * kw * WIDTH[index] / 2;
-                // Thumb rests on the space bar
-                const thumbBase = { x: innerX - out * kw * 0.15, y: baseY + kh * 0.95 };
-                const thumbTip = { x: space.left - box.left + space.width * (side === 'l' ? 0.3 : 0.7), y: space.top - box.top + space.height * 0.55 };
-                const thumbActive = !!reach.th && side === 'r';
-                shapes.unshift({ d: finger(thumbTip, thumbBase, kw * 0.42), active: thumbActive });
-                // Palm: filled shape plus the two side edges
-                const bottom = H + 30;
-                const outerBottom = outerX - out * kw * 0.35;
-                const innerBottom = thumbBase.x + out * kw * 0.9;
-                const thumbLow = { x: thumbBase.x - out * kw * 0.3, y: thumbBase.y + kh * 0.4 };
-                shapes.unshift({ palm: true,
-                    fill: `M${n(outerX)},${n(bases[pinky].y)} C${n(outerX)},${n(bases[pinky].y + kh)} ${n(outerBottom)},${n(bottom - kh)} ${n(outerBottom)},${n(bottom)} `
-                        + `L${n(innerBottom)},${n(bottom)} C${n(innerBottom)},${n(bottom - kh * 0.8)} ${n(thumbLow.x)},${n(thumbLow.y + kh * 0.6)} ${n(thumbLow.x)},${n(thumbLow.y)} `
-                        + `L${n(innerX)},${n(bases[index].y)} Z`,
-                    d: `M${n(outerX)},${n(bases[pinky].y)} C${n(outerX)},${n(bases[pinky].y + kh)} ${n(outerBottom)},${n(bottom - kh)} ${n(outerBottom)},${n(bottom)} `
-                        + `M${n(innerBottom)},${n(bottom)} C${n(innerBottom)},${n(bottom - kh * 0.8)} ${n(thumbLow.x)},${n(thumbLow.y + kh * 0.6)} ${n(thumbLow.x)},${n(thumbLow.y)}` });
+            const fingers = {};
+            Object.keys(HOME).forEach((f) => {
+                const side = f[0] === 'l' ? -1 : 1;
+                const home = center(HOME[f]);
+                fingers[f] = {
+                    side, kw,
+                    tip: reach[f] ? center(reach[f]) : home,
+                    base: { x: home.x + side * LEAN[f] * kw, y: bottom },
+                    tipWidth: kw * 0.66 * SCALE[f], baseWidth: kw * 0.98 * SCALE[f],
+                    active: !!reach[f],
+                };
             });
+            const spaceY = space.top - box.top + space.height * 0.5;
+            [['tl', -1, 0.12], ['tr', 1, 0.55]].forEach(([f, side, at]) => {
+                const tip = { x: space.left - box.left + space.width * at, y: spaceY };
+                fingers[f] = {
+                    side, kw, tip,
+                    base: { x: tip.x - side * kw * 1.6, y: bottom + kw * 0.6 },
+                    tipWidth: kw * 0.74, baseWidth: kw * 1.05,
+                    active: !!reach.th && f === 'tr',
+                };
+            });
+            return { fingers, width: box.width, height: box.height };
+        }
 
-            svg.setAttribute('viewBox', `0 0 ${n(W)} ${n(H)}`);
-            const ordered = shapes.filter((s) => s.palm).concat(shapes.filter((s) => !s.palm && !s.active), shapes.filter((s) => s.active));
-            svg.replaceChildren(...ordered.flatMap((s) => {
-                const out = [];
-                if (s.fill) {
-                    const fill = document.createElementNS(SVG, 'path');
-                    fill.setAttribute('d', s.fill);
-                    fill.setAttribute('class', 'kb-palm');
-                    out.push(fill);
-                }
+        function render(L, tips) {
+            svg.setAttribute('viewBox', `0 0 ${n(L.width)} ${n(L.height)}`);
+            const order = ORDER.filter((f) => !L.fingers[f].active).concat(ORDER.filter((f) => L.fingers[f].active));
+            svg.replaceChildren(...order.map((f) => {
+                const g = L.fingers[f];
+                const A = tips[f];
+                const B = g.base;
+                const len = Math.hypot(B.x - A.x, B.y - A.y) || 1;
+                // Bend the finger slightly away from the middle of the hand
+                const bend = g.kw * 0.35 * (g.side === -1 ? 1 : -1);
+                const C = { x: (A.x + B.x) / 2 + (-(B.y - A.y) / len) * bend, y: (A.y + B.y) / 2 + ((B.x - A.x) / len) * bend };
                 const path = document.createElementNS(SVG, 'path');
-                path.setAttribute('d', s.d);
-                path.setAttribute('class', s.palm ? 'kb-palm-edge' : s.active ? 'kb-finger kb-finger-active' : 'kb-finger');
-                out.push(path);
-                return out;
+                path.setAttribute('d', finger(A, C, B, g.tipWidth, g.baseWidth));
+                path.setAttribute('class', g.active ? 'kb-finger kb-finger-active' : 'kb-finger');
+                return path;
             }));
         }
 
-        if (keyboardEl && window.ResizeObserver) new ResizeObserver(() => draw()).observe(keyboardEl);
+        function draw(animate) {
+            if (!svg || !keyboardEl.offsetWidth || handsEl.hidden) return;
+            const L = layout();
+            const target = {};
+            Object.keys(L.fingers).forEach((f) => { target[f] = L.fingers[f].tip; });
+            if (frameId) cancelAnimationFrame(frameId);
+            if (!animate || !current || reduceMotion) {
+                current = target;
+                render(L, current);
+                return;
+            }
+            const from = current;
+            const started = performance.now();
+            const step = (now) => {
+                const t = Math.min(1, (now - started) / 160);
+                const e = 1 - Math.pow(1 - t, 3);
+                current = {};
+                Object.keys(target).forEach((f) => {
+                    const a = from[f] || target[f];
+                    current[f] = { x: a.x + (target[f].x - a.x) * e, y: a.y + (target[f].y - a.y) * e };
+                });
+                render(L, current);
+                frameId = t < 1 ? requestAnimationFrame(step) : null;
+            };
+            frameId = requestAnimationFrame(step);
+        }
+
+        if (keyboardEl && window.ResizeObserver) new ResizeObserver(() => draw(false)).observe(keyboardEl);
 
         function clear() {
             lit.forEach((el) => el.classList.remove('is-next'));
@@ -198,7 +227,7 @@
             clear();
             const entry = char === undefined ? null : charMap[char];
             if (!entry) {
-                draw();
+                draw(true);
                 return '';
             }
             const fingerName = fingerOf[entry.key];
@@ -209,12 +238,12 @@
                 light(shiftKey);
                 shiftText = ` + ${names.shift} (${names[fingerOf[shiftKey]]})`;
             }
-            draw();
+            draw(true);
             const label = entry.key === 'Space' ? names.space : entry.key === 'Enter' ? names.enter : char;
             return `${names.next}: ${label} · ${names[fingerName]}${shiftText}`;
         }
 
-        return { show, clear: () => { clear(); draw(); }, redraw: draw };
+        return { show, clear: () => { clear(); draw(true); }, redraw: () => draw(false) };
     }
 
     window.LessonKeyboard = { create };

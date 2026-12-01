@@ -170,7 +170,7 @@
         }
         const live = session.results(now());
         $('liveAccuracy').textContent = live.attempts ? Math.round(live.accuracy) + '%' : '-';
-        $('liveSpeed').textContent = Math.round(config.locale === 'bn' ? live.cpm : live.wpm);
+        $('liveSpeed').textContent = live.elapsedSec >= 2 ? Math.round(config.locale === 'bn' ? live.cpm : live.wpm) : '-';
     }
 
     function startExercise() {
